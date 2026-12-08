@@ -1,0 +1,42 @@
+from __future__ import annotations
+
+from typing import Literal
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class ActionMoveCapacityReservationInstancesRequest(SdkBaseModel):
+    action: Literal["MoveCapacityReservationInstances"] = Field(
+        default="MoveCapacityReservationInstances", alias="Action"
+    )
+    version: Literal["2016-11-15"] = Field(default="2016-11-15", alias="Version")
+    dry_run: Optional[bool] = Field(default=UNSET, alias="DryRun")
+    """Checks whether you have the required permissions for the action, without actually making the request, and
+    provides an error response. If you have the required permissions, the error response is DryRunOperation. Otherwise,
+    it is UnauthorizedOperation."""
+
+    client_token: Optional[str] = Field(default=UNSET, alias="ClientToken")
+    """Unique, case-sensitive identifier that you provide to ensure the idempotency of the request. For more
+    information, see Ensure Idempotency."""
+
+    source_capacity_reservation_id: str = Field(alias="SourceCapacityReservationId")
+    """The ID of the Capacity Reservation from which you want to move capacity."""
+
+    destination_capacity_reservation_id: str = Field(alias="DestinationCapacityReservationId")
+    """The ID of the Capacity Reservation that you want to move capacity into."""
+
+    instance_count: int = Field(alias="InstanceCount")
+    """The number of instances that you want to move from the source Capacity Reservation."""
+
+
+class ActionMoveCapacityReservationInstancesRequestDict(TypedDict):
+    action: Literal["MoveCapacityReservationInstances"]
+    version: Literal["2016-11-15"]
+    dry_run: NotRequired[bool]
+    client_token: NotRequired[str]
+    source_capacity_reservation_id: str
+    destination_capacity_reservation_id: str
+    instance_count: int

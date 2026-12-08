@@ -1,0 +1,183 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+from .accelerator_count import AcceleratorCount, AcceleratorCountDict
+from .accelerator_total_memory_mi_b import AcceleratorTotalMemoryMiB, AcceleratorTotalMemoryMiBDict
+from .baseline_ebs_bandwidth_mbps import BaselineEbsBandwidthMbps, BaselineEbsBandwidthMbpsDict
+from .baseline_performance_factors import BaselinePerformanceFactors, BaselinePerformanceFactorsDict
+from .enums.accelerator_manufacturer import AcceleratorManufacturerOrStr
+from .enums.accelerator_name import AcceleratorNameOrStr
+from .enums.accelerator_type import AcceleratorTypeOrStr
+from .enums.bare_metal import BareMetalOrStr
+from .enums.burstable_performance import BurstablePerformanceOrStr
+from .enums.cpu_manufacturer import CpuManufacturerOrStr
+from .enums.instance_generation import InstanceGenerationOrStr
+from .enums.local_storage import LocalStorageOrStr
+from .enums.local_storage_type import LocalStorageTypeOrStr
+from .memory_gi_b_per_v_cpu import MemoryGiBPerVCpu, MemoryGiBPerVCpuDict
+from .memory_mi_b import MemoryMiB, MemoryMiBDict
+from .network_bandwidth_gbps import NetworkBandwidthGbps, NetworkBandwidthGbpsDict
+from .network_interface_count import NetworkInterfaceCount, NetworkInterfaceCountDict
+from .total_local_storage_gb import TotalLocalStorageGb, TotalLocalStorageGbDict
+from .v_cpu_count_range import VCpuCountRange, VCpuCountRangeDict
+
+
+class InstanceRequirements(SdkBaseModel):
+    v_cpu_count: Optional[VCpuCountRange] = Field(default=UNSET, alias="VCpuCount")
+    memory_mi_b: Optional[MemoryMiB] = Field(default=UNSET, alias="MemoryMiB")
+    cpu_manufacturers: Optional[list[CpuManufacturerOrStr]] = Field(default=UNSET, alias="CpuManufacturers")
+    """The CPU manufacturers to include. For instance types with Intel CPUs, specify intel. For instance types with AMD
+    CPUs, specify amd. For instance types with Amazon Web Services CPUs, specify amazon-web-services. For instance types
+    with Apple CPUs, specify apple. Don't confuse the CPU manufacturer with the CPU architecture. Instances will be
+    launched with a compatible CPU architecture based on the Amazon Machine Image (AMI) that you specify in your launch
+    template. Default: Any manufacturer"""
+
+    memory_gi_b_per_v_cpu: Optional[MemoryGiBPerVCpu] = Field(default=UNSET, alias="MemoryGiBPerVCpu")
+    excluded_instance_types: Optional[list[str]] = Field(default=UNSET, alias="ExcludedInstanceTypes")
+    """The instance types to exclude. You can use strings with one or more wild cards, represented by an asterisk (*),
+    to exclude an instance type, size, or generation. The following are examples: m5.8xlarge, c5*.*, m5a.*, r*, *3*. For
+    example, if you specify c5*,Amazon EC2 will exclude the entire C5 instance family, which includes all C5a and C5n
+    instance types. If you specify m5a.*, Amazon EC2 will exclude all the M5a instance types, but not the M5n instance
+    types. If you specify ExcludedInstanceTypes, you can't specify AllowedInstanceTypes. Default: No excluded instance
+    types"""
+
+    instance_generations: Optional[list[InstanceGenerationOrStr]] = Field(default=UNSET, alias="InstanceGenerations")
+    """Indicates whether current or previous generation instance types are included. The current generation instance
+    types are recommended for use. Current generation instance types are typically the latest two to three generations
+    in each instance family. For more information, see Instance types in the Amazon EC2 User Guide. For current
+    generation instance types, specify current. For previous generation instance types, specify previous. Default:
+    Current and previous generation instance types"""
+
+    spot_max_price_percentage_over_lowest_price: Optional[int] = Field(
+        default=UNSET, alias="SpotMaxPricePercentageOverLowestPrice"
+    )
+    """[Price protection] The price protection threshold for Spot Instances, as a percentage higher than an identified
+    Spot price. The identified Spot price is the Spot price of the lowest priced current generation C, M, or R instance
+    type with your specified attributes. If no current generation C, M, or R instance type matches your attributes, then
+    the identified Spot price is from the lowest priced current generation instance types, and failing that, from the
+    lowest priced previous generation instance types that match your attributes. When Amazon EC2 selects instance types
+    with your attributes, it"""
+
+    on_demand_max_price_percentage_over_lowest_price: Optional[int] = Field(
+        default=UNSET, alias="OnDemandMaxPricePercentageOverLowestPrice"
+    )
+    """[Price protection] The price protection threshold for On-Demand Instances, as a percentage higher than an
+    identified On-Demand price. The identified On-Demand price is the price of the lowest priced current generation C,
+    M, or R instance type with your specified attributes. When Amazon EC2 selects instance types with your attributes,
+    it will exclude instance types whose price exceeds your specified threshold. The parameter accepts an integer, which
+    Amazon EC2 interprets as a percentage. To turn off price protection, specify a high value, such as 999999. This
+    parameter is not supported for GetS"""
+
+    bare_metal: Optional[BareMetalOrStr] = Field(default=UNSET, alias="BareMetal")
+    """Indicates whether bare metal instance types must be included, excluded, or required. To include bare metal
+    instance types, specify included. To require only bare metal instance types, specify required. To exclude bare metal
+    instance types, specify excluded. Default: excluded"""
+
+    burstable_performance: Optional[BurstablePerformanceOrStr] = Field(default=UNSET, alias="BurstablePerformance")
+    """Indicates whether burstable performance T instance types are included, excluded, or required. For more
+    information, see Burstable performance instances. To include burstable performance instance types, specify included.
+    To require only burstable performance instance types, specify required. To exclude burstable performance instance
+    types, specify excluded. Default: excluded"""
+
+    require_hibernate_support: Optional[bool] = Field(default=UNSET, alias="RequireHibernateSupport")
+    """Indicates whether instance types must support hibernation for On-Demand Instances. This parameter is not
+    supported for GetSpotPlacementScores. Default: false"""
+
+    network_interface_count: Optional[NetworkInterfaceCount] = Field(default=UNSET, alias="NetworkInterfaceCount")
+    local_storage: Optional[LocalStorageOrStr] = Field(default=UNSET, alias="LocalStorage")
+    """Indicates whether instance types with instance store volumes are included, excluded, or required. For more
+    information, Amazon EC2 instance store in the Amazon EC2 User Guide. To include instance types with instance store
+    volumes, specify included. To require only instance types with instance store volumes, specify required. To exclude
+    instance types with instance store volumes, specify excluded. Default: included"""
+
+    local_storage_types: Optional[list[LocalStorageTypeOrStr]] = Field(default=UNSET, alias="LocalStorageTypes")
+    """The type of local storage that is required. For instance types with hard disk drive (HDD) storage, specify hdd.
+    For instance types with solid state drive (SSD) storage, specify ssd. Default: hdd and ssd"""
+
+    total_local_storage_gb: Optional[TotalLocalStorageGb] = Field(default=UNSET, alias="TotalLocalStorageGB")
+    baseline_ebs_bandwidth_mbps: Optional[BaselineEbsBandwidthMbps] = Field(
+        default=UNSET, alias="BaselineEbsBandwidthMbps"
+    )
+    accelerator_types: Optional[list[AcceleratorTypeOrStr]] = Field(default=UNSET, alias="AcceleratorTypes")
+    """The accelerator types that must be on the instance type. For instance types with FPGA accelerators, specify fpga.
+    For instance types with GPU accelerators, specify gpu. For instance types with Inference accelerators, specify
+    inference. For instance types with Media accelerators, specify media. Default: Any accelerator type"""
+
+    accelerator_count: Optional[AcceleratorCount] = Field(default=UNSET, alias="AcceleratorCount")
+    accelerator_manufacturers: Optional[list[AcceleratorManufacturerOrStr]] = Field(
+        default=UNSET, alias="AcceleratorManufacturers"
+    )
+    """Indicates whether instance types must have accelerators by specific manufacturers. For instance types with Amazon
+    Web Services devices, specify amazon-web-services. For instance types with AMD devices, specify amd. For instance
+    types with Habana devices, specify habana. For instance types with NVIDIA devices, specify nvidia. For instance
+    types with Xilinx devices, specify xilinx. Default: Any manufacturer"""
+
+    accelerator_names: Optional[list[AcceleratorNameOrStr]] = Field(default=UNSET, alias="AcceleratorNames")
+    """The accelerators that must be on the instance type. For instance types with NVIDIA A10G GPUs, specify a10g. For
+    instance types with NVIDIA A100 GPUs, specify a100. For instance types with NVIDIA H100 GPUs, specify h100. For
+    instance types with Amazon Web Services Inferentia chips, specify inferentia. For instance types with Amazon Web
+    Services Inferentia2 chips, specify inferentia2. For instance types with Habana Gaudi HL-205 GPUs, specify
+    gaudi-hl-205. For instance types with NVIDIA GRID K520 GPUs, specify k520. For instance types with NVIDIA K80 GPUs,
+    specify k80. For instance types with NVI"""
+
+    accelerator_total_memory_mi_b: Optional[AcceleratorTotalMemoryMiB] = Field(
+        default=UNSET, alias="AcceleratorTotalMemoryMiB"
+    )
+    network_bandwidth_gbps: Optional[NetworkBandwidthGbps] = Field(default=UNSET, alias="NetworkBandwidthGbps")
+    allowed_instance_types: Optional[list[str]] = Field(default=UNSET, alias="AllowedInstanceTypes")
+    """The instance types to apply your specified attributes against. All other instance types are ignored, even if they
+    match your specified attributes. You can use strings with one or more wild cards, represented by an asterisk (*), to
+    allow an instance type, size, or generation. The following are examples: m5.8xlarge, c5*.*, m5a.*, r*, *3*. For
+    example, if you specify c5*,Amazon EC2 will allow the entire C5 instance family, which includes all C5a and C5n
+    instance types. If you specify m5a.*, Amazon EC2 will allow all the M5a instance types, but not the M5n instance
+    types. If you specify AllowedIns"""
+
+    max_spot_price_as_percentage_of_optimal_on_demand_price: Optional[int] = Field(
+        default=UNSET, alias="MaxSpotPriceAsPercentageOfOptimalOnDemandPrice"
+    )
+    """[Price protection] The price protection threshold for Spot Instances, as a percentage of an identified On-Demand
+    price. The identified On-Demand price is the price of the lowest priced current generation C, M, or R instance type
+    with your specified attributes. If no current generation C, M, or R instance type matches your attributes, then the
+    identified price is from the lowest priced current generation instance types, and failing that, from the lowest
+    priced previous generation instance types that match your attributes. When Amazon EC2 selects instance types with
+    your attributes, it will excl"""
+
+    baseline_performance_factors: Optional[BaselinePerformanceFactors] = Field(
+        default=UNSET, alias="BaselinePerformanceFactors"
+    )
+    require_encryption_in_transit: Optional[bool] = Field(default=UNSET, alias="RequireEncryptionInTransit")
+    """Specifies whether instance types must support encrypting in-transit traffic between instances. For more
+    information, including the supported instance types, see Encryption in transit in the Amazon EC2 User Guide.
+    Default: false"""
+
+
+class InstanceRequirementsDict(TypedDict):
+    v_cpu_count: NotRequired[VCpuCountRangeDict]
+    memory_mi_b: NotRequired[MemoryMiBDict]
+    cpu_manufacturers: NotRequired[list[CpuManufacturerOrStr]]
+    memory_gi_b_per_v_cpu: NotRequired[MemoryGiBPerVCpuDict]
+    excluded_instance_types: NotRequired[list[str]]
+    instance_generations: NotRequired[list[InstanceGenerationOrStr]]
+    spot_max_price_percentage_over_lowest_price: NotRequired[int]
+    on_demand_max_price_percentage_over_lowest_price: NotRequired[int]
+    bare_metal: NotRequired[BareMetalOrStr]
+    burstable_performance: NotRequired[BurstablePerformanceOrStr]
+    require_hibernate_support: NotRequired[bool]
+    network_interface_count: NotRequired[NetworkInterfaceCountDict]
+    local_storage: NotRequired[LocalStorageOrStr]
+    local_storage_types: NotRequired[list[LocalStorageTypeOrStr]]
+    total_local_storage_gb: NotRequired[TotalLocalStorageGbDict]
+    baseline_ebs_bandwidth_mbps: NotRequired[BaselineEbsBandwidthMbpsDict]
+    accelerator_types: NotRequired[list[AcceleratorTypeOrStr]]
+    accelerator_count: NotRequired[AcceleratorCountDict]
+    accelerator_manufacturers: NotRequired[list[AcceleratorManufacturerOrStr]]
+    accelerator_names: NotRequired[list[AcceleratorNameOrStr]]
+    accelerator_total_memory_mi_b: NotRequired[AcceleratorTotalMemoryMiBDict]
+    network_bandwidth_gbps: NotRequired[NetworkBandwidthGbpsDict]
+    allowed_instance_types: NotRequired[list[str]]
+    max_spot_price_as_percentage_of_optimal_on_demand_price: NotRequired[int]
+    baseline_performance_factors: NotRequired[BaselinePerformanceFactorsDict]
+    require_encryption_in_transit: NotRequired[bool]

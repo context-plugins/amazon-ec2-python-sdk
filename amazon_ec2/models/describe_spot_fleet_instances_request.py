@@ -1,0 +1,31 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+
+
+class DescribeSpotFleetInstancesRequest(SdkBaseModel):
+    dry_run: Optional[bool] = Field(default=UNSET, alias="DryRun")
+    """Checks whether you have the required permissions for the action, without actually making the request, and
+    provides an error response. If you have the required permissions, the error response is DryRunOperation. Otherwise,
+    it is UnauthorizedOperation."""
+
+    spot_fleet_request_id: str = Field(alias="SpotFleetRequestId")
+    """The ID of the Spot Fleet request."""
+
+    next_token: Optional[str] = Field(default=UNSET, alias="NextToken")
+    """The token to include in another request to get the next page of items. This value is null when there are no more
+    items to return."""
+
+    max_results: Optional[int] = Field(default=UNSET, alias="MaxResults")
+    """The maximum number of items to return for this request. To get the next page of items, make another request with
+    the token returned in the output. For more information, see Pagination."""
+
+
+class DescribeSpotFleetInstancesRequestDict(TypedDict):
+    dry_run: NotRequired[bool]
+    spot_fleet_request_id: str
+    next_token: NotRequired[str]
+    max_results: NotRequired[int]

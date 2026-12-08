@@ -1,0 +1,73 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class MetricMetricValue(str, Enum):
+    """The name of the metric."""
+
+    RESERVATION_TOTAL_CAPACITY_HRS_VCPU = "reservation-total-capacity-hrs-vcpu"
+    RESERVATION_TOTAL_CAPACITY_HRS_INST = "reservation-total-capacity-hrs-inst"
+    RESERVATION_MAX_SIZE_VCPU = "reservation-max-size-vcpu"
+    RESERVATION_MAX_SIZE_INST = "reservation-max-size-inst"
+    RESERVATION_MIN_SIZE_VCPU = "reservation-min-size-vcpu"
+    RESERVATION_MIN_SIZE_INST = "reservation-min-size-inst"
+    RESERVATION_UNUSED_TOTAL_CAPACITY_HRS_VCPU = "reservation-unused-total-capacity-hrs-vcpu"
+    RESERVATION_UNUSED_TOTAL_CAPACITY_HRS_INST = "reservation-unused-total-capacity-hrs-inst"
+    RESERVATION_UNUSED_TOTAL_ESTIMATED_COST = "reservation-unused-total-estimated-cost"
+    RESERVATION_MAX_UNUSED_SIZE_VCPU = "reservation-max-unused-size-vcpu"
+    RESERVATION_MAX_UNUSED_SIZE_INST = "reservation-max-unused-size-inst"
+    RESERVATION_MIN_UNUSED_SIZE_VCPU = "reservation-min-unused-size-vcpu"
+    RESERVATION_MIN_UNUSED_SIZE_INST = "reservation-min-unused-size-inst"
+    RESERVATION_MAX_UTILIZATION = "reservation-max-utilization"
+    RESERVATION_MIN_UTILIZATION = "reservation-min-utilization"
+    RESERVATION_AVG_UTILIZATION_VCPU = "reservation-avg-utilization-vcpu"
+    RESERVATION_AVG_UTILIZATION_INST = "reservation-avg-utilization-inst"
+    RESERVATION_TOTAL_COUNT = "reservation-total-count"
+    RESERVATION_TOTAL_ESTIMATED_COST = "reservation-total-estimated-cost"
+    RESERVATION_AVG_FUTURE_SIZE_VCPU = "reservation-avg-future-size-vcpu"
+    RESERVATION_AVG_FUTURE_SIZE_INST = "reservation-avg-future-size-inst"
+    RESERVATION_MIN_FUTURE_SIZE_VCPU = "reservation-min-future-size-vcpu"
+    RESERVATION_MIN_FUTURE_SIZE_INST = "reservation-min-future-size-inst"
+    RESERVATION_MAX_FUTURE_SIZE_VCPU = "reservation-max-future-size-vcpu"
+    RESERVATION_MAX_FUTURE_SIZE_INST = "reservation-max-future-size-inst"
+    RESERVATION_AVG_COMMITTED_SIZE_VCPU = "reservation-avg-committed-size-vcpu"
+    RESERVATION_AVG_COMMITTED_SIZE_INST = "reservation-avg-committed-size-inst"
+    RESERVATION_MAX_COMMITTED_SIZE_VCPU = "reservation-max-committed-size-vcpu"
+    RESERVATION_MAX_COMMITTED_SIZE_INST = "reservation-max-committed-size-inst"
+    RESERVATION_MIN_COMMITTED_SIZE_VCPU = "reservation-min-committed-size-vcpu"
+    RESERVATION_MIN_COMMITTED_SIZE_INST = "reservation-min-committed-size-inst"
+    RESERVED_TOTAL_USAGE_HRS_VCPU = "reserved-total-usage-hrs-vcpu"
+    RESERVED_TOTAL_USAGE_HRS_INST = "reserved-total-usage-hrs-inst"
+    RESERVED_TOTAL_ESTIMATED_COST = "reserved-total-estimated-cost"
+    UNRESERVED_TOTAL_USAGE_HRS_VCPU = "unreserved-total-usage-hrs-vcpu"
+    UNRESERVED_TOTAL_USAGE_HRS_INST = "unreserved-total-usage-hrs-inst"
+    UNRESERVED_TOTAL_ESTIMATED_COST = "unreserved-total-estimated-cost"
+    SPOT_TOTAL_USAGE_HRS_VCPU = "spot-total-usage-hrs-vcpu"
+    SPOT_TOTAL_USAGE_HRS_INST = "spot-total-usage-hrs-inst"
+    SPOT_TOTAL_ESTIMATED_COST = "spot-total-estimated-cost"
+    SPOT_AVG_RUN_TIME_BEFORE_INTERRUPTION_INST = "spot-avg-run-time-before-interruption-inst"
+    SPOT_MAX_RUN_TIME_BEFORE_INTERRUPTION_INST = "spot-max-run-time-before-interruption-inst"
+    SPOT_MIN_RUN_TIME_BEFORE_INTERRUPTION_INST = "spot-min-run-time-before-interruption-inst"
+    SPOT_TOTAL_INTERRUPTIONS_INST = "spot-total-interruptions-inst"
+    SPOT_TOTAL_INTERRUPTIONS_VCPU = "spot-total-interruptions-vcpu"
+    SPOT_TOTAL_COUNT_INST = "spot-total-count-inst"
+    SPOT_TOTAL_COUNT_VCPU = "spot-total-count-vcpu"
+    SPOT_INTERRUPTION_RATE_INST = "spot-interruption-rate-inst"
+    SPOT_INTERRUPTION_RATE_VCPU = "spot-interruption-rate-vcpu"
+    CAPACITY_TOTAL_REQUESTED_VCPU = "capacity-total-requested-vcpu"
+    CAPACITY_TOTAL_FULFILLED_VCPU = "capacity-total-fulfilled-vcpu"
+    SPOT_CAPACITY_TOTAL_REQUESTED_VCPU = "spot-capacity-total-requested-vcpu"
+    SPOT_CAPACITY_TOTAL_FULFILLED_VCPU = "spot-capacity-total-fulfilled-vcpu"
+    CAPACITY_REQUEST_FULFILLMENT_RATE = "capacity-request-fulfillment-rate"
+    AVG_INST_AZ_COUNT_PER_REQUESTED_VCPU = "avg-inst-az-count-per-requested-vcpu"
+    INST_AZ_FULFILLMENT_RATE = "inst-az-fulfillment-rate"
+    SPOT_CAPACITY_REQUEST_FULFILLMENT_RATE = "spot-capacity-request-fulfillment-rate"
+    SPOT_AVG_INST_AZ_COUNT_PER_REQUESTED_VCPU = "spot-avg-inst-az-count-per-requested-vcpu"
+    SPOT_INST_AZ_FULFILLMENT_RATE = "spot-inst-az-fulfillment-rate"
+
+    __str__ = str.__str__
+
+
+MetricMetricValueOrStr: TypeAlias = Annotated[MetricMetricValue | str, open_enum_validator(MetricMetricValue)]

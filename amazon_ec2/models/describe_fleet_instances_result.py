@@ -1,0 +1,25 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+from .active_instance import ActiveInstance, ActiveInstanceDict
+
+
+class DescribeFleetInstancesResult(SdkBaseModel):
+    active_instances: Optional[list[ActiveInstance]] = Field(default=UNSET, alias="ActiveInstances")
+    """The running instances. This list is refreshed periodically and might be out of date."""
+
+    next_token: Optional[str] = Field(default=UNSET, alias="NextToken")
+    """The token to include in another request to get the next page of items. This value is null when there are no more
+    items to return."""
+
+    fleet_id: Optional[str] = Field(default=UNSET, alias="FleetId")
+    """The ID of the EC2 Fleet."""
+
+
+class DescribeFleetInstancesResultDict(TypedDict):
+    active_instances: NotRequired[list[ActiveInstanceDict]]
+    next_token: NotRequired[str]
+    fleet_id: NotRequired[str]

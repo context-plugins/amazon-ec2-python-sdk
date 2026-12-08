@@ -1,0 +1,3684 @@
+from .accelerator_manufacturer import AcceleratorManufacturer, AcceleratorManufacturerOrStr
+from .accelerator_name import AcceleratorName, AcceleratorNameOrStr
+from .accelerator_type import AcceleratorType, AcceleratorTypeOrStr
+from .activity_status import ActivityStatus, ActivityStatusOrStr
+from .activity_status_amazon_elastic_compute_cloud_spot_fleet_request_api import (
+    ActivityStatusAmazonElasticComputeCloudSpotFleetRequestApi,
+    ActivityStatusAmazonElasticComputeCloudSpotFleetRequestApiOrStr,
+)
+from .add_network_service import AddNetworkService, AddNetworkServiceOrStr
+from .address_family import AddressFamily, AddressFamilyOrStr
+from .address_family_amazon_elastic_compute_cloud_ipam_prefix_list_resolver_api import (
+    AddressFamilyAmazonElasticComputeCloudIpamPrefixListResolverApi,
+    AddressFamilyAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr,
+)
+from .address_family_ipam_pool import AddressFamilyIpamPool, AddressFamilyIpamPoolOrStr
+from .address_family_ipam_prefix_list_resolver import (
+    AddressFamilyIpamPrefixListResolver,
+    AddressFamilyIpamPrefixListResolverOrStr,
+)
+from .address_transfer_status import AddressTransferStatus, AddressTransferStatusOrStr
+from .address_type import AddressType, AddressTypeOrStr
+from .adjustment_status import AdjustmentStatus, AdjustmentStatusOrStr
+from .adjustment_status_modify_capacity_reservation_result import (
+    AdjustmentStatusModifyCapacityReservationResult,
+    AdjustmentStatusModifyCapacityReservationResultOrStr,
+)
+from .advertisement_type import AdvertisementType, AdvertisementTypeOrStr
+from .advertisement_type_ipam_route_protection_finding import (
+    AdvertisementTypeIpamRouteProtectionFinding,
+    AdvertisementTypeIpamRouteProtectionFindingOrStr,
+)
+from .affinity import Affinity, AffinityOrStr
+from .aggregate_score import AggregateScore, AggregateScoreOrStr
+from .aggregation import Aggregation, AggregationOrStr
+from .aggregation_variant_yksfdd import AggregationVariantYksfdd, AggregationVariantYksfddOrStr
+from .allocation_strategy import AllocationStrategy, AllocationStrategyOrStr
+from .allocation_strategy_amazon_elastic_compute_cloud_operations_api import (
+    AllocationStrategyAmazonElasticComputeCloudOperationsApi,
+    AllocationStrategyAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .allocation_strategy_prioritized import AllocationStrategyPrioritized, AllocationStrategyPrioritizedOrStr
+from .allocation_strategy_prioritized_without_lowestprice import (
+    AllocationStrategyPrioritizedWithoutLowestprice,
+    AllocationStrategyPrioritizedWithoutLowestpriceOrStr,
+)
+from .allocation_type import AllocationType, AllocationTypeOrStr
+from .allowed_images_settings_state import AllowedImagesSettingsState, AllowedImagesSettingsStateOrStr
+from .allowed_images_settings_state_enable_allowed_images_settings_result import (
+    AllowedImagesSettingsStateEnableAllowedImagesSettingsResult,
+    AllowedImagesSettingsStateEnableAllowedImagesSettingsResultOrStr,
+)
+from .allowed_images_settings_state_enabled import (
+    AllowedImagesSettingsStateEnabled,
+    AllowedImagesSettingsStateEnabledOrStr,
+)
+from .allows_multiple_instance_types import AllowsMultipleInstanceTypes, AllowsMultipleInstanceTypesOrStr
+from .amd_sev_snp import AmdSevSnp, AmdSevSnpOrStr
+from .amd_sev_snp_amazon_elastic_compute_cloud_launch_template_version_api import (
+    AmdSevSnpAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    AmdSevSnpAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .amd_sev_snp_amazon_elastic_compute_cloud_operations_api import (
+    AmdSevSnpAmazonElasticComputeCloudOperationsApi,
+    AmdSevSnpAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .amd_sev_snp_cpu_options_request import AmdSevSnpCpuOptionsRequest, AmdSevSnpCpuOptionsRequestOrStr
+from .amd_sev_snp_launch_template_cpu_options import (
+    AmdSevSnpLaunchTemplateCpuOptions,
+    AmdSevSnpLaunchTemplateCpuOptionsOrStr,
+)
+from .analysis_status import AnalysisStatus, AnalysisStatusOrStr
+from .announcement_direction import AnnouncementDirection, AnnouncementDirectionOrStr
+from .apple_internal import AppleInternal, AppleInternalOrStr
+from .apple_internal_mac_system_integrity_protection_configuration_request import (
+    AppleInternalMacSystemIntegrityProtectionConfigurationRequest,
+    AppleInternalMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .appliance_mode_support import ApplianceModeSupport, ApplianceModeSupportOrStr
+from .appliance_mode_support_variant_vsasqk import (
+    ApplianceModeSupportVariantVsasqk,
+    ApplianceModeSupportVariantVsasqkOrStr,
+)
+from .apply_cancellation_charges import ApplyCancellationCharges, ApplyCancellationChargesOrStr
+from .architecture import Architecture, ArchitectureOrStr
+from .architecture_import_instance_launch_specification import (
+    ArchitectureImportInstanceLaunchSpecification,
+    ArchitectureImportInstanceLaunchSpecificationOrStr,
+)
+from .architecture_type import ArchitectureType, ArchitectureTypeOrStr
+from .architecture_variant_dryvnq import ArchitectureVariantDryvnq, ArchitectureVariantDryvnqOrStr
+from .association_status_amazon_elastic_compute_cloud_operations_api import (
+    AssociationStatusAmazonElasticComputeCloudOperationsApi,
+    AssociationStatusAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .association_type import AssociationType, AssociationTypeOrStr
+from .attachment_limit_type import AttachmentLimitType, AttachmentLimitTypeOrStr
+from .attachment_state import AttachmentState, AttachmentStateOrStr
+from .attachment_type import AttachmentType, AttachmentTypeOrStr
+from .attribute import Attribute, AttributeOrStr
+from .attribute_amazon_elastic_compute_cloud_image_attribute_api import (
+    AttributeAmazonElasticComputeCloudImageAttributeApi,
+    AttributeAmazonElasticComputeCloudImageAttributeApiOrStr,
+)
+from .attribute_amazon_elastic_compute_cloud_instance_attribute_api import (
+    AttributeAmazonElasticComputeCloudInstanceAttributeApi,
+    AttributeAmazonElasticComputeCloudInstanceAttributeApiOrStr,
+)
+from .attribute_amazon_elastic_compute_cloud_network_interface_attribute_api import (
+    AttributeAmazonElasticComputeCloudNetworkInterfaceAttributeApi,
+    AttributeAmazonElasticComputeCloudNetworkInterfaceAttributeApiOrStr,
+)
+from .attribute_amazon_elastic_compute_cloud_operations_api import (
+    AttributeAmazonElasticComputeCloudOperationsApi,
+    AttributeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .attribute_amazon_elastic_compute_cloud_snapshot_attribute_api import (
+    AttributeAmazonElasticComputeCloudSnapshotAttributeApi,
+    AttributeAmazonElasticComputeCloudSnapshotAttributeApiOrStr,
+)
+from .attribute_auto_enable_io import AttributeAutoEnableIo, AttributeAutoEnableIoOrStr
+from .attribute_enable_dns_support import AttributeEnableDnsSupport, AttributeEnableDnsSupportOrStr
+from .attribute_name import AttributeName, AttributeNameOrStr
+from .attribute_variant_gebnos import AttributeVariantGebnos, AttributeVariantGebnosOrStr
+from .attribute_variant_gvfcuc import AttributeVariantGvfcuc, AttributeVariantGvfcucOrStr
+from .attribute_variant_jpnznk import AttributeVariantJpnznk, AttributeVariantJpnznkOrStr
+from .attribute_variant_nefrlf import AttributeVariantNefrlf, AttributeVariantNefrlfOrStr
+from .attribute_variant_vfyixn import AttributeVariantVfyixn, AttributeVariantVfyixnOrStr
+from .attribute_without_description import AttributeWithoutDescription, AttributeWithoutDescriptionOrStr
+from .auto_accept_shared_associations import AutoAcceptSharedAssociations, AutoAcceptSharedAssociationsOrStr
+from .auto_accept_shared_associations_transit_gateway_multicast_domain_options import (
+    AutoAcceptSharedAssociationsTransitGatewayMulticastDomainOptions,
+    AutoAcceptSharedAssociationsTransitGatewayMulticastDomainOptionsOrStr,
+)
+from .auto_accept_shared_attachments import AutoAcceptSharedAttachments, AutoAcceptSharedAttachmentsOrStr
+from .auto_accept_shared_attachments_modify_transit_gateway_options import (
+    AutoAcceptSharedAttachmentsModifyTransitGatewayOptions,
+    AutoAcceptSharedAttachmentsModifyTransitGatewayOptionsOrStr,
+)
+from .auto_accept_shared_attachments_transit_gateway_options import (
+    AutoAcceptSharedAttachmentsTransitGatewayOptions,
+    AutoAcceptSharedAttachmentsTransitGatewayOptionsOrStr,
+)
+from .auto_placement import AutoPlacement, AutoPlacementOrStr
+from .auto_placement_host import AutoPlacementHost, AutoPlacementHostOrStr
+from .auto_placement_variant_qpcett import AutoPlacementVariantQpcett, AutoPlacementVariantQpcettOrStr
+from .auto_provision_zones import AutoProvisionZones, AutoProvisionZonesOrStr
+from .auto_recovery import AutoRecovery, AutoRecoveryOrStr
+from .auto_recovery_instance_maintenance_options_request import (
+    AutoRecoveryInstanceMaintenanceOptionsRequest,
+    AutoRecoveryInstanceMaintenanceOptionsRequestOrStr,
+)
+from .auto_recovery_launch_template_instance_maintenance_options import (
+    AutoRecoveryLaunchTemplateInstanceMaintenanceOptions,
+    AutoRecoveryLaunchTemplateInstanceMaintenanceOptionsOrStr,
+)
+from .auto_recovery_modify_instance_maintenance_options_result import (
+    AutoRecoveryModifyInstanceMaintenanceOptionsResult,
+    AutoRecoveryModifyInstanceMaintenanceOptionsResultOrStr,
+)
+from .auto_scaling_ips import AutoScalingIps, AutoScalingIpsOrStr
+from .availability_mode import AvailabilityMode, AvailabilityModeOrStr
+from .availability_mode_nat_gateway import AvailabilityModeNatGateway, AvailabilityModeNatGatewayOrStr
+from .aws_service import AwsService, AwsServiceOrStr
+from .bandwidth_weighting import BandwidthWeighting, BandwidthWeightingOrStr
+from .bandwidth_weighting_amazon_elastic_compute_cloud_operations_api import (
+    BandwidthWeightingAmazonElasticComputeCloudOperationsApi,
+    BandwidthWeightingAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .bandwidth_weighting_instance_network_performance_options_request import (
+    BandwidthWeightingInstanceNetworkPerformanceOptionsRequest,
+    BandwidthWeightingInstanceNetworkPerformanceOptionsRequestOrStr,
+)
+from .bandwidth_weighting_launch_template_network_performance_options import (
+    BandwidthWeightingLaunchTemplateNetworkPerformanceOptions,
+    BandwidthWeightingLaunchTemplateNetworkPerformanceOptionsOrStr,
+)
+from .bandwidth_weighting_modify_instance_network_performance_result import (
+    BandwidthWeightingModifyInstanceNetworkPerformanceResult,
+    BandwidthWeightingModifyInstanceNetworkPerformanceResultOrStr,
+)
+from .bandwidth_weighting_variant_xywwzq import BandwidthWeightingVariantXywwzq, BandwidthWeightingVariantXywwzqOrStr
+from .bare_metal import BareMetal, BareMetalOrStr
+from .base_system import BaseSystem, BaseSystemOrStr
+from .base_system_mac_system_integrity_protection_configuration_request import (
+    BaseSystemMacSystemIntegrityProtectionConfigurationRequest,
+    BaseSystemMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .bgp_status import BgpStatus, BgpStatusOrStr
+from .boot_mode import BootMode, BootModeOrStr
+from .boot_mode_amazon_elastic_compute_cloud_instances_api import (
+    BootModeAmazonElasticComputeCloudInstancesApi,
+    BootModeAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .boot_mode_amazon_elastic_compute_cloud_operations_api import (
+    BootModeAmazonElasticComputeCloudOperationsApi,
+    BootModeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .boot_mode_override import BootModeOverride, BootModeOverrideOrStr
+from .boot_mode_variant_enkyxs import BootModeVariantEnkyxs, BootModeVariantEnkyxsOrStr
+from .boot_mode_variant_kqcoio import BootModeVariantKqcoio, BootModeVariantKqcoioOrStr
+from .burstable_performance import BurstablePerformance, BurstablePerformanceOrStr
+from .cancellation_type import CancellationType, CancellationTypeOrStr
+from .capacity_block_extension_status import CapacityBlockExtensionStatus, CapacityBlockExtensionStatusOrStr
+from .capacity_manager_status import CapacityManagerStatus, CapacityManagerStatusOrStr
+from .capacity_manager_status_enable_capacity_manager_result import (
+    CapacityManagerStatusEnableCapacityManagerResult,
+    CapacityManagerStatusEnableCapacityManagerResultOrStr,
+)
+from .capacity_manager_status_get_capacity_manager_attributes_result import (
+    CapacityManagerStatusGetCapacityManagerAttributesResult,
+    CapacityManagerStatusGetCapacityManagerAttributesResultOrStr,
+)
+from .capacity_manager_status_update_capacity_manager_organizations_access_result import (
+    CapacityManagerStatusUpdateCapacityManagerOrganizationsAccessResult,
+    CapacityManagerStatusUpdateCapacityManagerOrganizationsAccessResultOrStr,
+)
+from .capacity_reservation_preference import CapacityReservationPreference, CapacityReservationPreferenceOrStr
+from .capacity_reservation_preference_amazon_elastic_compute_cloud_launch_template_version_api import (
+    CapacityReservationPreferenceAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    CapacityReservationPreferenceAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .capacity_reservation_preference_capacity_reservation_specification_response import (
+    CapacityReservationPreferenceCapacityReservationSpecificationResponse,
+    CapacityReservationPreferenceCapacityReservationSpecificationResponseOrStr,
+)
+from .capacity_reservation_preference_launch_template_capacity_reservation_specification_response import (
+    CapacityReservationPreferenceLaunchTemplateCapacityReservationSpecificationResponse,
+    CapacityReservationPreferenceLaunchTemplateCapacityReservationSpecificationResponseOrStr,
+)
+from .capacity_unit import CapacityUnit, CapacityUnitOrStr
+from .chronological_order import ChronologicalOrder, ChronologicalOrderOrStr
+from .code import Code, CodeOrStr
+from .code_amazon_elastic_compute_cloud_client_vpn_route_api import (
+    CodeAmazonElasticComputeCloudClientVpnRouteApi,
+    CodeAmazonElasticComputeCloudClientVpnRouteApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_client_vpn_target_network_api import (
+    CodeAmazonElasticComputeCloudClientVpnTargetNetworkApi,
+    CodeAmazonElasticComputeCloudClientVpnTargetNetworkApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_fleet_api import (
+    CodeAmazonElasticComputeCloudFleetApi,
+    CodeAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_fpga_image_api import (
+    CodeAmazonElasticComputeCloudFpgaImageApi,
+    CodeAmazonElasticComputeCloudFpgaImageApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_instances_api import (
+    CodeAmazonElasticComputeCloudInstancesApi,
+    CodeAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_launch_template_version_api import (
+    CodeAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    CodeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_operations_api import (
+    CodeAmazonElasticComputeCloudOperationsApi,
+    CodeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_spot_fleet_request_api import (
+    CodeAmazonElasticComputeCloudSpotFleetRequestApi,
+    CodeAmazonElasticComputeCloudSpotFleetRequestApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_verified_access_endpoint_api import (
+    CodeAmazonElasticComputeCloudVerifiedAccessEndpointApi,
+    CodeAmazonElasticComputeCloudVerifiedAccessEndpointApiOrStr,
+)
+from .code_amazon_elastic_compute_cloud_vpc_peering_connection_api import (
+    CodeAmazonElasticComputeCloudVpcPeeringConnectionApi,
+    CodeAmazonElasticComputeCloudVpcPeeringConnectionApiOrStr,
+)
+from .code_client_certificate_revocation_list_status import (
+    CodeClientCertificateRevocationListStatus,
+    CodeClientCertificateRevocationListStatusOrStr,
+)
+from .code_client_vpn_connection_status import CodeClientVpnConnectionStatus, CodeClientVpnConnectionStatusOrStr
+from .code_client_vpn_endpoint_status import CodeClientVpnEndpointStatus, CodeClientVpnEndpointStatusOrStr
+from .code_delete_queued_reserved_instances_error import (
+    CodeDeleteQueuedReservedInstancesError,
+    CodeDeleteQueuedReservedInstancesErrorOrStr,
+)
+from .code_instance_status_event import CodeInstanceStatusEvent, CodeInstanceStatusEventOrStr
+from .code_ipam_discovery_failure_reason import CodeIpamDiscoveryFailureReason, CodeIpamDiscoveryFailureReasonOrStr
+from .code_ipam_pool_cidr_failure_reason import CodeIpamPoolCidrFailureReason, CodeIpamPoolCidrFailureReasonOrStr
+from .code_unsuccessful_instance_credit_specification_item_error import (
+    CodeUnsuccessfulInstanceCreditSpecificationItemError,
+    CodeUnsuccessfulInstanceCreditSpecificationItemErrorOrStr,
+)
+from .code_verified_access_log_delivery_status import (
+    CodeVerifiedAccessLogDeliveryStatus,
+    CodeVerifiedAccessLogDeliveryStatusOrStr,
+)
+from .comparison import Comparison, ComparisonOrStr
+from .compliance_status import ComplianceStatus, ComplianceStatusOrStr
+from .configuration_state import ConfigurationState, ConfigurationStateOrStr
+from .configuration_state_amazon_elastic_compute_cloud_local_gateway_virtual_interface_group_api import (
+    ConfigurationStateAmazonElasticComputeCloudLocalGatewayVirtualInterfaceGroupApi,
+    ConfigurationStateAmazonElasticComputeCloudLocalGatewayVirtualInterfaceGroupApiOrStr,
+)
+from .configuration_state_amazon_elastic_compute_cloud_operations_api import (
+    ConfigurationStateAmazonElasticComputeCloudOperationsApi,
+    ConfigurationStateAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .connection_notification_state import ConnectionNotificationState, ConnectionNotificationStateOrStr
+from .connection_notification_type import ConnectionNotificationType, ConnectionNotificationTypeOrStr
+from .connectivity_type import ConnectivityType, ConnectivityTypeOrStr
+from .connectivity_type_nat_gateway import ConnectivityTypeNatGateway, ConnectivityTypeNatGatewayOrStr
+from .container_format import ContainerFormat, ContainerFormatOrStr
+from .copy_tags_from_source import CopyTagsFromSource, CopyTagsFromSourceOrStr
+from .cpu_manufacturer import CpuManufacturer, CpuManufacturerOrStr
+from .currency_code import CurrencyCode, CurrencyCodeOrStr
+from .currency_code_amazon_elastic_compute_cloud_reserved_instances_listing_api import (
+    CurrencyCodeAmazonElasticComputeCloudReservedInstancesListingApi,
+    CurrencyCodeAmazonElasticComputeCloudReservedInstancesListingApiOrStr,
+)
+from .currency_code_host_reservation import CurrencyCodeHostReservation, CurrencyCodeHostReservationOrStr
+from .currency_code_purchase import CurrencyCodePurchase, CurrencyCodePurchaseOrStr
+from .currency_code_reserved_instance_limit_price import (
+    CurrencyCodeReservedInstanceLimitPrice,
+    CurrencyCodeReservedInstanceLimitPriceOrStr,
+)
+from .currency_code_reserved_instances import CurrencyCodeReservedInstances, CurrencyCodeReservedInstancesOrStr
+from .currency_code_reserved_instances_offering import (
+    CurrencyCodeReservedInstancesOffering,
+    CurrencyCodeReservedInstancesOfferingOrStr,
+)
+from .currency_code_variant_ebcave import CurrencyCodeVariantEbcave, CurrencyCodeVariantEbcaveOrStr
+from .currency_code_variant_vwvmsd import CurrencyCodeVariantVwvmsd, CurrencyCodeVariantVwvmsdOrStr
+from .current_fleet_state import CurrentFleetState, CurrentFleetStateOrStr
+from .current_fleet_state_amazon_elastic_compute_cloud_fleet_api import (
+    CurrentFleetStateAmazonElasticComputeCloudFleetApi,
+    CurrentFleetStateAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .current_instance_boot_mode import CurrentInstanceBootMode, CurrentInstanceBootModeOrStr
+from .current_spot_fleet_request_state import CurrentSpotFleetRequestState, CurrentSpotFleetRequestStateOrStr
+from .d_trace_restrictions import DTraceRestrictions, DTraceRestrictionsOrStr
+from .d_trace_restrictions_mac_system_integrity_protection_configuration_request import (
+    DTraceRestrictionsMacSystemIntegrityProtectionConfigurationRequest,
+    DTraceRestrictionsMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .debugging_restrictions import DebuggingRestrictions, DebuggingRestrictionsOrStr
+from .debugging_restrictions_mac_system_integrity_protection_configuration_request import (
+    DebuggingRestrictionsMacSystemIntegrityProtectionConfigurationRequest,
+    DebuggingRestrictionsMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .default_route_table_association import DefaultRouteTableAssociation, DefaultRouteTableAssociationOrStr
+from .default_route_table_association_modify_transit_gateway_options import (
+    DefaultRouteTableAssociationModifyTransitGatewayOptions,
+    DefaultRouteTableAssociationModifyTransitGatewayOptionsOrStr,
+)
+from .default_route_table_association_transit_gateway_options import (
+    DefaultRouteTableAssociationTransitGatewayOptions,
+    DefaultRouteTableAssociationTransitGatewayOptionsOrStr,
+)
+from .default_route_table_propagation import DefaultRouteTablePropagation, DefaultRouteTablePropagationOrStr
+from .default_route_table_propagation_modify_transit_gateway_options import (
+    DefaultRouteTablePropagationModifyTransitGatewayOptions,
+    DefaultRouteTablePropagationModifyTransitGatewayOptionsOrStr,
+)
+from .default_route_table_propagation_transit_gateway_options import (
+    DefaultRouteTablePropagationTransitGatewayOptions,
+    DefaultRouteTablePropagationTransitGatewayOptionsOrStr,
+)
+from .default_target_capacity_type import DefaultTargetCapacityType, DefaultTargetCapacityTypeOrStr
+from .default_visibility import DefaultVisibility, DefaultVisibilityOrStr
+from .default_visibility_variant_cagary import DefaultVisibilityVariantCagary, DefaultVisibilityVariantCagaryOrStr
+from .delivery_preference import DeliveryPreference, DeliveryPreferenceOrStr
+from .delivery_preference_variant_apisep import DeliveryPreferenceVariantApisep, DeliveryPreferenceVariantApisepOrStr
+from .destination_transit_gateway_attachment_type import (
+    DestinationTransitGatewayAttachmentType,
+    DestinationTransitGatewayAttachmentTypeOrStr,
+)
+from .destination_transit_gateway_attachment_type_transit_gateway_metering_policy_rule import (
+    DestinationTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRule,
+    DestinationTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRuleOrStr,
+)
+from .device_trust_provider import DeviceTrustProvider, DeviceTrustProviderOrStr
+from .device_trust_provider_type import DeviceTrustProviderType, DeviceTrustProviderTypeOrStr
+from .device_trust_provider_type_variant_qbnwoa import (
+    DeviceTrustProviderTypeVariantQbnwoa,
+    DeviceTrustProviderTypeVariantQbnwoaOrStr,
+)
+from .dimension import Dimension, DimensionOrStr
+from .disk_image_format import DiskImageFormat, DiskImageFormatOrStr
+from .disk_image_format_amazon_elastic_compute_cloud_operations_api import (
+    DiskImageFormatAmazonElasticComputeCloudOperationsApi,
+    DiskImageFormatAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .disk_image_format_export_image_result import (
+    DiskImageFormatExportImageResult,
+    DiskImageFormatExportImageResultOrStr,
+)
+from .dns_record_ip_type import DnsRecordIpType, DnsRecordIpTypeOrStr
+from .dns_support import DnsSupport, DnsSupportOrStr
+from .dns_support_modify_transit_gateway_options import (
+    DnsSupportModifyTransitGatewayOptions,
+    DnsSupportModifyTransitGatewayOptionsOrStr,
+)
+from .dns_support_transit_gateway_options import DnsSupportTransitGatewayOptions, DnsSupportTransitGatewayOptionsOrStr
+from .dns_support_variant_bgusuy import DnsSupportVariantBgusuy, DnsSupportVariantBgusuyOrStr
+from .domain import Domain, DomainOrStr
+from .dynamic_routing import DynamicRouting, DynamicRoutingOrStr
+from .dynamic_routing_create_transit_gateway_peering_attachment_request_options import (
+    DynamicRoutingCreateTransitGatewayPeeringAttachmentRequestOptions,
+    DynamicRoutingCreateTransitGatewayPeeringAttachmentRequestOptionsOrStr,
+)
+from .ebs_optimized_support import EbsOptimizedSupport, EbsOptimizedSupportOrStr
+from .egress_only_internet_gateway_amazon_elastic_compute_cloud_operations_api import (
+    EgressOnlyInternetGatewayAmazonElasticComputeCloudOperationsApi,
+    EgressOnlyInternetGatewayAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .egress_only_internet_gateway_enable import EgressOnlyInternetGatewayEnable, EgressOnlyInternetGatewayEnableOrStr
+from .egress_only_internet_gateway_exclusion import (
+    EgressOnlyInternetGatewayExclusion,
+    EgressOnlyInternetGatewayExclusionOrStr,
+)
+from .elastic_file_system import ElasticFileSystem, ElasticFileSystemOrStr
+from .elastic_file_system_enable import ElasticFileSystemEnable, ElasticFileSystemEnableOrStr
+from .elastic_file_system_exclusion import ElasticFileSystemExclusion, ElasticFileSystemExclusionOrStr
+from .elastic_gpu_state import ElasticGpuState, ElasticGpuStateOrStr
+from .ena_support import EnaSupport, EnaSupportOrStr
+from .encryption_state import EncryptionState, EncryptionStateOrStr
+from .encryption_support import EncryptionSupport, EncryptionSupportOrStr
+from .encryption_support_ebs_info import EncryptionSupportEbsInfo, EncryptionSupportEbsInfoOrStr
+from .encryption_support_modify_transit_gateway_options import (
+    EncryptionSupportModifyTransitGatewayOptions,
+    EncryptionSupportModifyTransitGatewayOptionsOrStr,
+)
+from .end_date_type import EndDateType, EndDateTypeOrStr
+from .end_date_type_variant_geceun import EndDateTypeVariantGeceun, EndDateTypeVariantGeceunOrStr
+from .end_date_type_variant_wkasrq import EndDateTypeVariantWkasrq, EndDateTypeVariantWkasrqOrStr
+from .end_week_day import EndWeekDay, EndWeekDayOrStr
+from .endpoint_ip_address_type import EndpointIpAddressType, EndpointIpAddressTypeOrStr
+from .endpoint_ip_address_type_variant_crqell import (
+    EndpointIpAddressTypeVariantCrqell,
+    EndpointIpAddressTypeVariantCrqellOrStr,
+)
+from .endpoint_type import EndpointType, EndpointTypeOrStr
+from .endpoint_type_verified_access_endpoint import (
+    EndpointTypeVerifiedAccessEndpoint,
+    EndpointTypeVerifiedAccessEndpointOrStr,
+)
+from .event_type import EventType, EventTypeOrStr
+from .event_type_fleet_request_change import EventTypeFleetRequestChange, EventTypeFleetRequestChangeOrStr
+from .event_type_history_record import EventTypeHistoryRecord, EventTypeHistoryRecordOrStr
+from .event_type_history_record_entry import EventTypeHistoryRecordEntry, EventTypeHistoryRecordEntryOrStr
+from .excess_capacity_termination_policy import ExcessCapacityTerminationPolicy, ExcessCapacityTerminationPolicyOrStr
+from .excess_capacity_termination_policy_amazon_elastic_compute_cloud_operations_api import (
+    ExcessCapacityTerminationPolicyAmazonElasticComputeCloudOperationsApi,
+    ExcessCapacityTerminationPolicyAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .excess_capacity_termination_policy_fleet_data import (
+    ExcessCapacityTerminationPolicyFleetData,
+    ExcessCapacityTerminationPolicyFleetDataOrStr,
+)
+from .excess_capacity_termination_policy_variant_dnxhev import (
+    ExcessCapacityTerminationPolicyVariantDnxhev,
+    ExcessCapacityTerminationPolicyVariantDnxhevOrStr,
+)
+from .exclusions_allowed import ExclusionsAllowed, ExclusionsAllowedOrStr
+from .file_format import FileFormat, FileFormatOrStr
+from .file_format_destination_options_response import (
+    FileFormatDestinationOptionsResponse,
+    FileFormatDestinationOptionsResponseOrStr,
+)
+from .filesystem_protections import FilesystemProtections, FilesystemProtectionsOrStr
+from .filesystem_protections_mac_system_integrity_protection_configuration_request import (
+    FilesystemProtectionsMacSystemIntegrityProtectionConfigurationRequest,
+    FilesystemProtectionsMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .findings_found import FindingsFound, FindingsFoundOrStr
+from .fleet_state import FleetState, FleetStateOrStr
+from .flexible_ena_queues_support import FlexibleEnaQueuesSupport, FlexibleEnaQueuesSupportOrStr
+from .format import Format, FormatOrStr
+from .frequency import Frequency, FrequencyOrStr
+from .gateway_association_state import GatewayAssociationState, GatewayAssociationStateOrStr
+from .group import Group, GroupOrStr
+from .group_amazon_elastic_compute_cloud_snapshot_attribute_api import (
+    GroupAmazonElasticComputeCloudSnapshotAttributeApi,
+    GroupAmazonElasticComputeCloudSnapshotAttributeApiOrStr,
+)
+from .group_by import GroupBy, GroupByOrStr
+from .ha_status import HaStatus, HaStatusOrStr
+from .highest_finding_severity_label import HighestFindingSeverityLabel, HighestFindingSeverityLabelOrStr
+from .host_maintenance import HostMaintenance, HostMaintenanceOrStr
+from .host_maintenance_host import HostMaintenanceHost, HostMaintenanceHostOrStr
+from .host_recovery import HostRecovery, HostRecoveryOrStr
+from .host_recovery_host import HostRecoveryHost, HostRecoveryHostOrStr
+from .host_recovery_variant_qeumly import HostRecoveryVariantQeumly, HostRecoveryVariantQeumlyOrStr
+from .hostname_type import HostnameType, HostnameTypeOrStr
+from .hostname_type_amazon_elastic_compute_cloud_launch_template_version_api import (
+    HostnameTypeAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    HostnameTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .hostname_type_launch_template_private_dns_name_options import (
+    HostnameTypeLaunchTemplatePrivateDnsNameOptions,
+    HostnameTypeLaunchTemplatePrivateDnsNameOptionsOrStr,
+)
+from .hostname_type_private_dns_name_options_request import (
+    HostnameTypePrivateDnsNameOptionsRequest,
+    HostnameTypePrivateDnsNameOptionsRequestOrStr,
+)
+from .hostname_type_publicdualstackdnsname import (
+    HostnameTypePublicdualstackdnsname,
+    HostnameTypePublicdualstackdnsnameOrStr,
+)
+from .http_endpoint import HttpEndpoint, HttpEndpointOrStr
+from .http_endpoint_amazon_elastic_compute_cloud_instances_api import (
+    HttpEndpointAmazonElasticComputeCloudInstancesApi,
+    HttpEndpointAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .http_endpoint_amazon_elastic_compute_cloud_launch_template_version_api import (
+    HttpEndpointAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    HttpEndpointAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .http_endpoint_amazon_elastic_compute_cloud_operations_api import (
+    HttpEndpointAmazonElasticComputeCloudOperationsApi,
+    HttpEndpointAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .http_endpoint_instance_metadata_options_request import (
+    HttpEndpointInstanceMetadataOptionsRequest,
+    HttpEndpointInstanceMetadataOptionsRequestOrStr,
+)
+from .http_endpoint_instance_metadata_options_response import (
+    HttpEndpointInstanceMetadataOptionsResponse,
+    HttpEndpointInstanceMetadataOptionsResponseOrStr,
+)
+from .http_endpoint_launch_template_instance_metadata_options import (
+    HttpEndpointLaunchTemplateInstanceMetadataOptions,
+    HttpEndpointLaunchTemplateInstanceMetadataOptionsOrStr,
+)
+from .http_endpoint_nopreference import HttpEndpointNopreference, HttpEndpointNopreferenceOrStr
+from .http_endpoint_variant_vnhdgf import HttpEndpointVariantVnhdgf, HttpEndpointVariantVnhdgfOrStr
+from .http_protocol_ipv6 import HttpProtocolIpv6, HttpProtocolIpv6OrStr
+from .http_protocol_ipv6_instance_metadata_options_request import (
+    HttpProtocolIpv6InstanceMetadataOptionsRequest,
+    HttpProtocolIpv6InstanceMetadataOptionsRequestOrStr,
+)
+from .http_protocol_ipv6_instance_metadata_options_response import (
+    HttpProtocolIpv6InstanceMetadataOptionsResponse,
+    HttpProtocolIpv6InstanceMetadataOptionsResponseOrStr,
+)
+from .http_protocol_ipv6_variant_rrlnkx import HttpProtocolIpv6VariantRrlnkx, HttpProtocolIpv6VariantRrlnkxOrStr
+from .http_tokens import HttpTokens, HttpTokensOrStr
+from .http_tokens_amazon_elastic_compute_cloud_launch_template_version_api import (
+    HttpTokensAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    HttpTokensAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .http_tokens_amazon_elastic_compute_cloud_operations_api import (
+    HttpTokensAmazonElasticComputeCloudOperationsApi,
+    HttpTokensAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .http_tokens_enforced import HttpTokensEnforced, HttpTokensEnforcedOrStr
+from .http_tokens_enforced_nopreference import HttpTokensEnforcedNopreference, HttpTokensEnforcedNopreferenceOrStr
+from .http_tokens_instance_metadata_options_request import (
+    HttpTokensInstanceMetadataOptionsRequest,
+    HttpTokensInstanceMetadataOptionsRequestOrStr,
+)
+from .http_tokens_instance_metadata_options_response import (
+    HttpTokensInstanceMetadataOptionsResponse,
+    HttpTokensInstanceMetadataOptionsResponseOrStr,
+)
+from .http_tokens_nopreference import HttpTokensNopreference, HttpTokensNopreferenceOrStr
+from .http_tokens_variant_okwwhm import HttpTokensVariantOkwwhm, HttpTokensVariantOkwwhmOrStr
+from .hypervisor import Hypervisor, HypervisorOrStr
+from .hypervisor_amazon_elastic_compute_cloud_instances_api import (
+    HypervisorAmazonElasticComputeCloudInstancesApi,
+    HypervisorAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .hypervisor_amazon_elastic_compute_cloud_operations_api import (
+    HypervisorAmazonElasticComputeCloudOperationsApi,
+    HypervisorAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .igmpv2_support import Igmpv2Support, Igmpv2SupportOrStr
+from .igmpv2_support_transit_gateway_multicast_domain_options import (
+    Igmpv2SupportTransitGatewayMulticastDomainOptions,
+    Igmpv2SupportTransitGatewayMulticastDomainOptionsOrStr,
+)
+from .image_block_public_access_state import ImageBlockPublicAccessState, ImageBlockPublicAccessStateOrStr
+from .image_block_public_access_state_enable_image_block_public_access_result import (
+    ImageBlockPublicAccessStateEnableImageBlockPublicAccessResult,
+    ImageBlockPublicAccessStateEnableImageBlockPublicAccessResultOrStr,
+)
+from .image_type import ImageType, ImageTypeOrStr
+from .imds_support import ImdsSupport, ImdsSupportOrStr
+from .imds_support_variant_rznsyo import ImdsSupportVariantRznsyo, ImdsSupportVariantRznsyoOrStr
+from .ingestion_status import IngestionStatus, IngestionStatusOrStr
+from .initialization_type import InitializationType, InitializationTypeOrStr
+from .instance_family import InstanceFamily, InstanceFamilyOrStr
+from .instance_generation import InstanceGeneration, InstanceGenerationOrStr
+from .instance_health import InstanceHealth, InstanceHealthOrStr
+from .instance_initiated_shutdown_behavior import (
+    InstanceInitiatedShutdownBehavior,
+    InstanceInitiatedShutdownBehaviorOrStr,
+)
+from .instance_initiated_shutdown_behavior_response_launch_template_data import (
+    InstanceInitiatedShutdownBehaviorResponseLaunchTemplateData,
+    InstanceInitiatedShutdownBehaviorResponseLaunchTemplateDataOrStr,
+)
+from .instance_initiated_shutdown_behavior_variant_tfjxcl import (
+    InstanceInitiatedShutdownBehaviorVariantTfjxcl,
+    InstanceInitiatedShutdownBehaviorVariantTfjxclOrStr,
+)
+from .instance_interruption_behavior import InstanceInterruptionBehavior, InstanceInterruptionBehaviorOrStr
+from .instance_interruption_behavior_amazon_elastic_compute_cloud_instances_api import (
+    InstanceInterruptionBehaviorAmazonElasticComputeCloudInstancesApi,
+    InstanceInterruptionBehaviorAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .instance_interruption_behavior_amazon_elastic_compute_cloud_launch_template_version_api import (
+    InstanceInterruptionBehaviorAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    InstanceInterruptionBehaviorAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .instance_interruption_behavior_launch_template_spot_market_options import (
+    InstanceInterruptionBehaviorLaunchTemplateSpotMarketOptions,
+    InstanceInterruptionBehaviorLaunchTemplateSpotMarketOptionsOrStr,
+)
+from .instance_interruption_behavior_variant_ikysgy import (
+    InstanceInterruptionBehaviorVariantIkysgy,
+    InstanceInterruptionBehaviorVariantIkysgyOrStr,
+)
+from .instance_lifecycle import InstanceLifecycle, InstanceLifecycleOrStr
+from .instance_match_criteria import InstanceMatchCriteria, InstanceMatchCriteriaOrStr
+from .instance_match_criteria_amazon_elastic_compute_cloud_capacity_reservation_fleet_api import (
+    InstanceMatchCriteriaAmazonElasticComputeCloudCapacityReservationFleetApi,
+    InstanceMatchCriteriaAmazonElasticComputeCloudCapacityReservationFleetApiOrStr,
+)
+from .instance_match_criteria_create_capacity_reservation_fleet_result import (
+    InstanceMatchCriteriaCreateCapacityReservationFleetResult,
+    InstanceMatchCriteriaCreateCapacityReservationFleetResultOrStr,
+)
+from .instance_match_criteria_variant_ajwblb import (
+    InstanceMatchCriteriaVariantAjwblb,
+    InstanceMatchCriteriaVariantAjwblbOrStr,
+)
+from .instance_match_criteria_variant_azjdnc import (
+    InstanceMatchCriteriaVariantAzjdnc,
+    InstanceMatchCriteriaVariantAzjdncOrStr,
+)
+from .instance_metadata_tags import InstanceMetadataTags, InstanceMetadataTagsOrStr
+from .instance_metadata_tags_amazon_elastic_compute_cloud_operations_api import (
+    InstanceMetadataTagsAmazonElasticComputeCloudOperationsApi,
+    InstanceMetadataTagsAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .instance_metadata_tags_instance_metadata_options_request import (
+    InstanceMetadataTagsInstanceMetadataOptionsRequest,
+    InstanceMetadataTagsInstanceMetadataOptionsRequestOrStr,
+)
+from .instance_metadata_tags_instance_metadata_options_response import (
+    InstanceMetadataTagsInstanceMetadataOptionsResponse,
+    InstanceMetadataTagsInstanceMetadataOptionsResponseOrStr,
+)
+from .instance_metadata_tags_launch_template_instance_metadata_options import (
+    InstanceMetadataTagsLaunchTemplateInstanceMetadataOptions,
+    InstanceMetadataTagsLaunchTemplateInstanceMetadataOptionsOrStr,
+)
+from .instance_metadata_tags_nopreference import InstanceMetadataTagsNopreference, InstanceMetadataTagsNopreferenceOrStr
+from .instance_metadata_tags_variant_wrqkne import (
+    InstanceMetadataTagsVariantWrqkne,
+    InstanceMetadataTagsVariantWrqkneOrStr,
+)
+from .instance_platform import InstancePlatform, InstancePlatformOrStr
+from .instance_platform_reservation_fleet_instance_specification import (
+    InstancePlatformReservationFleetInstanceSpecification,
+    InstancePlatformReservationFleetInstanceSpecificationOrStr,
+)
+from .instance_platform_variant_fjzewc import InstancePlatformVariantFjzewc, InstancePlatformVariantFjzewcOrStr
+from .instance_tenancy import InstanceTenancy, InstanceTenancyOrStr
+from .instance_tenancy_amazon_elastic_compute_cloud_vpc_api import (
+    InstanceTenancyAmazonElasticComputeCloudVpcApi,
+    InstanceTenancyAmazonElasticComputeCloudVpcApiOrStr,
+)
+from .instance_tenancy_variant_uswtzl import InstanceTenancyVariantUswtzl, InstanceTenancyVariantUswtzlOrStr
+from .instance_tenancy_variant_vharjs import InstanceTenancyVariantVharjs, InstanceTenancyVariantVharjsOrStr
+from .instance_tenancy_vpc import InstanceTenancyVpc, InstanceTenancyVpcOrStr
+from .instance_type import InstanceType, InstanceTypeOrStr
+from .instance_type_amazon_elastic_compute_cloud_fleet_api import (
+    InstanceTypeAmazonElasticComputeCloudFleetApi,
+    InstanceTypeAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .instance_type_amazon_elastic_compute_cloud_launch_template_version_api import (
+    InstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    InstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .instance_type_import_instance_launch_specification import (
+    InstanceTypeImportInstanceLaunchSpecification,
+    InstanceTypeImportInstanceLaunchSpecificationOrStr,
+)
+from .instance_type_reservation_fleet_instance_specification import (
+    InstanceTypeReservationFleetInstanceSpecification,
+    InstanceTypeReservationFleetInstanceSpecificationOrStr,
+)
+from .instance_type_reserved_instances_configuration import (
+    InstanceTypeReservedInstancesConfiguration,
+    InstanceTypeReservedInstancesConfigurationOrStr,
+)
+from .instance_type_response_launch_template_data import (
+    InstanceTypeResponseLaunchTemplateData,
+    InstanceTypeResponseLaunchTemplateDataOrStr,
+)
+from .instance_type_variant_bbizvl import InstanceTypeVariantBbizvl, InstanceTypeVariantBbizvlOrStr
+from .instance_type_variant_bvkdml import InstanceTypeVariantBvkdml, InstanceTypeVariantBvkdmlOrStr
+from .instance_type_variant_nxayrn import InstanceTypeVariantNxayrn, InstanceTypeVariantNxayrnOrStr
+from .instance_type_variant_oztyro import InstanceTypeVariantOztyro, InstanceTypeVariantOztyroOrStr
+from .instance_type_variant_xzsykr import InstanceTypeVariantXzsykr, InstanceTypeVariantXzsykrOrStr
+from .instance_type_variant_zahtdq import InstanceTypeVariantZahtdq, InstanceTypeVariantZahtdqOrStr
+from .instance_type_variant_zyktke import InstanceTypeVariantZyktke, InstanceTypeVariantZyktkeOrStr
+from .interconnect_status import InterconnectStatus, InterconnectStatusOrStr
+from .interface_protocol import InterfaceProtocol, InterfaceProtocolOrStr
+from .interface_type import InterfaceType, InterfaceTypeOrStr
+from .interface_type_amazon_elastic_compute_cloud_network_interface_api import (
+    InterfaceTypeAmazonElasticComputeCloudNetworkInterfaceApi,
+    InterfaceTypeAmazonElasticComputeCloudNetworkInterfaceApiOrStr,
+)
+from .interface_type_amazon_elastic_compute_cloud_operations_api import (
+    InterfaceTypeAmazonElasticComputeCloudOperationsApi,
+    InterfaceTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .interface_type_launch_template_instance_secondary_interface_specification import (
+    InterfaceTypeLaunchTemplateInstanceSecondaryInterfaceSpecification,
+    InterfaceTypeLaunchTemplateInstanceSecondaryInterfaceSpecificationOrStr,
+)
+from .interface_type_network_interface import InterfaceTypeNetworkInterface, InterfaceTypeNetworkInterfaceOrStr
+from .internet_gateway_amazon_elastic_compute_cloud_operations_api import (
+    InternetGatewayAmazonElasticComputeCloudOperationsApi,
+    InternetGatewayAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .internet_gateway_block_mode import InternetGatewayBlockMode, InternetGatewayBlockModeOrStr
+from .internet_gateway_block_mode_vpc_block_public_access_options import (
+    InternetGatewayBlockModeVpcBlockPublicAccessOptions,
+    InternetGatewayBlockModeVpcBlockPublicAccessOptionsOrStr,
+)
+from .internet_gateway_enable import InternetGatewayEnable, InternetGatewayEnableOrStr
+from .internet_gateway_exclusion import InternetGatewayExclusion, InternetGatewayExclusionOrStr
+from .internet_gateway_exclusion_mode import InternetGatewayExclusionMode, InternetGatewayExclusionModeOrStr
+from .interruption_type import InterruptionType, InterruptionTypeOrStr
+from .interruption_type_create_interruptible_capacity_reservation_allocation_result import (
+    InterruptionTypeCreateInterruptibleCapacityReservationAllocationResult,
+    InterruptionTypeCreateInterruptibleCapacityReservationAllocationResultOrStr,
+)
+from .interruption_type_interruption_info import InterruptionTypeInterruptionInfo, InterruptionTypeInterruptionInfoOrStr
+from .interruption_type_update_interruptible_capacity_reservation_allocation_result import (
+    InterruptionTypeUpdateInterruptibleCapacityReservationAllocationResult,
+    InterruptionTypeUpdateInterruptibleCapacityReservationAllocationResultOrStr,
+)
+from .ip_address_type import IpAddressType, IpAddressTypeOrStr
+from .ip_address_type_amazon_elastic_compute_cloud_vpc_endpoint_api import (
+    IpAddressTypeAmazonElasticComputeCloudVpcEndpointApi,
+    IpAddressTypeAmazonElasticComputeCloudVpcEndpointApiOrStr,
+)
+from .ip_address_type_ec2_instance_connect_endpoint import (
+    IpAddressTypeEc2InstanceConnectEndpoint,
+    IpAddressTypeEc2InstanceConnectEndpointOrStr,
+)
+from .ip_address_type_variant_rtdrcj import IpAddressTypeVariantRtdrcj, IpAddressTypeVariantRtdrcjOrStr
+from .ip_scope import IpScope, IpScopeOrStr
+from .ip_scope_variant_vbewfq import IpScopeVariantVbewfq, IpScopeVariantVbewfqOrStr
+from .ip_source import IpSource, IpSourceOrStr
+from .ip_version import IpVersion, IpVersionOrStr
+from .ip_version_variant_vkwvrt import IpVersionVariantVkwvrt, IpVersionVariantVkwvrtOrStr
+from .ipam_scope_type import IpamScopeType, IpamScopeTypeOrStr
+from .ipam_scope_type_amazon_elastic_compute_cloud_ipam_scope_api import (
+    IpamScopeTypeAmazonElasticComputeCloudIpamScopeApi,
+    IpamScopeTypeAmazonElasticComputeCloudIpamScopeApiOrStr,
+)
+from .ipv6_address_attribute import Ipv6AddressAttribute, Ipv6AddressAttributeOrStr
+from .ipv6_support import Ipv6Support, Ipv6SupportOrStr
+from .ipv6_support_create_transit_gateway_vpc_attachment_request_options import (
+    Ipv6SupportCreateTransitGatewayVpcAttachmentRequestOptions,
+    Ipv6SupportCreateTransitGatewayVpcAttachmentRequestOptionsOrStr,
+)
+from .ipv6_support_modify_transit_gateway_vpc_attachment_request_options import (
+    Ipv6SupportModifyTransitGatewayVpcAttachmentRequestOptions,
+    Ipv6SupportModifyTransitGatewayVpcAttachmentRequestOptionsOrStr,
+)
+from .kext_signing import KextSigning, KextSigningOrStr
+from .kext_signing_mac_system_integrity_protection_configuration_request import (
+    KextSigningMacSystemIntegrityProtectionConfigurationRequest,
+    KextSigningMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .key_format import KeyFormat, KeyFormatOrStr
+from .key_format_amazon_elastic_compute_cloud_operations_api import (
+    KeyFormatAmazonElasticComputeCloudOperationsApi,
+    KeyFormatAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .key_format_get_instance_tpm_ek_pub_result import (
+    KeyFormatGetInstanceTpmEkPubResult,
+    KeyFormatGetInstanceTpmEkPubResultOrStr,
+)
+from .key_type import KeyType, KeyTypeOrStr
+from .key_type_amazon_elastic_compute_cloud_operations_api import (
+    KeyTypeAmazonElasticComputeCloudOperationsApi,
+    KeyTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .key_type_get_instance_tpm_ek_pub_result import (
+    KeyTypeGetInstanceTpmEkPubResult,
+    KeyTypeGetInstanceTpmEkPubResultOrStr,
+)
+from .key_type_key_pair_info import KeyTypeKeyPairInfo, KeyTypeKeyPairInfoOrStr
+from .lambda_enable import LambdaEnable, LambdaEnableOrStr
+from .lambda_exclusion import LambdaExclusion, LambdaExclusionOrStr
+from .lambda_model import LambdaModel, LambdaModelOrStr
+from .last_tiering_operation_status import LastTieringOperationStatus, LastTieringOperationStatusOrStr
+from .last_version_creation_status import LastVersionCreationStatus, LastVersionCreationStatusOrStr
+from .latest_delivery_status import LatestDeliveryStatus, LatestDeliveryStatusOrStr
+from .launch_status import LaunchStatus, LaunchStatusOrStr
+from .lifecycle import Lifecycle, LifecycleOrStr
+from .lifecycle_variant_nealkj import LifecycleVariantNealkj, LifecycleVariantNealkjOrStr
+from .local_storage import LocalStorage, LocalStorageOrStr
+from .local_storage_type import LocalStorageType, LocalStorageTypeOrStr
+from .location import Location, LocationOrStr
+from .location_type import LocationType, LocationTypeOrStr
+from .location_type_instance_type_offering import (
+    LocationTypeInstanceTypeOffering,
+    LocationTypeInstanceTypeOfferingOrStr,
+)
+from .location_variant_hpjwps import LocationVariantHpjwps, LocationVariantHpjwpsOrStr
+from .lock_mode import LockMode, LockModeOrStr
+from .lock_state import LockState, LockStateOrStr
+from .log_destination_type import LogDestinationType, LogDestinationTypeOrStr
+from .log_destination_type_flow_log import LogDestinationTypeFlowLog, LogDestinationTypeFlowLogOrStr
+from .mac_system_integrity_protection_status import (
+    MacSystemIntegrityProtectionStatus,
+    MacSystemIntegrityProtectionStatusOrStr,
+)
+from .managed_by import ManagedBy, ManagedByOrStr
+from .managed_by_amazon_elastic_compute_cloud_operations_api import (
+    ManagedByAmazonElasticComputeCloudOperationsApi,
+    ManagedByAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .managed_by_get_enabled_ipam_policy_result import (
+    ManagedByGetEnabledIpamPolicyResult,
+    ManagedByGetEnabledIpamPolicyResultOrStr,
+)
+from .managed_by_get_image_block_public_access_state_result import (
+    ManagedByGetImageBlockPublicAccessStateResult,
+    ManagedByGetImageBlockPublicAccessStateResultOrStr,
+)
+from .managed_by_get_serial_console_access_status_result import (
+    ManagedByGetSerialConsoleAccessStatusResult,
+    ManagedByGetSerialConsoleAccessStatusResultOrStr,
+)
+from .managed_by_get_snapshot_block_public_access_state_result import (
+    ManagedByGetSnapshotBlockPublicAccessStateResult,
+    ManagedByGetSnapshotBlockPublicAccessStateResultOrStr,
+)
+from .managed_by_instance_metadata_defaults_response import (
+    ManagedByInstanceMetadataDefaultsResponse,
+    ManagedByInstanceMetadataDefaultsResponseOrStr,
+)
+from .managed_by_vpc_block_public_access_options import (
+    ManagedByVpcBlockPublicAccessOptions,
+    ManagedByVpcBlockPublicAccessOptionsOrStr,
+)
+from .management_state import ManagementState, ManagementStateOrStr
+from .market_type import MarketType, MarketTypeOrStr
+from .market_type_amazon_elastic_compute_cloud_instances_api import (
+    MarketTypeAmazonElasticComputeCloudInstancesApi,
+    MarketTypeAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .market_type_amazon_elastic_compute_cloud_operations_api import (
+    MarketTypeAmazonElasticComputeCloudOperationsApi,
+    MarketTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .market_type_launch_template_instance_market_options import (
+    MarketTypeLaunchTemplateInstanceMarketOptions,
+    MarketTypeLaunchTemplateInstanceMarketOptionsOrStr,
+)
+from .maximum_severity_label import MaximumSeverityLabel, MaximumSeverityLabelOrStr
+from .member_type import MemberType, MemberTypeOrStr
+from .metered_account import MeteredAccount, MeteredAccountOrStr
+from .metered_account_amazon_elastic_compute_cloud_transit_gateway_metering_policy_entry_api import (
+    MeteredAccountAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApi,
+    MeteredAccountAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApiOrStr,
+)
+from .metered_account_transit_gateway_metering_policy_entry import (
+    MeteredAccountTransitGatewayMeteringPolicyEntry,
+    MeteredAccountTransitGatewayMeteringPolicyEntryOrStr,
+)
+from .metric import Metric, MetricOrStr
+from .metric_amazon_elastic_compute_cloud_operations_api import (
+    MetricAmazonElasticComputeCloudOperationsApi,
+    MetricAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .metric_metric_value import MetricMetricValue, MetricMetricValueOrStr
+from .metric_name import MetricName, MetricNameOrStr
+from .metric_variant_gyodbk import MetricVariantGyodbk, MetricVariantGyodbkOrStr
+from .metric_variant_uomtvg import MetricVariantUomtvg, MetricVariantUomtvgOrStr
+from .mode import Mode, ModeOrStr
+from .mode_amazon_elastic_compute_cloud_operations_api import (
+    ModeAmazonElasticComputeCloudOperationsApi,
+    ModeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .mode_variant_gpfqsh import ModeVariantGpfqsh, ModeVariantGpfqshOrStr
+from .mode_vpc_encryption_control import ModeVpcEncryptionControl, ModeVpcEncryptionControlOrStr
+from .modification_state import ModificationState, ModificationStateOrStr
+from .modification_state_amazon_elastic_compute_cloud_operations_api import (
+    ModificationStateAmazonElasticComputeCloudOperationsApi,
+    ModificationStateAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .move_status import MoveStatus, MoveStatusOrStr
+from .multicast_support import MulticastSupport, MulticastSupportOrStr
+from .name import Name, NameOrStr
+from .name_ebs_status_details import NameEbsStatusDetails, NameEbsStatusDetailsOrStr
+from .name_instance_status_details import NameInstanceStatusDetails, NameInstanceStatusDetailsOrStr
+from .name_volume_status_details import NameVolumeStatusDetails, NameVolumeStatusDetailsOrStr
+from .nat_gateway_amazon_elastic_compute_cloud_operations_api import (
+    NatGatewayAmazonElasticComputeCloudOperationsApi,
+    NatGatewayAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .nat_gateway_enable import NatGatewayEnable, NatGatewayEnableOrStr
+from .nat_gateway_exclusion import NatGatewayExclusion, NatGatewayExclusionOrStr
+from .nat_gateway_support import NatGatewaySupport, NatGatewaySupportOrStr
+from .nat_gateway_support_enable import NatGatewaySupportEnable, NatGatewaySupportEnableOrStr
+from .nat_gateway_support_variant_nycemj import NatGatewaySupportVariantNycemj, NatGatewaySupportVariantNycemjOrStr
+from .nat_system_route_support import NatSystemRouteSupport, NatSystemRouteSupportOrStr
+from .nat_system_route_support_variant_bvlxgm import (
+    NatSystemRouteSupportVariantBvlxgm,
+    NatSystemRouteSupportVariantBvlxgmOrStr,
+)
+from .nested_virtualization import NestedVirtualization, NestedVirtualizationOrStr
+from .nested_virtualization_cpu_options_request import (
+    NestedVirtualizationCpuOptionsRequest,
+    NestedVirtualizationCpuOptionsRequestOrStr,
+)
+from .nested_virtualization_launch_template_cpu_options import (
+    NestedVirtualizationLaunchTemplateCpuOptions,
+    NestedVirtualizationLaunchTemplateCpuOptionsOrStr,
+)
+from .nested_virtualization_modify_instance_cpu_options_result import (
+    NestedVirtualizationModifyInstanceCpuOptionsResult,
+    NestedVirtualizationModifyInstanceCpuOptionsResultOrStr,
+)
+from .nested_virtualization_variant_wunngx import (
+    NestedVirtualizationVariantWunngx,
+    NestedVirtualizationVariantWunngxOrStr,
+)
+from .network_interface_attachment_status import NetworkInterfaceAttachmentStatus, NetworkInterfaceAttachmentStatusOrStr
+from .network_service import NetworkService, NetworkServiceOrStr
+from .network_type import NetworkType, NetworkTypeOrStr
+from .nitro_enclaves_support import NitroEnclavesSupport, NitroEnclavesSupportOrStr
+from .nitro_tpm_support import NitroTpmSupport, NitroTpmSupportOrStr
+from .nvme_support import NvmeSupport, NvmeSupportOrStr
+from .nvram_protections import NvramProtections, NvramProtectionsOrStr
+from .nvram_protections_mac_system_integrity_protection_configuration_request import (
+    NvramProtectionsMacSystemIntegrityProtectionConfigurationRequest,
+    NvramProtectionsMacSystemIntegrityProtectionConfigurationRequestOrStr,
+)
+from .offering_class import OfferingClass, OfferingClassOrStr
+from .offering_class_reserved_instances import OfferingClassReservedInstances, OfferingClassReservedInstancesOrStr
+from .offering_class_reserved_instances_offering import (
+    OfferingClassReservedInstancesOffering,
+    OfferingClassReservedInstancesOfferingOrStr,
+)
+from .offering_class_variant_oinadh import OfferingClassVariantOinadh, OfferingClassVariantOinadhOrStr
+from .offering_type import OfferingType, OfferingTypeOrStr
+from .offering_type_variant_lrfedt import OfferingTypeVariantLrfedt, OfferingTypeVariantLrfedtOrStr
+from .on_demand_allocation_strategy import OnDemandAllocationStrategy, OnDemandAllocationStrategyOrStr
+from .operation import Operation, OperationOrStr
+from .operation_amazon_elastic_compute_cloud_operations_api import (
+    OperationAmazonElasticComputeCloudOperationsApi,
+    OperationAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .operation_type import OperationType, OperationTypeOrStr
+from .operation_type_amazon_elastic_compute_cloud_image_attribute_api import (
+    OperationTypeAmazonElasticComputeCloudImageAttributeApi,
+    OperationTypeAmazonElasticComputeCloudImageAttributeApiOrStr,
+)
+from .operation_type_amazon_elastic_compute_cloud_snapshot_attribute_api import (
+    OperationTypeAmazonElasticComputeCloudSnapshotAttributeApi,
+    OperationTypeAmazonElasticComputeCloudSnapshotAttributeApiOrStr,
+)
+from .opt_in_status import OptInStatus, OptInStatusOrStr
+from .opt_in_status_without_optinnotrequired import (
+    OptInStatusWithoutOptinnotrequired,
+    OptInStatusWithoutOptinnotrequiredOrStr,
+)
+from .option_name import OptionName, OptionNameOrStr
+from .origin import Origin, OriginOrStr
+from .original_volume_type import OriginalVolumeType, OriginalVolumeTypeOrStr
+from .output_format import OutputFormat, OutputFormatOrStr
+from .output_format_variant_ifszad import OutputFormatVariantIfszad, OutputFormatVariantIfszadOrStr
+from .overlap_status import OverlapStatus, OverlapStatusOrStr
+from .partition_load_frequency import PartitionLoadFrequency, PartitionLoadFrequencyOrStr
+from .payer_responsibility import PayerResponsibility, PayerResponsibilityOrStr
+from .payer_responsibility_type import PayerResponsibilityType, PayerResponsibilityTypeOrStr
+from .payer_responsibility_vpcendpointaccount import (
+    PayerResponsibilityVpcendpointaccount,
+    PayerResponsibilityVpcendpointaccountOrStr,
+)
+from .payment_option import PaymentOption, PaymentOptionOrStr
+from .payment_option_host_reservation import PaymentOptionHostReservation, PaymentOptionHostReservationOrStr
+from .payment_option_purchase import PaymentOptionPurchase, PaymentOptionPurchaseOrStr
+from .peer_liveness_detection import PeerLivenessDetection, PeerLivenessDetectionOrStr
+from .peer_liveness_detection_route_server_bgp_options import (
+    PeerLivenessDetectionRouteServerBgpOptions,
+    PeerLivenessDetectionRouteServerBgpOptionsOrStr,
+)
+from .period import Period, PeriodOrStr
+from .period_amazon_elastic_compute_cloud_operations_api import (
+    PeriodAmazonElasticComputeCloudOperationsApi,
+    PeriodAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .period_data_response import PeriodDataResponse, PeriodDataResponseOrStr
+from .permission import Permission, PermissionOrStr
+from .permission_network_interface_permission import (
+    PermissionNetworkInterfacePermission,
+    PermissionNetworkInterfacePermissionOrStr,
+)
+from .persist_routes import PersistRoutes, PersistRoutesOrStr
+from .persist_routes_state import PersistRoutesState, PersistRoutesStateOrStr
+from .persist_routes_variant_gntmdw import PersistRoutesVariantGntmdw, PersistRoutesVariantGntmdwOrStr
+from .phc_support import PhcSupport, PhcSupportOrStr
+from .platform import Platform, PlatformOrStr
+from .platform_amazon_elastic_compute_cloud_fleet_api import (
+    PlatformAmazonElasticComputeCloudFleetApi,
+    PlatformAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .platform_amazon_elastic_compute_cloud_instances_api import (
+    PlatformAmazonElasticComputeCloudInstancesApi,
+    PlatformAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .platform_instance import PlatformInstance, PlatformInstanceOrStr
+from .previous_fleet_state import PreviousFleetState, PreviousFleetStateOrStr
+from .previous_fleet_state_amazon_elastic_compute_cloud_fleet_api import (
+    PreviousFleetStateAmazonElasticComputeCloudFleetApi,
+    PreviousFleetStateAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .previous_spot_fleet_request_state import PreviousSpotFleetRequestState, PreviousSpotFleetRequestStateOrStr
+from .principal_type import PrincipalType, PrincipalTypeOrStr
+from .private_dns_hostname_type import PrivateDnsHostnameType, PrivateDnsHostnameTypeOrStr
+from .private_dns_hostname_type_on_launch import PrivateDnsHostnameTypeOnLaunch, PrivateDnsHostnameTypeOnLaunchOrStr
+from .private_dns_name_verification_state import PrivateDnsNameVerificationState, PrivateDnsNameVerificationStateOrStr
+from .product_code_type import ProductCodeType, ProductCodeTypeOrStr
+from .product_description import ProductDescription, ProductDescriptionOrStr
+from .product_description_spot_instance_request import (
+    ProductDescriptionSpotInstanceRequest,
+    ProductDescriptionSpotInstanceRequestOrStr,
+)
+from .product_description_spot_price import ProductDescriptionSpotPrice, ProductDescriptionSpotPriceOrStr
+from .product_description_variant_ttlxai import ProductDescriptionVariantTtlxai, ProductDescriptionVariantTtlxaiOrStr
+from .protocol import Protocol, ProtocolOrStr
+from .protocol_amazon_elastic_compute_cloud_network_insights_access_scope_api import (
+    ProtocolAmazonElasticComputeCloudNetworkInsightsAccessScopeApi,
+    ProtocolAmazonElasticComputeCloudNetworkInsightsAccessScopeApiOrStr,
+)
+from .protocol_amazon_elastic_compute_cloud_network_insights_path_api import (
+    ProtocolAmazonElasticComputeCloudNetworkInsightsPathApi,
+    ProtocolAmazonElasticComputeCloudNetworkInsightsPathApiOrStr,
+)
+from .protocol_amazon_elastic_compute_cloud_transit_gateway_connect_api import (
+    ProtocolAmazonElasticComputeCloudTransitGatewayConnectApi,
+    ProtocolAmazonElasticComputeCloudTransitGatewayConnectApiOrStr,
+)
+from .protocol_amazon_elastic_compute_cloud_verified_access_endpoint_api import (
+    ProtocolAmazonElasticComputeCloudVerifiedAccessEndpointApi,
+    ProtocolAmazonElasticComputeCloudVerifiedAccessEndpointApiOrStr,
+)
+from .protocol_variant_erathj import ProtocolVariantErathj, ProtocolVariantErathjOrStr
+from .protocol_variant_pylpxm import ProtocolVariantPylpxm, ProtocolVariantPylpxmOrStr
+from .provisioning_status import ProvisioningStatus, ProvisioningStatusOrStr
+from .public_ip_source import PublicIpSource, PublicIpSourceOrStr
+from .public_ip_source_ipam_pool import PublicIpSourceIpamPool, PublicIpSourceIpamPoolOrStr
+from .quote_state import QuoteState, QuoteStateOrStr
+from .quote_state_capacity_reservation_modification_quote import (
+    QuoteStateCapacityReservationModificationQuote,
+    QuoteStateCapacityReservationModificationQuoteOrStr,
+)
+from .reason_code import ReasonCode, ReasonCodeOrStr
+from .reboot_migration import RebootMigration, RebootMigrationOrStr
+from .reboot_migration_support import RebootMigrationSupport, RebootMigrationSupportOrStr
+from .remove_field import RemoveField, RemoveFieldOrStr
+from .remove_field_amazon_elastic_compute_cloud_traffic_mirror_session_api import (
+    RemoveFieldAmazonElasticComputeCloudTrafficMirrorSessionApi,
+    RemoveFieldAmazonElasticComputeCloudTrafficMirrorSessionApiOrStr,
+)
+from .remove_network_service import RemoveNetworkService, RemoveNetworkServiceOrStr
+from .replacement_strategy import ReplacementStrategy, ReplacementStrategyOrStr
+from .replacement_strategy_amazon_elastic_compute_cloud_operations_api import (
+    ReplacementStrategyAmazonElasticComputeCloudOperationsApi,
+    ReplacementStrategyAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .replacement_strategy_fleet_spot_capacity_rebalance import (
+    ReplacementStrategyFleetSpotCapacityRebalance,
+    ReplacementStrategyFleetSpotCapacityRebalanceOrStr,
+)
+from .reservation_end_date_type import ReservationEndDateType, ReservationEndDateTypeOrStr
+from .reservation_state import ReservationState, ReservationStateOrStr
+from .reservation_type import ReservationType, ReservationTypeOrStr
+from .reservation_type_amazon_elastic_compute_cloud_fleet_api import (
+    ReservationTypeAmazonElasticComputeCloudFleetApi,
+    ReservationTypeAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .reservation_type_amazon_elastic_compute_cloud_operations_api import (
+    ReservationTypeAmazonElasticComputeCloudOperationsApi,
+    ReservationTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .reservation_type_amazon_elastic_compute_cloud_subnet_cidr_reservation_api import (
+    ReservationTypeAmazonElasticComputeCloudSubnetCidrReservationApi,
+    ReservationTypeAmazonElasticComputeCloudSubnetCidrReservationApiOrStr,
+)
+from .reservation_type_capacity_reservation import (
+    ReservationTypeCapacityReservation,
+    ReservationTypeCapacityReservationOrStr,
+)
+from .reservation_type_subnet_cidr_reservation import (
+    ReservationTypeSubnetCidrReservation,
+    ReservationTypeSubnetCidrReservationOrStr,
+)
+from .resource_compliance_status import ResourceComplianceStatus, ResourceComplianceStatusOrStr
+from .resource_discovery_status import ResourceDiscoveryStatus, ResourceDiscoveryStatusOrStr
+from .resource_overlap_status import ResourceOverlapStatus, ResourceOverlapStatusOrStr
+from .resource_type import ResourceType, ResourceTypeOrStr
+from .resource_type_alb import ResourceTypeAlb, ResourceTypeAlbOrStr
+from .resource_type_amazon_elastic_compute_cloud_flow_log_api import (
+    ResourceTypeAmazonElasticComputeCloudFlowLogApi,
+    ResourceTypeAmazonElasticComputeCloudFlowLogApiOrStr,
+)
+from .resource_type_amazon_elastic_compute_cloud_ipam_pool_allocation_api import (
+    ResourceTypeAmazonElasticComputeCloudIpamPoolAllocationApi,
+    ResourceTypeAmazonElasticComputeCloudIpamPoolAllocationApiOrStr,
+)
+from .resource_type_amazon_elastic_compute_cloud_ipam_prefix_list_resolver_api import (
+    ResourceTypeAmazonElasticComputeCloudIpamPrefixListResolverApi,
+    ResourceTypeAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr,
+)
+from .resource_type_amazon_elastic_compute_cloud_launch_template_version_api import (
+    ResourceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    ResourceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .resource_type_amazon_elastic_compute_cloud_tag_api import (
+    ResourceTypeAmazonElasticComputeCloudTagApi,
+    ResourceTypeAmazonElasticComputeCloudTagApiOrStr,
+)
+from .resource_type_describe_fast_launch_images_success_item import (
+    ResourceTypeDescribeFastLaunchImagesSuccessItem,
+    ResourceTypeDescribeFastLaunchImagesSuccessItemOrStr,
+)
+from .resource_type_disable_fast_launch_result import (
+    ResourceTypeDisableFastLaunchResult,
+    ResourceTypeDisableFastLaunchResultOrStr,
+)
+from .resource_type_eip import ResourceTypeEip, ResourceTypeEipOrStr
+from .resource_type_enable_fast_launch_result import (
+    ResourceTypeEnableFastLaunchResult,
+    ResourceTypeEnableFastLaunchResultOrStr,
+)
+from .resource_type_image_reference import ResourceTypeImageReference, ResourceTypeImageReferenceOrStr
+from .resource_type_instance import ResourceTypeInstance, ResourceTypeInstanceOrStr
+from .resource_type_ipam_address_history_record import (
+    ResourceTypeIpamAddressHistoryRecord,
+    ResourceTypeIpamAddressHistoryRecordOrStr,
+)
+from .resource_type_ipam_policy_document import ResourceTypeIpamPolicyDocument, ResourceTypeIpamPolicyDocumentOrStr
+from .resource_type_ipam_pool_allocation import ResourceTypeIpamPoolAllocation, ResourceTypeIpamPoolAllocationOrStr
+from .resource_type_ipam_prefix_list_resolver_rule import (
+    ResourceTypeIpamPrefixListResolverRule,
+    ResourceTypeIpamPrefixListResolverRuleOrStr,
+)
+from .resource_type_ipam_resource_cidr import ResourceTypeIpamResourceCidr, ResourceTypeIpamResourceCidrOrStr
+from .resource_type_launch_template_tag_specification import (
+    ResourceTypeLaunchTemplateTagSpecification,
+    ResourceTypeLaunchTemplateTagSpecificationOrStr,
+)
+from .resource_type_rds import ResourceTypeRds, ResourceTypeRdsOrStr
+from .resource_type_resource_type_request import ResourceTypeResourceTypeRequest, ResourceTypeResourceTypeRequestOrStr
+from .resource_type_spot_fleet_tag_specification import (
+    ResourceTypeSpotFleetTagSpecification,
+    ResourceTypeSpotFleetTagSpecificationOrStr,
+)
+from .resource_type_tag_specification import ResourceTypeTagSpecification, ResourceTypeTagSpecificationOrStr
+from .resource_type_transit_gateway_multicast_group import (
+    ResourceTypeTransitGatewayMulticastGroup,
+    ResourceTypeTransitGatewayMulticastGroupOrStr,
+)
+from .resource_type_transit_gateway_policy_table_association import (
+    ResourceTypeTransitGatewayPolicyTableAssociation,
+    ResourceTypeTransitGatewayPolicyTableAssociationOrStr,
+)
+from .resource_type_transit_gateway_route_table_propagation import (
+    ResourceTypeTransitGatewayRouteTablePropagation,
+    ResourceTypeTransitGatewayRouteTablePropagationOrStr,
+)
+from .resource_type_vpn import ResourceTypeVpn, ResourceTypeVpnOrStr
+from .resource_type_without_capacityreservation import (
+    ResourceTypeWithoutCapacityreservation,
+    ResourceTypeWithoutCapacityreservationOrStr,
+)
+from .return_code import ReturnCode, ReturnCodeOrStr
+from .rir import Rir, RirOrStr
+from .rir_ipam_internet_registry_association import (
+    RirIpamInternetRegistryAssociation,
+    RirIpamInternetRegistryAssociationOrStr,
+)
+from .role import Role, RoleOrStr
+from .root_device_type import RootDeviceType, RootDeviceTypeOrStr
+from .root_device_type_amazon_elastic_compute_cloud_instances_api import (
+    RootDeviceTypeAmazonElasticComputeCloudInstancesApi,
+    RootDeviceTypeAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .route_installation_status import RouteInstallationStatus, RouteInstallationStatusOrStr
+from .route_status import RouteStatus, RouteStatusOrStr
+from .rpki_status import RpkiStatus, RpkiStatusOrStr
+from .rpki_strength import RpkiStrength, RpkiStrengthOrStr
+from .rule_action import RuleAction, RuleActionOrStr
+from .rule_action_amazon_elastic_compute_cloud_traffic_mirror_filter_rule_api import (
+    RuleActionAmazonElasticComputeCloudTrafficMirrorFilterRuleApi,
+    RuleActionAmazonElasticComputeCloudTrafficMirrorFilterRuleApiOrStr,
+)
+from .rule_action_traffic_mirror_filter_rule import (
+    RuleActionTrafficMirrorFilterRule,
+    RuleActionTrafficMirrorFilterRuleOrStr,
+)
+from .rule_action_variant_hsxsjk import RuleActionVariantHsxsjk, RuleActionVariantHsxsjkOrStr
+from .rule_type import RuleType, RuleTypeOrStr
+from .schedule import Schedule, ScheduleOrStr
+from .scope import Scope, ScopeOrStr
+from .scope_payer_responsibility_entry import ScopePayerResponsibilityEntry, ScopePayerResponsibilityEntryOrStr
+from .scope_reserved_instances import ScopeReservedInstances, ScopeReservedInstancesOrStr
+from .scope_reserved_instances_offering import ScopeReservedInstancesOffering, ScopeReservedInstancesOfferingOrStr
+from .scope_vpcendpointcharges import ScopeVpcendpointcharges, ScopeVpcendpointchargesOrStr
+from .score import Score, ScoreOrStr
+from .secondary_interface_type import SecondaryInterfaceType, SecondaryInterfaceTypeOrStr
+from .secondary_network_type import SecondaryNetworkType, SecondaryNetworkTypeOrStr
+from .security_group_referencing_support import SecurityGroupReferencingSupport, SecurityGroupReferencingSupportOrStr
+from .security_group_referencing_support_amazon_elastic_compute_cloud_transit_gateway_vpc_attachment_api import (
+    SecurityGroupReferencingSupportAmazonElasticComputeCloudTransitGatewayVpcAttachmentApi,
+    SecurityGroupReferencingSupportAmazonElasticComputeCloudTransitGatewayVpcAttachmentApiOrStr,
+)
+from .security_group_referencing_support_create_transit_gateway_vpc_attachment_request_options import (
+    SecurityGroupReferencingSupportCreateTransitGatewayVpcAttachmentRequestOptions,
+    SecurityGroupReferencingSupportCreateTransitGatewayVpcAttachmentRequestOptionsOrStr,
+)
+from .security_group_referencing_support_modify_transit_gateway_vpc_attachment_request_options import (
+    SecurityGroupReferencingSupportModifyTransitGatewayVpcAttachmentRequestOptions,
+    SecurityGroupReferencingSupportModifyTransitGatewayVpcAttachmentRequestOptionsOrStr,
+)
+from .security_group_referencing_support_transit_gateway_options import (
+    SecurityGroupReferencingSupportTransitGatewayOptions,
+    SecurityGroupReferencingSupportTransitGatewayOptionsOrStr,
+)
+from .self_service_portal import SelfServicePortal, SelfServicePortalOrStr
+from .self_service_portal_variant_qfajct import SelfServicePortalVariantQfajct, SelfServicePortalVariantQfajctOrStr
+from .service import Service, ServiceOrStr
+from .service_managed import ServiceManaged, ServiceManagedOrStr
+from .service_state import ServiceState, ServiceStateOrStr
+from .service_type import ServiceType, ServiceTypeOrStr
+from .severity_label import SeverityLabel, SeverityLabelOrStr
+from .shadow_mode import ShadowMode, ShadowModeOrStr
+from .shadow_mode_variant_tsgfxx import ShadowModeVariantTsgfxx, ShadowModeVariantTsgfxxOrStr
+from .snapshot_location import SnapshotLocation, SnapshotLocationOrStr
+from .source import Source, SourceOrStr
+from .source_transit_gateway_attachment_type import (
+    SourceTransitGatewayAttachmentType,
+    SourceTransitGatewayAttachmentTypeOrStr,
+)
+from .source_transit_gateway_attachment_type_transit_gateway_metering_policy_rule import (
+    SourceTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRule,
+    SourceTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRuleOrStr,
+)
+from .source_type import SourceType, SourceTypeOrStr
+from .spot_fleet_request_state import SpotFleetRequestState, SpotFleetRequestStateOrStr
+from .spot_instance_type import SpotInstanceType, SpotInstanceTypeOrStr
+from .spot_instance_type_amazon_elastic_compute_cloud_launch_template_version_api import (
+    SpotInstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    SpotInstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .spread_level import SpreadLevel, SpreadLevelOrStr
+from .spread_level_placement_group import SpreadLevelPlacementGroup, SpreadLevelPlacementGroupOrStr
+from .sql_server_license_usage import SqlServerLicenseUsage, SqlServerLicenseUsageOrStr
+from .sse_type import SseType, SseTypeOrStr
+from .sse_type_amazon_elastic_compute_cloud_operations_api import (
+    SseTypeAmazonElasticComputeCloudOperationsApi,
+    SseTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .start_week_day import StartWeekDay, StartWeekDayOrStr
+from .state import State, StateOrStr
+from .state_active import StateActive, StateActiveOrStr
+from .state_advertised import StateAdvertised, StateAdvertisedOrStr
+from .state_amazon_elastic_compute_cloud_capacity_reservation_api import (
+    StateAmazonElasticComputeCloudCapacityReservationApi,
+    StateAmazonElasticComputeCloudCapacityReservationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_capacity_reservation_fleet_api import (
+    StateAmazonElasticComputeCloudCapacityReservationFleetApi,
+    StateAmazonElasticComputeCloudCapacityReservationFleetApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_carrier_gateway_api import (
+    StateAmazonElasticComputeCloudCarrierGatewayApi,
+    StateAmazonElasticComputeCloudCarrierGatewayApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_egress_only_internet_gateway_api import (
+    StateAmazonElasticComputeCloudEgressOnlyInternetGatewayApi,
+    StateAmazonElasticComputeCloudEgressOnlyInternetGatewayApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_fast_snapshot_restore_api import (
+    StateAmazonElasticComputeCloudFastSnapshotRestoreApi,
+    StateAmazonElasticComputeCloudFastSnapshotRestoreApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_instance_connect_endpoint_api import (
+    StateAmazonElasticComputeCloudInstanceConnectEndpointApi,
+    StateAmazonElasticComputeCloudInstanceConnectEndpointApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_instance_event_window_api import (
+    StateAmazonElasticComputeCloudInstanceEventWindowApi,
+    StateAmazonElasticComputeCloudInstanceEventWindowApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_instances_api import (
+    StateAmazonElasticComputeCloudInstancesApi,
+    StateAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_api import (
+    StateAmazonElasticComputeCloudIpamApi,
+    StateAmazonElasticComputeCloudIpamApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_byoasn_api import (
+    StateAmazonElasticComputeCloudIpamByoasnApi,
+    StateAmazonElasticComputeCloudIpamByoasnApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_external_resource_verification_token_api import (
+    StateAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApi,
+    StateAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_internet_registry_association_api import (
+    StateAmazonElasticComputeCloudIpamInternetRegistryAssociationApi,
+    StateAmazonElasticComputeCloudIpamInternetRegistryAssociationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_policy_api import (
+    StateAmazonElasticComputeCloudIpamPolicyApi,
+    StateAmazonElasticComputeCloudIpamPolicyApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_pool_api import (
+    StateAmazonElasticComputeCloudIpamPoolApi,
+    StateAmazonElasticComputeCloudIpamPoolApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_prefix_list_resolver_api import (
+    StateAmazonElasticComputeCloudIpamPrefixListResolverApi,
+    StateAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_prefix_list_resolver_target_api import (
+    StateAmazonElasticComputeCloudIpamPrefixListResolverTargetApi,
+    StateAmazonElasticComputeCloudIpamPrefixListResolverTargetApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_resource_discovery_api import (
+    StateAmazonElasticComputeCloudIpamResourceDiscoveryApi,
+    StateAmazonElasticComputeCloudIpamResourceDiscoveryApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_routing_policy_registration_api import (
+    StateAmazonElasticComputeCloudIpamRoutingPolicyRegistrationApi,
+    StateAmazonElasticComputeCloudIpamRoutingPolicyRegistrationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_ipam_scope_api import (
+    StateAmazonElasticComputeCloudIpamScopeApi,
+    StateAmazonElasticComputeCloudIpamScopeApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_local_gateway_route_api import (
+    StateAmazonElasticComputeCloudLocalGatewayRouteApi,
+    StateAmazonElasticComputeCloudLocalGatewayRouteApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_managed_prefix_list_api import (
+    StateAmazonElasticComputeCloudManagedPrefixListApi,
+    StateAmazonElasticComputeCloudManagedPrefixListApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_nat_gateway_api import (
+    StateAmazonElasticComputeCloudNatGatewayApi,
+    StateAmazonElasticComputeCloudNatGatewayApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_network_interface_permission_api import (
+    StateAmazonElasticComputeCloudNetworkInterfacePermissionApi,
+    StateAmazonElasticComputeCloudNetworkInterfacePermissionApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_operations_api import (
+    StateAmazonElasticComputeCloudOperationsApi,
+    StateAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_placement_group_api import (
+    StateAmazonElasticComputeCloudPlacementGroupApi,
+    StateAmazonElasticComputeCloudPlacementGroupApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_reserved_instances_listing_api import (
+    StateAmazonElasticComputeCloudReservedInstancesListingApi,
+    StateAmazonElasticComputeCloudReservedInstancesListingApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_route_server_endpoint_api import (
+    StateAmazonElasticComputeCloudRouteServerEndpointApi,
+    StateAmazonElasticComputeCloudRouteServerEndpointApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_route_server_peer_api import (
+    StateAmazonElasticComputeCloudRouteServerPeerApi,
+    StateAmazonElasticComputeCloudRouteServerPeerApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_route_server_propagation_api import (
+    StateAmazonElasticComputeCloudRouteServerPropagationApi,
+    StateAmazonElasticComputeCloudRouteServerPropagationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_secondary_network_api import (
+    StateAmazonElasticComputeCloudSecondaryNetworkApi,
+    StateAmazonElasticComputeCloudSecondaryNetworkApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_snapshot_api import (
+    StateAmazonElasticComputeCloudSnapshotApi,
+    StateAmazonElasticComputeCloudSnapshotApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_spot_datafeed_subscription_api import (
+    StateAmazonElasticComputeCloudSpotDatafeedSubscriptionApi,
+    StateAmazonElasticComputeCloudSpotDatafeedSubscriptionApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_api import (
+    StateAmazonElasticComputeCloudTransitGatewayApi,
+    StateAmazonElasticComputeCloudTransitGatewayApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_client_vpn_attachment_api import (
+    StateAmazonElasticComputeCloudTransitGatewayClientVpnAttachmentApi,
+    StateAmazonElasticComputeCloudTransitGatewayClientVpnAttachmentApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_connect_api import (
+    StateAmazonElasticComputeCloudTransitGatewayConnectApi,
+    StateAmazonElasticComputeCloudTransitGatewayConnectApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_connect_peer_api import (
+    StateAmazonElasticComputeCloudTransitGatewayConnectPeerApi,
+    StateAmazonElasticComputeCloudTransitGatewayConnectPeerApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_metering_policy_api import (
+    StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyApi,
+    StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_metering_policy_entry_api import (
+    StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApi,
+    StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_multicast_domain_api import (
+    StateAmazonElasticComputeCloudTransitGatewayMulticastDomainApi,
+    StateAmazonElasticComputeCloudTransitGatewayMulticastDomainApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_peering_attachment_api import (
+    StateAmazonElasticComputeCloudTransitGatewayPeeringAttachmentApi,
+    StateAmazonElasticComputeCloudTransitGatewayPeeringAttachmentApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_policy_table_entry_api import (
+    StateAmazonElasticComputeCloudTransitGatewayPolicyTableEntryApi,
+    StateAmazonElasticComputeCloudTransitGatewayPolicyTableEntryApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_prefix_list_reference_api import (
+    StateAmazonElasticComputeCloudTransitGatewayPrefixListReferenceApi,
+    StateAmazonElasticComputeCloudTransitGatewayPrefixListReferenceApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_route_table_announcement_api import (
+    StateAmazonElasticComputeCloudTransitGatewayRouteTableAnnouncementApi,
+    StateAmazonElasticComputeCloudTransitGatewayRouteTableAnnouncementApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_route_table_propagation_api import (
+    StateAmazonElasticComputeCloudTransitGatewayRouteTablePropagationApi,
+    StateAmazonElasticComputeCloudTransitGatewayRouteTablePropagationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_transit_gateway_vpc_attachment_api import (
+    StateAmazonElasticComputeCloudTransitGatewayVpcAttachmentApi,
+    StateAmazonElasticComputeCloudTransitGatewayVpcAttachmentApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_vpc_block_public_access_exclusion_api import (
+    StateAmazonElasticComputeCloudVpcBlockPublicAccessExclusionApi,
+    StateAmazonElasticComputeCloudVpcBlockPublicAccessExclusionApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_vpc_endpoint_api import (
+    StateAmazonElasticComputeCloudVpcEndpointApi,
+    StateAmazonElasticComputeCloudVpcEndpointApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_vpc_endpoint_service_configuration_api import (
+    StateAmazonElasticComputeCloudVpcEndpointServiceConfigurationApi,
+    StateAmazonElasticComputeCloudVpcEndpointServiceConfigurationApiOrStr,
+)
+from .state_amazon_elastic_compute_cloud_vpn_gateway_api import (
+    StateAmazonElasticComputeCloudVpnGatewayApi,
+    StateAmazonElasticComputeCloudVpnGatewayApiOrStr,
+)
+from .state_asn_association import StateAsnAssociation, StateAsnAssociationOrStr
+from .state_associate_security_group_vpc_result import (
+    StateAssociateSecurityGroupVpcResult,
+    StateAssociateSecurityGroupVpcResultOrStr,
+)
+from .state_associating import StateAssociating, StateAssociatingOrStr
+from .state_availability_zone import StateAvailabilityZone, StateAvailabilityZoneOrStr
+from .state_blockallsharing import StateBlockallsharing, StateBlockallsharingOrStr
+from .state_bundle_task import StateBundleTask, StateBundleTaskOrStr
+from .state_byoasn import StateByoasn, StateByoasnOrStr
+from .state_byoip_cidr import StateByoipCidr, StateByoipCidrOrStr
+from .state_cancelled_spot_instance_request import (
+    StateCancelledSpotInstanceRequest,
+    StateCancelledSpotInstanceRequestOrStr,
+)
+from .state_capacity_block import StateCapacityBlock, StateCapacityBlockOrStr
+from .state_conversion_task import StateConversionTask, StateConversionTaskOrStr
+from .state_create_capacity_reservation_fleet_result import (
+    StateCreateCapacityReservationFleetResult,
+    StateCreateCapacityReservationFleetResultOrStr,
+)
+from .state_disable_fast_snapshot_restore_success_item import (
+    StateDisableFastSnapshotRestoreSuccessItem,
+    StateDisableFastSnapshotRestoreSuccessItemOrStr,
+)
+from .state_disable_snapshot_block_public_access_result import (
+    StateDisableSnapshotBlockPublicAccessResult,
+    StateDisableSnapshotBlockPublicAccessResultOrStr,
+)
+from .state_disassociate_security_group_vpc_result import (
+    StateDisassociateSecurityGroupVpcResult,
+    StateDisassociateSecurityGroupVpcResultOrStr,
+)
+from .state_enable_fast_launch_result import StateEnableFastLaunchResult, StateEnableFastLaunchResultOrStr
+from .state_enable_snapshot_block_public_access_result import (
+    StateEnableSnapshotBlockPublicAccessResult,
+    StateEnableSnapshotBlockPublicAccessResultOrStr,
+)
+from .state_enabling import StateEnabling, StateEnablingOrStr
+from .state_export_task import StateExportTask, StateExportTaskOrStr
+from .state_get_snapshot_block_public_access_state_result import (
+    StateGetSnapshotBlockPublicAccessStateResult,
+    StateGetSnapshotBlockPublicAccessStateResultOrStr,
+)
+from .state_host import StateHost, StateHostOrStr
+from .state_host_reservation import StateHostReservation, StateHostReservationOrStr
+from .state_image_metadata import StateImageMetadata, StateImageMetadataOrStr
+from .state_instance_metadata_options_response import (
+    StateInstanceMetadataOptionsResponse,
+    StateInstanceMetadataOptionsResponseOrStr,
+)
+from .state_ipam_pool_cidr import StateIpamPoolCidr, StateIpamPoolCidrOrStr
+from .state_ipam_resource_discovery import StateIpamResourceDiscovery, StateIpamResourceDiscoveryOrStr
+from .state_ipam_resource_discovery_association import (
+    StateIpamResourceDiscoveryAssociation,
+    StateIpamResourceDiscoveryAssociationOrStr,
+)
+from .state_ipam_routing_policy_registration import (
+    StateIpamRoutingPolicyRegistration,
+    StateIpamRoutingPolicyRegistrationOrStr,
+)
+from .state_ipam_routing_policy_registration_delta import (
+    StateIpamRoutingPolicyRegistrationDelta,
+    StateIpamRoutingPolicyRegistrationDeltaOrStr,
+)
+from .state_managed_prefix_list import StateManagedPrefixList, StateManagedPrefixListOrStr
+from .state_monitoring import StateMonitoring, StateMonitoringOrStr
+from .state_pending import StatePending, StatePendingOrStr
+from .state_reserved_instances import StateReservedInstances, StateReservedInstancesOrStr
+from .state_restore_snapshot_from_recycle_bin_result import (
+    StateRestoreSnapshotFromRecycleBinResult,
+    StateRestoreSnapshotFromRecycleBinResultOrStr,
+)
+from .state_route import StateRoute, StateRouteOrStr
+from .state_route_server import StateRouteServer, StateRouteServerOrStr
+from .state_route_server_association import StateRouteServerAssociation, StateRouteServerAssociationOrStr
+from .state_route_table_association_state import StateRouteTableAssociationState, StateRouteTableAssociationStateOrStr
+from .state_secondary_network_ipv4_cidr_block_association import (
+    StateSecondaryNetworkIpv4CidrBlockAssociation,
+    StateSecondaryNetworkIpv4CidrBlockAssociationOrStr,
+)
+from .state_secondary_subnet import StateSecondarySubnet, StateSecondarySubnetOrStr
+from .state_security_group_vpc_association import (
+    StateSecurityGroupVpcAssociation,
+    StateSecurityGroupVpcAssociationOrStr,
+)
+from .state_snapshot import StateSnapshot, StateSnapshotOrStr
+from .state_spot_instance_request import StateSpotInstanceRequest, StateSpotInstanceRequestOrStr
+from .state_subnet import StateSubnet, StateSubnetOrStr
+from .state_subnet_cidr_block_state import StateSubnetCidrBlockState, StateSubnetCidrBlockStateOrStr
+from .state_transit_gateway_attachment import StateTransitGatewayAttachment, StateTransitGatewayAttachmentOrStr
+from .state_transit_gateway_attachment_propagation import (
+    StateTransitGatewayAttachmentPropagation,
+    StateTransitGatewayAttachmentPropagationOrStr,
+)
+from .state_transit_gateway_multicast_domain import (
+    StateTransitGatewayMulticastDomain,
+    StateTransitGatewayMulticastDomainOrStr,
+)
+from .state_transit_gateway_nat_rule import StateTransitGatewayNatRule, StateTransitGatewayNatRuleOrStr
+from .state_transit_gateway_policy_table import StateTransitGatewayPolicyTable, StateTransitGatewayPolicyTableOrStr
+from .state_transit_gateway_policy_table_association import (
+    StateTransitGatewayPolicyTableAssociation,
+    StateTransitGatewayPolicyTableAssociationOrStr,
+)
+from .state_transit_gateway_route import StateTransitGatewayRoute, StateTransitGatewayRouteOrStr
+from .state_transit_gateway_route_table import StateTransitGatewayRouteTable, StateTransitGatewayRouteTableOrStr
+from .state_transit_gateway_route_table_propagation import (
+    StateTransitGatewayRouteTablePropagation,
+    StateTransitGatewayRouteTablePropagationOrStr,
+)
+from .state_volume import StateVolume, StateVolumeOrStr
+from .state_volume_attachment import StateVolumeAttachment, StateVolumeAttachmentOrStr
+from .state_volume_recycle_bin_info import StateVolumeRecycleBinInfo, StateVolumeRecycleBinInfoOrStr
+from .state_vpc import StateVpc, StateVpcOrStr
+from .state_vpc_block_public_access_options import (
+    StateVpcBlockPublicAccessOptions,
+    StateVpcBlockPublicAccessOptionsOrStr,
+)
+from .state_vpc_cidr_block_state import StateVpcCidrBlockState, StateVpcCidrBlockStateOrStr
+from .state_vpc_encryption_control import StateVpcEncryptionControl, StateVpcEncryptionControlOrStr
+from .state_vpc_encryption_control_exclusion import (
+    StateVpcEncryptionControlExclusion,
+    StateVpcEncryptionControlExclusionOrStr,
+)
+from .state_vpn_connection import StateVpnConnection, StateVpnConnectionOrStr
+from .state_vpn_gateway import StateVpnGateway, StateVpnGatewayOrStr
+from .state_vpn_static_route import StateVpnStaticRoute, StateVpnStaticRouteOrStr
+from .static_sources_support import StaticSourcesSupport, StaticSourcesSupportOrStr
+from .static_sources_support_transit_gateway_multicast_domain_options import (
+    StaticSourcesSupportTransitGatewayMulticastDomainOptions,
+    StaticSourcesSupportTransitGatewayMulticastDomainOptionsOrStr,
+)
+from .statistic import Statistic, StatisticOrStr
+from .statistic_amazon_elastic_compute_cloud_operations_api import (
+    StatisticAmazonElasticComputeCloudOperationsApi,
+    StatisticAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .statistic_data_response import StatisticDataResponse, StatisticDataResponseOrStr
+from .statistic_variant_jxrggu import StatisticVariantJxrggu, StatisticVariantJxrgguOrStr
+from .statistic_variant_nvgwaw import StatisticVariantNvgwaw, StatisticVariantNvgwawOrStr
+from .status import Status, StatusOrStr
+from .status_amazon_elastic_compute_cloud_client_vpn_endpoint_authorization_policy_api import (
+    StatusAmazonElasticComputeCloudClientVpnEndpointAuthorizationPolicyApi,
+    StatusAmazonElasticComputeCloudClientVpnEndpointAuthorizationPolicyApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_declarative_policies_report_api import (
+    StatusAmazonElasticComputeCloudDeclarativePoliciesReportApi,
+    StatusAmazonElasticComputeCloudDeclarativePoliciesReportApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_instance_attribute_api import (
+    StatusAmazonElasticComputeCloudInstanceAttributeApi,
+    StatusAmazonElasticComputeCloudInstanceAttributeApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_instances_api import (
+    StatusAmazonElasticComputeCloudInstancesApi,
+    StatusAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_ipam_external_resource_verification_token_api import (
+    StatusAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApi,
+    StatusAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_nat_gateway_api import (
+    StatusAmazonElasticComputeCloudNatGatewayApi,
+    StatusAmazonElasticComputeCloudNatGatewayApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_operations_api import (
+    StatusAmazonElasticComputeCloudOperationsApi,
+    StatusAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_reserved_instances_listing_api import (
+    StatusAmazonElasticComputeCloudReservedInstancesListingApi,
+    StatusAmazonElasticComputeCloudReservedInstancesListingApiOrStr,
+)
+from .status_amazon_elastic_compute_cloud_route_server_peer_api import (
+    StatusAmazonElasticComputeCloudRouteServerPeerApi,
+    StatusAmazonElasticComputeCloudRouteServerPeerApiOrStr,
+)
+from .status_application_status_detail import StatusApplicationStatusDetail, StatusApplicationStatusDetailOrStr
+from .status_attaching import StatusAttaching, StatusAttachingOrStr
+from .status_capacity_manager_monitored_tag_key import (
+    StatusCapacityManagerMonitoredTagKey,
+    StatusCapacityManagerMonitoredTagKeyOrStr,
+)
+from .status_capacity_reservation_billing_request import (
+    StatusCapacityReservationBillingRequest,
+    StatusCapacityReservationBillingRequestOrStr,
+)
+from .status_create_interruptible_capacity_reservation_allocation_result import (
+    StatusCreateInterruptibleCapacityReservationAllocationResult,
+    StatusCreateInterruptibleCapacityReservationAllocationResultOrStr,
+)
+from .status_ebs_status_details import StatusEbsStatusDetails, StatusEbsStatusDetailsOrStr
+from .status_elastic_gpu_health import StatusElasticGpuHealth, StatusElasticGpuHealthOrStr
+from .status_instance_network_interface import StatusInstanceNetworkInterface, StatusInstanceNetworkInterfaceOrStr
+from .status_instance_secondary_interface import StatusInstanceSecondaryInterface, StatusInstanceSecondaryInterfaceOrStr
+from .status_instance_status_details import StatusInstanceStatusDetails, StatusInstanceStatusDetailsOrStr
+from .status_instance_status_summary import StatusInstanceStatusSummary, StatusInstanceStatusSummaryOrStr
+from .status_mac_system_integrity_protection_configuration import (
+    StatusMacSystemIntegrityProtectionConfiguration,
+    StatusMacSystemIntegrityProtectionConfigurationOrStr,
+)
+from .status_move_address_to_vpc_result import StatusMoveAddressToVpcResult, StatusMoveAddressToVpcResultOrStr
+from .status_nat_gateway_address import StatusNatGatewayAddress, StatusNatGatewayAddressOrStr
+from .status_network_insights_access_scope_analysis import (
+    StatusNetworkInsightsAccessScopeAnalysis,
+    StatusNetworkInsightsAccessScopeAnalysisOrStr,
+)
+from .status_network_insights_analysis import StatusNetworkInsightsAnalysis, StatusNetworkInsightsAnalysisOrStr
+from .status_network_interface import StatusNetworkInterface, StatusNetworkInterfaceOrStr
+from .status_pending import StatusPending, StatusPendingOrStr
+from .status_restore_address_to_classic_result import (
+    StatusRestoreAddressToClassicResult,
+    StatusRestoreAddressToClassicResultOrStr,
+)
+from .status_route_server_bfd_status import StatusRouteServerBfdStatus, StatusRouteServerBfdStatusOrStr
+from .status_secondary_interface import StatusSecondaryInterface, StatusSecondaryInterfaceOrStr
+from .status_secondary_interface_attachment import (
+    StatusSecondaryInterfaceAttachment,
+    StatusSecondaryInterfaceAttachmentOrStr,
+)
+from .status_snapshot_tier_status import StatusSnapshotTierStatus, StatusSnapshotTierStatusOrStr
+from .status_vgw_telemetry import StatusVgwTelemetry, StatusVgwTelemetryOrStr
+from .status_volume_status_info import StatusVolumeStatusInfo, StatusVolumeStatusInfoOrStr
+from .status_without_initializing import StatusWithoutInitializing, StatusWithoutInitializingOrStr
+from .status_without_suppressed import StatusWithoutSuppressed, StatusWithoutSuppressedOrStr
+from .storage_tier import StorageTier, StorageTierOrStr
+from .storage_tier_without_standard import StorageTierWithoutStandard, StorageTierWithoutStandardOrStr
+from .strategy import Strategy, StrategyOrStr
+from .supported_architecture import SupportedArchitecture, SupportedArchitectureOrStr
+from .supported_boot_mode import SupportedBootMode, SupportedBootModeOrStr
+from .supported_feature import SupportedFeature, SupportedFeatureOrStr
+from .supported_ip_address_type import SupportedIpAddressType, SupportedIpAddressTypeOrStr
+from .supported_root_device_type import SupportedRootDeviceType, SupportedRootDeviceTypeOrStr
+from .supported_strategy import SupportedStrategy, SupportedStrategyOrStr
+from .supported_usage_class import SupportedUsageClass, SupportedUsageClassOrStr
+from .supported_virtualization_type import SupportedVirtualizationType, SupportedVirtualizationTypeOrStr
+from .target_capacity_unit_type import TargetCapacityUnitType, TargetCapacityUnitTypeOrStr
+from .target_capacity_unit_type_spot_fleet_request_config_data import (
+    TargetCapacityUnitTypeSpotFleetRequestConfigData,
+    TargetCapacityUnitTypeSpotFleetRequestConfigDataOrStr,
+)
+from .target_capacity_unit_type_target_capacity_specification import (
+    TargetCapacityUnitTypeTargetCapacitySpecification,
+    TargetCapacityUnitTypeTargetCapacitySpecificationOrStr,
+)
+from .target_environment import TargetEnvironment, TargetEnvironmentOrStr
+from .target_volume_type import TargetVolumeType, TargetVolumeTypeOrStr
+from .task_state import TaskState, TaskStateOrStr
+from .task_state_replace_root_volume_task import TaskStateReplaceRootVolumeTask, TaskStateReplaceRootVolumeTaskOrStr
+from .task_type import TaskType, TaskTypeOrStr
+from .tenancy import Tenancy, TenancyOrStr
+from .tenancy_amazon_elastic_compute_cloud_capacity_reservation_fleet_api import (
+    TenancyAmazonElasticComputeCloudCapacityReservationFleetApi,
+    TenancyAmazonElasticComputeCloudCapacityReservationFleetApiOrStr,
+)
+from .tenancy_amazon_elastic_compute_cloud_fleet_api import (
+    TenancyAmazonElasticComputeCloudFleetApi,
+    TenancyAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .tenancy_amazon_elastic_compute_cloud_launch_template_version_api import (
+    TenancyAmazonElasticComputeCloudLaunchTemplateVersionApi,
+    TenancyAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr,
+)
+from .tenancy_amazon_elastic_compute_cloud_operations_api import (
+    TenancyAmazonElasticComputeCloudOperationsApi,
+    TenancyAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .tenancy_capacity_block_offering import TenancyCapacityBlockOffering, TenancyCapacityBlockOfferingOrStr
+from .tenancy_capacity_manager_dimension import TenancyCapacityManagerDimension, TenancyCapacityManagerDimensionOrStr
+from .tenancy_capacity_reservation import TenancyCapacityReservation, TenancyCapacityReservationOrStr
+from .tenancy_capacity_reservation_info import TenancyCapacityReservationInfo, TenancyCapacityReservationInfoOrStr
+from .tenancy_create_capacity_reservation_fleet_result import (
+    TenancyCreateCapacityReservationFleetResult,
+    TenancyCreateCapacityReservationFleetResultOrStr,
+)
+from .tenancy_host import TenancyHost, TenancyHostOrStr
+from .tenancy_launch_template_placement import TenancyLaunchTemplatePlacement, TenancyLaunchTemplatePlacementOrStr
+from .tenancy_spot_placement import TenancySpotPlacement, TenancySpotPlacementOrStr
+from .tenancy_variant_zqhcoa import TenancyVariantZqhcoa, TenancyVariantZqhcoaOrStr
+from .tier import Tier, TierOrStr
+from .tpm_support import TpmSupport, TpmSupportOrStr
+from .tpm_support_variant_auxydo import TpmSupportVariantAuxydo, TpmSupportVariantAuxydoOrStr
+from .traffic_direction import TrafficDirection, TrafficDirectionOrStr
+from .traffic_direction_amazon_elastic_compute_cloud_traffic_mirror_filter_rule_api import (
+    TrafficDirectionAmazonElasticComputeCloudTrafficMirrorFilterRuleApi,
+    TrafficDirectionAmazonElasticComputeCloudTrafficMirrorFilterRuleApiOrStr,
+)
+from .traffic_direction_traffic_mirror_filter_rule import (
+    TrafficDirectionTrafficMirrorFilterRule,
+    TrafficDirectionTrafficMirrorFilterRuleOrStr,
+)
+from .traffic_direction_variant_adwutu import TrafficDirectionVariantAdwutu, TrafficDirectionVariantAdwutuOrStr
+from .traffic_ip_address_type import TrafficIpAddressType, TrafficIpAddressTypeOrStr
+from .traffic_ip_address_type_variant_ncrhjm import (
+    TrafficIpAddressTypeVariantNcrhjm,
+    TrafficIpAddressTypeVariantNcrhjmOrStr,
+)
+from .traffic_type import TrafficType, TrafficTypeOrStr
+from .traffic_type_flow_log import TrafficTypeFlowLog, TrafficTypeFlowLogOrStr
+from .transfer_type import TransferType, TransferTypeOrStr
+from .transport_protocol import TransportProtocol, TransportProtocolOrStr
+from .transport_protocol_variant_ysdnvu import TransportProtocolVariantYsdnvu, TransportProtocolVariantYsdnvuOrStr
+from .trust_provider_type import TrustProviderType, TrustProviderTypeOrStr
+from .trust_provider_type_amazon_elastic_compute_cloud_verified_access_instance_api import (
+    TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessInstanceApi,
+    TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessInstanceApiOrStr,
+)
+from .trust_provider_type_amazon_elastic_compute_cloud_verified_access_trust_provider_api import (
+    TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessTrustProviderApi,
+    TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessTrustProviderApiOrStr,
+)
+from .trust_provider_type_variant_rzojql import TrustProviderTypeVariantRzojql, TrustProviderTypeVariantRzojqlOrStr
+from .trust_provider_type_verified_access_trust_provider_condensed import (
+    TrustProviderTypeVerifiedAccessTrustProviderCondensed,
+    TrustProviderTypeVerifiedAccessTrustProviderCondensedOrStr,
+)
+from .tunnel_bandwidth import TunnelBandwidth, TunnelBandwidthOrStr
+from .tunnel_bandwidth_amazon_elastic_compute_cloud_vpn_connection_api import (
+    TunnelBandwidthAmazonElasticComputeCloudVpnConnectionApi,
+    TunnelBandwidthAmazonElasticComputeCloudVpnConnectionApiOrStr,
+)
+from .tunnel_bandwidth_vpn_connection_options import (
+    TunnelBandwidthVpnConnectionOptions,
+    TunnelBandwidthVpnConnectionOptionsOrStr,
+)
+from .tunnel_inside_ip_version import TunnelInsideIpVersion, TunnelInsideIpVersionOrStr
+from .tunnel_inside_ip_version_amazon_elastic_compute_cloud_vpn_connection_api import (
+    TunnelInsideIpVersionAmazonElasticComputeCloudVpnConnectionApi,
+    TunnelInsideIpVersionAmazonElasticComputeCloudVpnConnectionApiOrStr,
+)
+from .tunnel_inside_ip_version_vpn_connection_options import (
+    TunnelInsideIpVersionVpnConnectionOptions,
+    TunnelInsideIpVersionVpnConnectionOptionsOrStr,
+)
+from .type import Type, TypeOrStr
+from .type_amazon_elastic_compute_cloud_fleet_api import (
+    TypeAmazonElasticComputeCloudFleetApi,
+    TypeAmazonElasticComputeCloudFleetApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_ipam_scope_api import (
+    TypeAmazonElasticComputeCloudIpamScopeApi,
+    TypeAmazonElasticComputeCloudIpamScopeApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_local_gateway_route_api import (
+    TypeAmazonElasticComputeCloudLocalGatewayRouteApi,
+    TypeAmazonElasticComputeCloudLocalGatewayRouteApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_nat_gateway_api import (
+    TypeAmazonElasticComputeCloudNatGatewayApi,
+    TypeAmazonElasticComputeCloudNatGatewayApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_operations_api import (
+    TypeAmazonElasticComputeCloudOperationsApi,
+    TypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_secondary_network_api import (
+    TypeAmazonElasticComputeCloudSecondaryNetworkApi,
+    TypeAmazonElasticComputeCloudSecondaryNetworkApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_traffic_mirror_target_api import (
+    TypeAmazonElasticComputeCloudTrafficMirrorTargetApi,
+    TypeAmazonElasticComputeCloudTrafficMirrorTargetApiOrStr,
+)
+from .type_amazon_elastic_compute_cloud_vpn_gateway_api import (
+    TypeAmazonElasticComputeCloudVpnGatewayApi,
+    TypeAmazonElasticComputeCloudVpnGatewayApiOrStr,
+)
+from .type_client_vpn_authentication_request import (
+    TypeClientVpnAuthenticationRequest,
+    TypeClientVpnAuthenticationRequestOrStr,
+)
+from .type_fleet_data import TypeFleetData, TypeFleetDataOrStr
+from .type_ipam_scope_external_authority_configuration import (
+    TypeIpamScopeExternalAuthorityConfiguration,
+    TypeIpamScopeExternalAuthorityConfigurationOrStr,
+)
+from .type_onetime import TypeOnetime, TypeOnetimeOrStr
+from .type_spot_fleet_request_config_data import TypeSpotFleetRequestConfigData, TypeSpotFleetRequestConfigDataOrStr
+from .type_spot_instance_request import TypeSpotInstanceRequest, TypeSpotInstanceRequestOrStr
+from .type_transit_gateway_route import TypeTransitGatewayRoute, TypeTransitGatewayRouteOrStr
+from .type_variant_xbltgb import TypeVariantXbltgb, TypeVariantXbltgbOrStr
+from .type_verified_access_instance_user_trust_provider_client_configuration import (
+    TypeVerifiedAccessInstanceUserTrustProviderClientConfiguration,
+    TypeVerifiedAccessInstanceUserTrustProviderClientConfigurationOrStr,
+)
+from .type_vpn_connection import TypeVpnConnection, TypeVpnConnectionOrStr
+from .usage_strategy import UsageStrategy, UsageStrategyOrStr
+from .user_trust_provider_type import UserTrustProviderType, UserTrustProviderTypeOrStr
+from .user_trust_provider_type_variant_ubzhqm import (
+    UserTrustProviderTypeVariantUbzhqm,
+    UserTrustProviderTypeVariantUbzhqmOrStr,
+)
+from .verification_method import VerificationMethod, VerificationMethodOrStr
+from .virtual_private_gateway import VirtualPrivateGateway, VirtualPrivateGatewayOrStr
+from .virtual_private_gateway_enable import VirtualPrivateGatewayEnable, VirtualPrivateGatewayEnableOrStr
+from .virtual_private_gateway_exclusion import VirtualPrivateGatewayExclusion, VirtualPrivateGatewayExclusionOrStr
+from .virtualization_type import VirtualizationType, VirtualizationTypeOrStr
+from .virtualization_type_amazon_elastic_compute_cloud_instances_api import (
+    VirtualizationTypeAmazonElasticComputeCloudInstancesApi,
+    VirtualizationTypeAmazonElasticComputeCloudInstancesApiOrStr,
+)
+from .virtualization_type_amazon_elastic_compute_cloud_operations_api import (
+    VirtualizationTypeAmazonElasticComputeCloudOperationsApi,
+    VirtualizationTypeAmazonElasticComputeCloudOperationsApiOrStr,
+)
+from .volume_type import VolumeType, VolumeTypeOrStr
+from .volume_type_amazon_elastic_compute_cloud_volume_api import (
+    VolumeTypeAmazonElasticComputeCloudVolumeApi,
+    VolumeTypeAmazonElasticComputeCloudVolumeApiOrStr,
+)
+from .volume_type_launch_template_ebs_block_device import (
+    VolumeTypeLaunchTemplateEbsBlockDevice,
+    VolumeTypeLaunchTemplateEbsBlockDeviceOrStr,
+)
+from .volume_type_variant_ayetfp import VolumeTypeVariantAyetfp, VolumeTypeVariantAyetfpOrStr
+from .volume_type_variant_bunrtj import VolumeTypeVariantBunrtj, VolumeTypeVariantBunrtjOrStr
+from .volume_type_variant_omebjy import VolumeTypeVariantOmebjy, VolumeTypeVariantOmebjyOrStr
+from .vpc_endpoint_state import VpcEndpointState, VpcEndpointStateOrStr
+from .vpc_endpoint_type import VpcEndpointType, VpcEndpointTypeOrStr
+from .vpc_endpoint_type_vpc_endpoint import VpcEndpointTypeVpcEndpoint, VpcEndpointTypeVpcEndpointOrStr
+from .vpc_lattice import VpcLattice, VpcLatticeOrStr
+from .vpc_lattice_enable import VpcLatticeEnable, VpcLatticeEnableOrStr
+from .vpc_lattice_exclusion import VpcLatticeExclusion, VpcLatticeExclusionOrStr
+from .vpc_peering import VpcPeering, VpcPeeringOrStr
+from .vpc_peering_enable import VpcPeeringEnable, VpcPeeringEnableOrStr
+from .vpc_peering_exclusion import VpcPeeringExclusion, VpcPeeringExclusionOrStr
+from .vpn_ecmp_support import VpnEcmpSupport, VpnEcmpSupportOrStr
+from .vpn_ecmp_support_modify_transit_gateway_options import (
+    VpnEcmpSupportModifyTransitGatewayOptions,
+    VpnEcmpSupportModifyTransitGatewayOptionsOrStr,
+)
+from .vpn_ecmp_support_transit_gateway_options import (
+    VpnEcmpSupportTransitGatewayOptions,
+    VpnEcmpSupportTransitGatewayOptionsOrStr,
+)
+from .vpn_protocol import VpnProtocol, VpnProtocolOrStr
+from .x_amz_target import XAmzTarget, XAmzTargetOrStr
+from .x_amz_target_send_ssh_public_key import XAmzTargetSendSshPublicKey, XAmzTargetSendSshPublicKeyOrStr
+from .zero_size_preference import ZeroSizePreference, ZeroSizePreferenceOrStr
+from .zero_size_preference_capacity_reservation import (
+    ZeroSizePreferenceCapacityReservation,
+    ZeroSizePreferenceCapacityReservationOrStr,
+)
+from .zero_size_preference_variant_lzfjir import ZeroSizePreferenceVariantLzfjir, ZeroSizePreferenceVariantLzfjirOrStr
+from .zero_size_preference_variant_wscznv import ZeroSizePreferenceVariantWscznv, ZeroSizePreferenceVariantWscznvOrStr
+
+__all__ = [
+    "AcceleratorManufacturer",
+    "AcceleratorManufacturerOrStr",
+    "AcceleratorName",
+    "AcceleratorNameOrStr",
+    "AcceleratorType",
+    "AcceleratorTypeOrStr",
+    "ActivityStatus",
+    "ActivityStatusAmazonElasticComputeCloudSpotFleetRequestApi",
+    "ActivityStatusAmazonElasticComputeCloudSpotFleetRequestApiOrStr",
+    "ActivityStatusOrStr",
+    "AddNetworkService",
+    "AddNetworkServiceOrStr",
+    "AddressFamily",
+    "AddressFamilyAmazonElasticComputeCloudIpamPrefixListResolverApi",
+    "AddressFamilyAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr",
+    "AddressFamilyIpamPool",
+    "AddressFamilyIpamPoolOrStr",
+    "AddressFamilyIpamPrefixListResolver",
+    "AddressFamilyIpamPrefixListResolverOrStr",
+    "AddressFamilyOrStr",
+    "AddressTransferStatus",
+    "AddressTransferStatusOrStr",
+    "AddressType",
+    "AddressTypeOrStr",
+    "AdjustmentStatus",
+    "AdjustmentStatusModifyCapacityReservationResult",
+    "AdjustmentStatusModifyCapacityReservationResultOrStr",
+    "AdjustmentStatusOrStr",
+    "AdvertisementType",
+    "AdvertisementTypeIpamRouteProtectionFinding",
+    "AdvertisementTypeIpamRouteProtectionFindingOrStr",
+    "AdvertisementTypeOrStr",
+    "Affinity",
+    "AffinityOrStr",
+    "AggregateScore",
+    "AggregateScoreOrStr",
+    "Aggregation",
+    "AggregationOrStr",
+    "AggregationVariantYksfdd",
+    "AggregationVariantYksfddOrStr",
+    "AllocationStrategy",
+    "AllocationStrategyAmazonElasticComputeCloudOperationsApi",
+    "AllocationStrategyAmazonElasticComputeCloudOperationsApiOrStr",
+    "AllocationStrategyOrStr",
+    "AllocationStrategyPrioritized",
+    "AllocationStrategyPrioritizedOrStr",
+    "AllocationStrategyPrioritizedWithoutLowestprice",
+    "AllocationStrategyPrioritizedWithoutLowestpriceOrStr",
+    "AllocationType",
+    "AllocationTypeOrStr",
+    "AllowedImagesSettingsState",
+    "AllowedImagesSettingsStateEnableAllowedImagesSettingsResult",
+    "AllowedImagesSettingsStateEnableAllowedImagesSettingsResultOrStr",
+    "AllowedImagesSettingsStateEnabled",
+    "AllowedImagesSettingsStateEnabledOrStr",
+    "AllowedImagesSettingsStateOrStr",
+    "AllowsMultipleInstanceTypes",
+    "AllowsMultipleInstanceTypesOrStr",
+    "AmdSevSnp",
+    "AmdSevSnpAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "AmdSevSnpAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "AmdSevSnpAmazonElasticComputeCloudOperationsApi",
+    "AmdSevSnpAmazonElasticComputeCloudOperationsApiOrStr",
+    "AmdSevSnpCpuOptionsRequest",
+    "AmdSevSnpCpuOptionsRequestOrStr",
+    "AmdSevSnpLaunchTemplateCpuOptions",
+    "AmdSevSnpLaunchTemplateCpuOptionsOrStr",
+    "AmdSevSnpOrStr",
+    "AnalysisStatus",
+    "AnalysisStatusOrStr",
+    "AnnouncementDirection",
+    "AnnouncementDirectionOrStr",
+    "AppleInternal",
+    "AppleInternalMacSystemIntegrityProtectionConfigurationRequest",
+    "AppleInternalMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "AppleInternalOrStr",
+    "ApplianceModeSupport",
+    "ApplianceModeSupportOrStr",
+    "ApplianceModeSupportVariantVsasqk",
+    "ApplianceModeSupportVariantVsasqkOrStr",
+    "ApplyCancellationCharges",
+    "ApplyCancellationChargesOrStr",
+    "Architecture",
+    "ArchitectureImportInstanceLaunchSpecification",
+    "ArchitectureImportInstanceLaunchSpecificationOrStr",
+    "ArchitectureOrStr",
+    "ArchitectureType",
+    "ArchitectureTypeOrStr",
+    "ArchitectureVariantDryvnq",
+    "ArchitectureVariantDryvnqOrStr",
+    "AssociationStatusAmazonElasticComputeCloudOperationsApi",
+    "AssociationStatusAmazonElasticComputeCloudOperationsApiOrStr",
+    "AssociationType",
+    "AssociationTypeOrStr",
+    "AttachmentLimitType",
+    "AttachmentLimitTypeOrStr",
+    "AttachmentState",
+    "AttachmentStateOrStr",
+    "AttachmentType",
+    "AttachmentTypeOrStr",
+    "Attribute",
+    "AttributeAmazonElasticComputeCloudImageAttributeApi",
+    "AttributeAmazonElasticComputeCloudImageAttributeApiOrStr",
+    "AttributeAmazonElasticComputeCloudInstanceAttributeApi",
+    "AttributeAmazonElasticComputeCloudInstanceAttributeApiOrStr",
+    "AttributeAmazonElasticComputeCloudNetworkInterfaceAttributeApi",
+    "AttributeAmazonElasticComputeCloudNetworkInterfaceAttributeApiOrStr",
+    "AttributeAmazonElasticComputeCloudOperationsApi",
+    "AttributeAmazonElasticComputeCloudOperationsApiOrStr",
+    "AttributeAmazonElasticComputeCloudSnapshotAttributeApi",
+    "AttributeAmazonElasticComputeCloudSnapshotAttributeApiOrStr",
+    "AttributeAutoEnableIo",
+    "AttributeAutoEnableIoOrStr",
+    "AttributeEnableDnsSupport",
+    "AttributeEnableDnsSupportOrStr",
+    "AttributeName",
+    "AttributeNameOrStr",
+    "AttributeOrStr",
+    "AttributeVariantGebnos",
+    "AttributeVariantGebnosOrStr",
+    "AttributeVariantGvfcuc",
+    "AttributeVariantGvfcucOrStr",
+    "AttributeVariantJpnznk",
+    "AttributeVariantJpnznkOrStr",
+    "AttributeVariantNefrlf",
+    "AttributeVariantNefrlfOrStr",
+    "AttributeVariantVfyixn",
+    "AttributeVariantVfyixnOrStr",
+    "AttributeWithoutDescription",
+    "AttributeWithoutDescriptionOrStr",
+    "AutoAcceptSharedAssociations",
+    "AutoAcceptSharedAssociationsOrStr",
+    "AutoAcceptSharedAssociationsTransitGatewayMulticastDomainOptions",
+    "AutoAcceptSharedAssociationsTransitGatewayMulticastDomainOptionsOrStr",
+    "AutoAcceptSharedAttachments",
+    "AutoAcceptSharedAttachmentsModifyTransitGatewayOptions",
+    "AutoAcceptSharedAttachmentsModifyTransitGatewayOptionsOrStr",
+    "AutoAcceptSharedAttachmentsOrStr",
+    "AutoAcceptSharedAttachmentsTransitGatewayOptions",
+    "AutoAcceptSharedAttachmentsTransitGatewayOptionsOrStr",
+    "AutoPlacement",
+    "AutoPlacementHost",
+    "AutoPlacementHostOrStr",
+    "AutoPlacementOrStr",
+    "AutoPlacementVariantQpcett",
+    "AutoPlacementVariantQpcettOrStr",
+    "AutoProvisionZones",
+    "AutoProvisionZonesOrStr",
+    "AutoRecovery",
+    "AutoRecoveryInstanceMaintenanceOptionsRequest",
+    "AutoRecoveryInstanceMaintenanceOptionsRequestOrStr",
+    "AutoRecoveryLaunchTemplateInstanceMaintenanceOptions",
+    "AutoRecoveryLaunchTemplateInstanceMaintenanceOptionsOrStr",
+    "AutoRecoveryModifyInstanceMaintenanceOptionsResult",
+    "AutoRecoveryModifyInstanceMaintenanceOptionsResultOrStr",
+    "AutoRecoveryOrStr",
+    "AutoScalingIps",
+    "AutoScalingIpsOrStr",
+    "AvailabilityMode",
+    "AvailabilityModeNatGateway",
+    "AvailabilityModeNatGatewayOrStr",
+    "AvailabilityModeOrStr",
+    "AwsService",
+    "AwsServiceOrStr",
+    "BandwidthWeighting",
+    "BandwidthWeightingAmazonElasticComputeCloudOperationsApi",
+    "BandwidthWeightingAmazonElasticComputeCloudOperationsApiOrStr",
+    "BandwidthWeightingInstanceNetworkPerformanceOptionsRequest",
+    "BandwidthWeightingInstanceNetworkPerformanceOptionsRequestOrStr",
+    "BandwidthWeightingLaunchTemplateNetworkPerformanceOptions",
+    "BandwidthWeightingLaunchTemplateNetworkPerformanceOptionsOrStr",
+    "BandwidthWeightingModifyInstanceNetworkPerformanceResult",
+    "BandwidthWeightingModifyInstanceNetworkPerformanceResultOrStr",
+    "BandwidthWeightingOrStr",
+    "BandwidthWeightingVariantXywwzq",
+    "BandwidthWeightingVariantXywwzqOrStr",
+    "BareMetal",
+    "BareMetalOrStr",
+    "BaseSystem",
+    "BaseSystemMacSystemIntegrityProtectionConfigurationRequest",
+    "BaseSystemMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "BaseSystemOrStr",
+    "BgpStatus",
+    "BgpStatusOrStr",
+    "BootMode",
+    "BootModeAmazonElasticComputeCloudInstancesApi",
+    "BootModeAmazonElasticComputeCloudInstancesApiOrStr",
+    "BootModeAmazonElasticComputeCloudOperationsApi",
+    "BootModeAmazonElasticComputeCloudOperationsApiOrStr",
+    "BootModeOrStr",
+    "BootModeOverride",
+    "BootModeOverrideOrStr",
+    "BootModeVariantEnkyxs",
+    "BootModeVariantEnkyxsOrStr",
+    "BootModeVariantKqcoio",
+    "BootModeVariantKqcoioOrStr",
+    "BurstablePerformance",
+    "BurstablePerformanceOrStr",
+    "CancellationType",
+    "CancellationTypeOrStr",
+    "CapacityBlockExtensionStatus",
+    "CapacityBlockExtensionStatusOrStr",
+    "CapacityManagerStatus",
+    "CapacityManagerStatusEnableCapacityManagerResult",
+    "CapacityManagerStatusEnableCapacityManagerResultOrStr",
+    "CapacityManagerStatusGetCapacityManagerAttributesResult",
+    "CapacityManagerStatusGetCapacityManagerAttributesResultOrStr",
+    "CapacityManagerStatusOrStr",
+    "CapacityManagerStatusUpdateCapacityManagerOrganizationsAccessResult",
+    "CapacityManagerStatusUpdateCapacityManagerOrganizationsAccessResultOrStr",
+    "CapacityReservationPreference",
+    "CapacityReservationPreferenceAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "CapacityReservationPreferenceAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "CapacityReservationPreferenceCapacityReservationSpecificationResponse",
+    "CapacityReservationPreferenceCapacityReservationSpecificationResponseOrStr",
+    "CapacityReservationPreferenceLaunchTemplateCapacityReservationSpecificationResponse",
+    "CapacityReservationPreferenceLaunchTemplateCapacityReservationSpecificationResponseOrStr",
+    "CapacityReservationPreferenceOrStr",
+    "CapacityUnit",
+    "CapacityUnitOrStr",
+    "ChronologicalOrder",
+    "ChronologicalOrderOrStr",
+    "Code",
+    "CodeAmazonElasticComputeCloudClientVpnRouteApi",
+    "CodeAmazonElasticComputeCloudClientVpnRouteApiOrStr",
+    "CodeAmazonElasticComputeCloudClientVpnTargetNetworkApi",
+    "CodeAmazonElasticComputeCloudClientVpnTargetNetworkApiOrStr",
+    "CodeAmazonElasticComputeCloudFleetApi",
+    "CodeAmazonElasticComputeCloudFleetApiOrStr",
+    "CodeAmazonElasticComputeCloudFpgaImageApi",
+    "CodeAmazonElasticComputeCloudFpgaImageApiOrStr",
+    "CodeAmazonElasticComputeCloudInstancesApi",
+    "CodeAmazonElasticComputeCloudInstancesApiOrStr",
+    "CodeAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "CodeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "CodeAmazonElasticComputeCloudOperationsApi",
+    "CodeAmazonElasticComputeCloudOperationsApiOrStr",
+    "CodeAmazonElasticComputeCloudSpotFleetRequestApi",
+    "CodeAmazonElasticComputeCloudSpotFleetRequestApiOrStr",
+    "CodeAmazonElasticComputeCloudVerifiedAccessEndpointApi",
+    "CodeAmazonElasticComputeCloudVerifiedAccessEndpointApiOrStr",
+    "CodeAmazonElasticComputeCloudVpcPeeringConnectionApi",
+    "CodeAmazonElasticComputeCloudVpcPeeringConnectionApiOrStr",
+    "CodeClientCertificateRevocationListStatus",
+    "CodeClientCertificateRevocationListStatusOrStr",
+    "CodeClientVpnConnectionStatus",
+    "CodeClientVpnConnectionStatusOrStr",
+    "CodeClientVpnEndpointStatus",
+    "CodeClientVpnEndpointStatusOrStr",
+    "CodeDeleteQueuedReservedInstancesError",
+    "CodeDeleteQueuedReservedInstancesErrorOrStr",
+    "CodeInstanceStatusEvent",
+    "CodeInstanceStatusEventOrStr",
+    "CodeIpamDiscoveryFailureReason",
+    "CodeIpamDiscoveryFailureReasonOrStr",
+    "CodeIpamPoolCidrFailureReason",
+    "CodeIpamPoolCidrFailureReasonOrStr",
+    "CodeOrStr",
+    "CodeUnsuccessfulInstanceCreditSpecificationItemError",
+    "CodeUnsuccessfulInstanceCreditSpecificationItemErrorOrStr",
+    "CodeVerifiedAccessLogDeliveryStatus",
+    "CodeVerifiedAccessLogDeliveryStatusOrStr",
+    "Comparison",
+    "ComparisonOrStr",
+    "ComplianceStatus",
+    "ComplianceStatusOrStr",
+    "ConfigurationState",
+    "ConfigurationStateAmazonElasticComputeCloudLocalGatewayVirtualInterfaceGroupApi",
+    "ConfigurationStateAmazonElasticComputeCloudLocalGatewayVirtualInterfaceGroupApiOrStr",
+    "ConfigurationStateAmazonElasticComputeCloudOperationsApi",
+    "ConfigurationStateAmazonElasticComputeCloudOperationsApiOrStr",
+    "ConfigurationStateOrStr",
+    "ConnectionNotificationState",
+    "ConnectionNotificationStateOrStr",
+    "ConnectionNotificationType",
+    "ConnectionNotificationTypeOrStr",
+    "ConnectivityType",
+    "ConnectivityTypeNatGateway",
+    "ConnectivityTypeNatGatewayOrStr",
+    "ConnectivityTypeOrStr",
+    "ContainerFormat",
+    "ContainerFormatOrStr",
+    "CopyTagsFromSource",
+    "CopyTagsFromSourceOrStr",
+    "CpuManufacturer",
+    "CpuManufacturerOrStr",
+    "CurrencyCode",
+    "CurrencyCodeAmazonElasticComputeCloudReservedInstancesListingApi",
+    "CurrencyCodeAmazonElasticComputeCloudReservedInstancesListingApiOrStr",
+    "CurrencyCodeHostReservation",
+    "CurrencyCodeHostReservationOrStr",
+    "CurrencyCodeOrStr",
+    "CurrencyCodePurchase",
+    "CurrencyCodePurchaseOrStr",
+    "CurrencyCodeReservedInstanceLimitPrice",
+    "CurrencyCodeReservedInstanceLimitPriceOrStr",
+    "CurrencyCodeReservedInstances",
+    "CurrencyCodeReservedInstancesOffering",
+    "CurrencyCodeReservedInstancesOfferingOrStr",
+    "CurrencyCodeReservedInstancesOrStr",
+    "CurrencyCodeVariantEbcave",
+    "CurrencyCodeVariantEbcaveOrStr",
+    "CurrencyCodeVariantVwvmsd",
+    "CurrencyCodeVariantVwvmsdOrStr",
+    "CurrentFleetState",
+    "CurrentFleetStateAmazonElasticComputeCloudFleetApi",
+    "CurrentFleetStateAmazonElasticComputeCloudFleetApiOrStr",
+    "CurrentFleetStateOrStr",
+    "CurrentInstanceBootMode",
+    "CurrentInstanceBootModeOrStr",
+    "CurrentSpotFleetRequestState",
+    "CurrentSpotFleetRequestStateOrStr",
+    "DTraceRestrictions",
+    "DTraceRestrictionsMacSystemIntegrityProtectionConfigurationRequest",
+    "DTraceRestrictionsMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "DTraceRestrictionsOrStr",
+    "DebuggingRestrictions",
+    "DebuggingRestrictionsMacSystemIntegrityProtectionConfigurationRequest",
+    "DebuggingRestrictionsMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "DebuggingRestrictionsOrStr",
+    "DefaultRouteTableAssociation",
+    "DefaultRouteTableAssociationModifyTransitGatewayOptions",
+    "DefaultRouteTableAssociationModifyTransitGatewayOptionsOrStr",
+    "DefaultRouteTableAssociationOrStr",
+    "DefaultRouteTableAssociationTransitGatewayOptions",
+    "DefaultRouteTableAssociationTransitGatewayOptionsOrStr",
+    "DefaultRouteTablePropagation",
+    "DefaultRouteTablePropagationModifyTransitGatewayOptions",
+    "DefaultRouteTablePropagationModifyTransitGatewayOptionsOrStr",
+    "DefaultRouteTablePropagationOrStr",
+    "DefaultRouteTablePropagationTransitGatewayOptions",
+    "DefaultRouteTablePropagationTransitGatewayOptionsOrStr",
+    "DefaultTargetCapacityType",
+    "DefaultTargetCapacityTypeOrStr",
+    "DefaultVisibility",
+    "DefaultVisibilityOrStr",
+    "DefaultVisibilityVariantCagary",
+    "DefaultVisibilityVariantCagaryOrStr",
+    "DeliveryPreference",
+    "DeliveryPreferenceOrStr",
+    "DeliveryPreferenceVariantApisep",
+    "DeliveryPreferenceVariantApisepOrStr",
+    "DestinationTransitGatewayAttachmentType",
+    "DestinationTransitGatewayAttachmentTypeOrStr",
+    "DestinationTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRule",
+    "DestinationTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRuleOrStr",
+    "DeviceTrustProvider",
+    "DeviceTrustProviderOrStr",
+    "DeviceTrustProviderType",
+    "DeviceTrustProviderTypeOrStr",
+    "DeviceTrustProviderTypeVariantQbnwoa",
+    "DeviceTrustProviderTypeVariantQbnwoaOrStr",
+    "Dimension",
+    "DimensionOrStr",
+    "DiskImageFormat",
+    "DiskImageFormatAmazonElasticComputeCloudOperationsApi",
+    "DiskImageFormatAmazonElasticComputeCloudOperationsApiOrStr",
+    "DiskImageFormatExportImageResult",
+    "DiskImageFormatExportImageResultOrStr",
+    "DiskImageFormatOrStr",
+    "DnsRecordIpType",
+    "DnsRecordIpTypeOrStr",
+    "DnsSupport",
+    "DnsSupportModifyTransitGatewayOptions",
+    "DnsSupportModifyTransitGatewayOptionsOrStr",
+    "DnsSupportOrStr",
+    "DnsSupportTransitGatewayOptions",
+    "DnsSupportTransitGatewayOptionsOrStr",
+    "DnsSupportVariantBgusuy",
+    "DnsSupportVariantBgusuyOrStr",
+    "Domain",
+    "DomainOrStr",
+    "DynamicRouting",
+    "DynamicRoutingCreateTransitGatewayPeeringAttachmentRequestOptions",
+    "DynamicRoutingCreateTransitGatewayPeeringAttachmentRequestOptionsOrStr",
+    "DynamicRoutingOrStr",
+    "EbsOptimizedSupport",
+    "EbsOptimizedSupportOrStr",
+    "EgressOnlyInternetGatewayAmazonElasticComputeCloudOperationsApi",
+    "EgressOnlyInternetGatewayAmazonElasticComputeCloudOperationsApiOrStr",
+    "EgressOnlyInternetGatewayEnable",
+    "EgressOnlyInternetGatewayEnableOrStr",
+    "EgressOnlyInternetGatewayExclusion",
+    "EgressOnlyInternetGatewayExclusionOrStr",
+    "ElasticFileSystem",
+    "ElasticFileSystemEnable",
+    "ElasticFileSystemEnableOrStr",
+    "ElasticFileSystemExclusion",
+    "ElasticFileSystemExclusionOrStr",
+    "ElasticFileSystemOrStr",
+    "ElasticGpuState",
+    "ElasticGpuStateOrStr",
+    "EnaSupport",
+    "EnaSupportOrStr",
+    "EncryptionState",
+    "EncryptionStateOrStr",
+    "EncryptionSupport",
+    "EncryptionSupportEbsInfo",
+    "EncryptionSupportEbsInfoOrStr",
+    "EncryptionSupportModifyTransitGatewayOptions",
+    "EncryptionSupportModifyTransitGatewayOptionsOrStr",
+    "EncryptionSupportOrStr",
+    "EndDateType",
+    "EndDateTypeOrStr",
+    "EndDateTypeVariantGeceun",
+    "EndDateTypeVariantGeceunOrStr",
+    "EndDateTypeVariantWkasrq",
+    "EndDateTypeVariantWkasrqOrStr",
+    "EndWeekDay",
+    "EndWeekDayOrStr",
+    "EndpointIpAddressType",
+    "EndpointIpAddressTypeOrStr",
+    "EndpointIpAddressTypeVariantCrqell",
+    "EndpointIpAddressTypeVariantCrqellOrStr",
+    "EndpointType",
+    "EndpointTypeOrStr",
+    "EndpointTypeVerifiedAccessEndpoint",
+    "EndpointTypeVerifiedAccessEndpointOrStr",
+    "EventType",
+    "EventTypeFleetRequestChange",
+    "EventTypeFleetRequestChangeOrStr",
+    "EventTypeHistoryRecord",
+    "EventTypeHistoryRecordEntry",
+    "EventTypeHistoryRecordEntryOrStr",
+    "EventTypeHistoryRecordOrStr",
+    "EventTypeOrStr",
+    "ExcessCapacityTerminationPolicy",
+    "ExcessCapacityTerminationPolicyAmazonElasticComputeCloudOperationsApi",
+    "ExcessCapacityTerminationPolicyAmazonElasticComputeCloudOperationsApiOrStr",
+    "ExcessCapacityTerminationPolicyFleetData",
+    "ExcessCapacityTerminationPolicyFleetDataOrStr",
+    "ExcessCapacityTerminationPolicyOrStr",
+    "ExcessCapacityTerminationPolicyVariantDnxhev",
+    "ExcessCapacityTerminationPolicyVariantDnxhevOrStr",
+    "ExclusionsAllowed",
+    "ExclusionsAllowedOrStr",
+    "FileFormat",
+    "FileFormatDestinationOptionsResponse",
+    "FileFormatDestinationOptionsResponseOrStr",
+    "FileFormatOrStr",
+    "FilesystemProtections",
+    "FilesystemProtectionsMacSystemIntegrityProtectionConfigurationRequest",
+    "FilesystemProtectionsMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "FilesystemProtectionsOrStr",
+    "FindingsFound",
+    "FindingsFoundOrStr",
+    "FleetState",
+    "FleetStateOrStr",
+    "FlexibleEnaQueuesSupport",
+    "FlexibleEnaQueuesSupportOrStr",
+    "Format",
+    "FormatOrStr",
+    "Frequency",
+    "FrequencyOrStr",
+    "GatewayAssociationState",
+    "GatewayAssociationStateOrStr",
+    "Group",
+    "GroupAmazonElasticComputeCloudSnapshotAttributeApi",
+    "GroupAmazonElasticComputeCloudSnapshotAttributeApiOrStr",
+    "GroupBy",
+    "GroupByOrStr",
+    "GroupOrStr",
+    "HaStatus",
+    "HaStatusOrStr",
+    "HighestFindingSeverityLabel",
+    "HighestFindingSeverityLabelOrStr",
+    "HostMaintenance",
+    "HostMaintenanceHost",
+    "HostMaintenanceHostOrStr",
+    "HostMaintenanceOrStr",
+    "HostRecovery",
+    "HostRecoveryHost",
+    "HostRecoveryHostOrStr",
+    "HostRecoveryOrStr",
+    "HostRecoveryVariantQeumly",
+    "HostRecoveryVariantQeumlyOrStr",
+    "HostnameType",
+    "HostnameTypeAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "HostnameTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "HostnameTypeLaunchTemplatePrivateDnsNameOptions",
+    "HostnameTypeLaunchTemplatePrivateDnsNameOptionsOrStr",
+    "HostnameTypeOrStr",
+    "HostnameTypePrivateDnsNameOptionsRequest",
+    "HostnameTypePrivateDnsNameOptionsRequestOrStr",
+    "HostnameTypePublicdualstackdnsname",
+    "HostnameTypePublicdualstackdnsnameOrStr",
+    "HttpEndpoint",
+    "HttpEndpointAmazonElasticComputeCloudInstancesApi",
+    "HttpEndpointAmazonElasticComputeCloudInstancesApiOrStr",
+    "HttpEndpointAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "HttpEndpointAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "HttpEndpointAmazonElasticComputeCloudOperationsApi",
+    "HttpEndpointAmazonElasticComputeCloudOperationsApiOrStr",
+    "HttpEndpointInstanceMetadataOptionsRequest",
+    "HttpEndpointInstanceMetadataOptionsRequestOrStr",
+    "HttpEndpointInstanceMetadataOptionsResponse",
+    "HttpEndpointInstanceMetadataOptionsResponseOrStr",
+    "HttpEndpointLaunchTemplateInstanceMetadataOptions",
+    "HttpEndpointLaunchTemplateInstanceMetadataOptionsOrStr",
+    "HttpEndpointNopreference",
+    "HttpEndpointNopreferenceOrStr",
+    "HttpEndpointOrStr",
+    "HttpEndpointVariantVnhdgf",
+    "HttpEndpointVariantVnhdgfOrStr",
+    "HttpProtocolIpv6",
+    "HttpProtocolIpv6InstanceMetadataOptionsRequest",
+    "HttpProtocolIpv6InstanceMetadataOptionsRequestOrStr",
+    "HttpProtocolIpv6InstanceMetadataOptionsResponse",
+    "HttpProtocolIpv6InstanceMetadataOptionsResponseOrStr",
+    "HttpProtocolIpv6OrStr",
+    "HttpProtocolIpv6VariantRrlnkx",
+    "HttpProtocolIpv6VariantRrlnkxOrStr",
+    "HttpTokens",
+    "HttpTokensAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "HttpTokensAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "HttpTokensAmazonElasticComputeCloudOperationsApi",
+    "HttpTokensAmazonElasticComputeCloudOperationsApiOrStr",
+    "HttpTokensEnforced",
+    "HttpTokensEnforcedNopreference",
+    "HttpTokensEnforcedNopreferenceOrStr",
+    "HttpTokensEnforcedOrStr",
+    "HttpTokensInstanceMetadataOptionsRequest",
+    "HttpTokensInstanceMetadataOptionsRequestOrStr",
+    "HttpTokensInstanceMetadataOptionsResponse",
+    "HttpTokensInstanceMetadataOptionsResponseOrStr",
+    "HttpTokensNopreference",
+    "HttpTokensNopreferenceOrStr",
+    "HttpTokensOrStr",
+    "HttpTokensVariantOkwwhm",
+    "HttpTokensVariantOkwwhmOrStr",
+    "Hypervisor",
+    "HypervisorAmazonElasticComputeCloudInstancesApi",
+    "HypervisorAmazonElasticComputeCloudInstancesApiOrStr",
+    "HypervisorAmazonElasticComputeCloudOperationsApi",
+    "HypervisorAmazonElasticComputeCloudOperationsApiOrStr",
+    "HypervisorOrStr",
+    "Igmpv2Support",
+    "Igmpv2SupportOrStr",
+    "Igmpv2SupportTransitGatewayMulticastDomainOptions",
+    "Igmpv2SupportTransitGatewayMulticastDomainOptionsOrStr",
+    "ImageBlockPublicAccessState",
+    "ImageBlockPublicAccessStateEnableImageBlockPublicAccessResult",
+    "ImageBlockPublicAccessStateEnableImageBlockPublicAccessResultOrStr",
+    "ImageBlockPublicAccessStateOrStr",
+    "ImageType",
+    "ImageTypeOrStr",
+    "ImdsSupport",
+    "ImdsSupportOrStr",
+    "ImdsSupportVariantRznsyo",
+    "ImdsSupportVariantRznsyoOrStr",
+    "IngestionStatus",
+    "IngestionStatusOrStr",
+    "InitializationType",
+    "InitializationTypeOrStr",
+    "InstanceFamily",
+    "InstanceFamilyOrStr",
+    "InstanceGeneration",
+    "InstanceGenerationOrStr",
+    "InstanceHealth",
+    "InstanceHealthOrStr",
+    "InstanceInitiatedShutdownBehavior",
+    "InstanceInitiatedShutdownBehaviorOrStr",
+    "InstanceInitiatedShutdownBehaviorResponseLaunchTemplateData",
+    "InstanceInitiatedShutdownBehaviorResponseLaunchTemplateDataOrStr",
+    "InstanceInitiatedShutdownBehaviorVariantTfjxcl",
+    "InstanceInitiatedShutdownBehaviorVariantTfjxclOrStr",
+    "InstanceInterruptionBehavior",
+    "InstanceInterruptionBehaviorAmazonElasticComputeCloudInstancesApi",
+    "InstanceInterruptionBehaviorAmazonElasticComputeCloudInstancesApiOrStr",
+    "InstanceInterruptionBehaviorAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "InstanceInterruptionBehaviorAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "InstanceInterruptionBehaviorLaunchTemplateSpotMarketOptions",
+    "InstanceInterruptionBehaviorLaunchTemplateSpotMarketOptionsOrStr",
+    "InstanceInterruptionBehaviorOrStr",
+    "InstanceInterruptionBehaviorVariantIkysgy",
+    "InstanceInterruptionBehaviorVariantIkysgyOrStr",
+    "InstanceLifecycle",
+    "InstanceLifecycleOrStr",
+    "InstanceMatchCriteria",
+    "InstanceMatchCriteriaAmazonElasticComputeCloudCapacityReservationFleetApi",
+    "InstanceMatchCriteriaAmazonElasticComputeCloudCapacityReservationFleetApiOrStr",
+    "InstanceMatchCriteriaCreateCapacityReservationFleetResult",
+    "InstanceMatchCriteriaCreateCapacityReservationFleetResultOrStr",
+    "InstanceMatchCriteriaOrStr",
+    "InstanceMatchCriteriaVariantAjwblb",
+    "InstanceMatchCriteriaVariantAjwblbOrStr",
+    "InstanceMatchCriteriaVariantAzjdnc",
+    "InstanceMatchCriteriaVariantAzjdncOrStr",
+    "InstanceMetadataTags",
+    "InstanceMetadataTagsAmazonElasticComputeCloudOperationsApi",
+    "InstanceMetadataTagsAmazonElasticComputeCloudOperationsApiOrStr",
+    "InstanceMetadataTagsInstanceMetadataOptionsRequest",
+    "InstanceMetadataTagsInstanceMetadataOptionsRequestOrStr",
+    "InstanceMetadataTagsInstanceMetadataOptionsResponse",
+    "InstanceMetadataTagsInstanceMetadataOptionsResponseOrStr",
+    "InstanceMetadataTagsLaunchTemplateInstanceMetadataOptions",
+    "InstanceMetadataTagsLaunchTemplateInstanceMetadataOptionsOrStr",
+    "InstanceMetadataTagsNopreference",
+    "InstanceMetadataTagsNopreferenceOrStr",
+    "InstanceMetadataTagsOrStr",
+    "InstanceMetadataTagsVariantWrqkne",
+    "InstanceMetadataTagsVariantWrqkneOrStr",
+    "InstancePlatform",
+    "InstancePlatformOrStr",
+    "InstancePlatformReservationFleetInstanceSpecification",
+    "InstancePlatformReservationFleetInstanceSpecificationOrStr",
+    "InstancePlatformVariantFjzewc",
+    "InstancePlatformVariantFjzewcOrStr",
+    "InstanceTenancy",
+    "InstanceTenancyAmazonElasticComputeCloudVpcApi",
+    "InstanceTenancyAmazonElasticComputeCloudVpcApiOrStr",
+    "InstanceTenancyOrStr",
+    "InstanceTenancyVariantUswtzl",
+    "InstanceTenancyVariantUswtzlOrStr",
+    "InstanceTenancyVariantVharjs",
+    "InstanceTenancyVariantVharjsOrStr",
+    "InstanceTenancyVpc",
+    "InstanceTenancyVpcOrStr",
+    "InstanceType",
+    "InstanceTypeAmazonElasticComputeCloudFleetApi",
+    "InstanceTypeAmazonElasticComputeCloudFleetApiOrStr",
+    "InstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "InstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "InstanceTypeImportInstanceLaunchSpecification",
+    "InstanceTypeImportInstanceLaunchSpecificationOrStr",
+    "InstanceTypeOrStr",
+    "InstanceTypeReservationFleetInstanceSpecification",
+    "InstanceTypeReservationFleetInstanceSpecificationOrStr",
+    "InstanceTypeReservedInstancesConfiguration",
+    "InstanceTypeReservedInstancesConfigurationOrStr",
+    "InstanceTypeResponseLaunchTemplateData",
+    "InstanceTypeResponseLaunchTemplateDataOrStr",
+    "InstanceTypeVariantBbizvl",
+    "InstanceTypeVariantBbizvlOrStr",
+    "InstanceTypeVariantBvkdml",
+    "InstanceTypeVariantBvkdmlOrStr",
+    "InstanceTypeVariantNxayrn",
+    "InstanceTypeVariantNxayrnOrStr",
+    "InstanceTypeVariantOztyro",
+    "InstanceTypeVariantOztyroOrStr",
+    "InstanceTypeVariantXzsykr",
+    "InstanceTypeVariantXzsykrOrStr",
+    "InstanceTypeVariantZahtdq",
+    "InstanceTypeVariantZahtdqOrStr",
+    "InstanceTypeVariantZyktke",
+    "InstanceTypeVariantZyktkeOrStr",
+    "InterconnectStatus",
+    "InterconnectStatusOrStr",
+    "InterfaceProtocol",
+    "InterfaceProtocolOrStr",
+    "InterfaceType",
+    "InterfaceTypeAmazonElasticComputeCloudNetworkInterfaceApi",
+    "InterfaceTypeAmazonElasticComputeCloudNetworkInterfaceApiOrStr",
+    "InterfaceTypeAmazonElasticComputeCloudOperationsApi",
+    "InterfaceTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "InterfaceTypeLaunchTemplateInstanceSecondaryInterfaceSpecification",
+    "InterfaceTypeLaunchTemplateInstanceSecondaryInterfaceSpecificationOrStr",
+    "InterfaceTypeNetworkInterface",
+    "InterfaceTypeNetworkInterfaceOrStr",
+    "InterfaceTypeOrStr",
+    "InternetGatewayAmazonElasticComputeCloudOperationsApi",
+    "InternetGatewayAmazonElasticComputeCloudOperationsApiOrStr",
+    "InternetGatewayBlockMode",
+    "InternetGatewayBlockModeOrStr",
+    "InternetGatewayBlockModeVpcBlockPublicAccessOptions",
+    "InternetGatewayBlockModeVpcBlockPublicAccessOptionsOrStr",
+    "InternetGatewayEnable",
+    "InternetGatewayEnableOrStr",
+    "InternetGatewayExclusion",
+    "InternetGatewayExclusionMode",
+    "InternetGatewayExclusionModeOrStr",
+    "InternetGatewayExclusionOrStr",
+    "InterruptionType",
+    "InterruptionTypeCreateInterruptibleCapacityReservationAllocationResult",
+    "InterruptionTypeCreateInterruptibleCapacityReservationAllocationResultOrStr",
+    "InterruptionTypeInterruptionInfo",
+    "InterruptionTypeInterruptionInfoOrStr",
+    "InterruptionTypeOrStr",
+    "InterruptionTypeUpdateInterruptibleCapacityReservationAllocationResult",
+    "InterruptionTypeUpdateInterruptibleCapacityReservationAllocationResultOrStr",
+    "IpAddressType",
+    "IpAddressTypeAmazonElasticComputeCloudVpcEndpointApi",
+    "IpAddressTypeAmazonElasticComputeCloudVpcEndpointApiOrStr",
+    "IpAddressTypeEc2InstanceConnectEndpoint",
+    "IpAddressTypeEc2InstanceConnectEndpointOrStr",
+    "IpAddressTypeOrStr",
+    "IpAddressTypeVariantRtdrcj",
+    "IpAddressTypeVariantRtdrcjOrStr",
+    "IpScope",
+    "IpScopeOrStr",
+    "IpScopeVariantVbewfq",
+    "IpScopeVariantVbewfqOrStr",
+    "IpSource",
+    "IpSourceOrStr",
+    "IpVersion",
+    "IpVersionOrStr",
+    "IpVersionVariantVkwvrt",
+    "IpVersionVariantVkwvrtOrStr",
+    "IpamScopeType",
+    "IpamScopeTypeAmazonElasticComputeCloudIpamScopeApi",
+    "IpamScopeTypeAmazonElasticComputeCloudIpamScopeApiOrStr",
+    "IpamScopeTypeOrStr",
+    "Ipv6AddressAttribute",
+    "Ipv6AddressAttributeOrStr",
+    "Ipv6Support",
+    "Ipv6SupportCreateTransitGatewayVpcAttachmentRequestOptions",
+    "Ipv6SupportCreateTransitGatewayVpcAttachmentRequestOptionsOrStr",
+    "Ipv6SupportModifyTransitGatewayVpcAttachmentRequestOptions",
+    "Ipv6SupportModifyTransitGatewayVpcAttachmentRequestOptionsOrStr",
+    "Ipv6SupportOrStr",
+    "KextSigning",
+    "KextSigningMacSystemIntegrityProtectionConfigurationRequest",
+    "KextSigningMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "KextSigningOrStr",
+    "KeyFormat",
+    "KeyFormatAmazonElasticComputeCloudOperationsApi",
+    "KeyFormatAmazonElasticComputeCloudOperationsApiOrStr",
+    "KeyFormatGetInstanceTpmEkPubResult",
+    "KeyFormatGetInstanceTpmEkPubResultOrStr",
+    "KeyFormatOrStr",
+    "KeyType",
+    "KeyTypeAmazonElasticComputeCloudOperationsApi",
+    "KeyTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "KeyTypeGetInstanceTpmEkPubResult",
+    "KeyTypeGetInstanceTpmEkPubResultOrStr",
+    "KeyTypeKeyPairInfo",
+    "KeyTypeKeyPairInfoOrStr",
+    "KeyTypeOrStr",
+    "LambdaEnable",
+    "LambdaEnableOrStr",
+    "LambdaExclusion",
+    "LambdaExclusionOrStr",
+    "LambdaModel",
+    "LambdaModelOrStr",
+    "LastTieringOperationStatus",
+    "LastTieringOperationStatusOrStr",
+    "LastVersionCreationStatus",
+    "LastVersionCreationStatusOrStr",
+    "LatestDeliveryStatus",
+    "LatestDeliveryStatusOrStr",
+    "LaunchStatus",
+    "LaunchStatusOrStr",
+    "Lifecycle",
+    "LifecycleOrStr",
+    "LifecycleVariantNealkj",
+    "LifecycleVariantNealkjOrStr",
+    "LocalStorage",
+    "LocalStorageOrStr",
+    "LocalStorageType",
+    "LocalStorageTypeOrStr",
+    "Location",
+    "LocationOrStr",
+    "LocationType",
+    "LocationTypeInstanceTypeOffering",
+    "LocationTypeInstanceTypeOfferingOrStr",
+    "LocationTypeOrStr",
+    "LocationVariantHpjwps",
+    "LocationVariantHpjwpsOrStr",
+    "LockMode",
+    "LockModeOrStr",
+    "LockState",
+    "LockStateOrStr",
+    "LogDestinationType",
+    "LogDestinationTypeFlowLog",
+    "LogDestinationTypeFlowLogOrStr",
+    "LogDestinationTypeOrStr",
+    "MacSystemIntegrityProtectionStatus",
+    "MacSystemIntegrityProtectionStatusOrStr",
+    "ManagedBy",
+    "ManagedByAmazonElasticComputeCloudOperationsApi",
+    "ManagedByAmazonElasticComputeCloudOperationsApiOrStr",
+    "ManagedByGetEnabledIpamPolicyResult",
+    "ManagedByGetEnabledIpamPolicyResultOrStr",
+    "ManagedByGetImageBlockPublicAccessStateResult",
+    "ManagedByGetImageBlockPublicAccessStateResultOrStr",
+    "ManagedByGetSerialConsoleAccessStatusResult",
+    "ManagedByGetSerialConsoleAccessStatusResultOrStr",
+    "ManagedByGetSnapshotBlockPublicAccessStateResult",
+    "ManagedByGetSnapshotBlockPublicAccessStateResultOrStr",
+    "ManagedByInstanceMetadataDefaultsResponse",
+    "ManagedByInstanceMetadataDefaultsResponseOrStr",
+    "ManagedByOrStr",
+    "ManagedByVpcBlockPublicAccessOptions",
+    "ManagedByVpcBlockPublicAccessOptionsOrStr",
+    "ManagementState",
+    "ManagementStateOrStr",
+    "MarketType",
+    "MarketTypeAmazonElasticComputeCloudInstancesApi",
+    "MarketTypeAmazonElasticComputeCloudInstancesApiOrStr",
+    "MarketTypeAmazonElasticComputeCloudOperationsApi",
+    "MarketTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "MarketTypeLaunchTemplateInstanceMarketOptions",
+    "MarketTypeLaunchTemplateInstanceMarketOptionsOrStr",
+    "MarketTypeOrStr",
+    "MaximumSeverityLabel",
+    "MaximumSeverityLabelOrStr",
+    "MemberType",
+    "MemberTypeOrStr",
+    "MeteredAccount",
+    "MeteredAccountAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApi",
+    "MeteredAccountAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApiOrStr",
+    "MeteredAccountOrStr",
+    "MeteredAccountTransitGatewayMeteringPolicyEntry",
+    "MeteredAccountTransitGatewayMeteringPolicyEntryOrStr",
+    "Metric",
+    "MetricAmazonElasticComputeCloudOperationsApi",
+    "MetricAmazonElasticComputeCloudOperationsApiOrStr",
+    "MetricMetricValue",
+    "MetricMetricValueOrStr",
+    "MetricName",
+    "MetricNameOrStr",
+    "MetricOrStr",
+    "MetricVariantGyodbk",
+    "MetricVariantGyodbkOrStr",
+    "MetricVariantUomtvg",
+    "MetricVariantUomtvgOrStr",
+    "Mode",
+    "ModeAmazonElasticComputeCloudOperationsApi",
+    "ModeAmazonElasticComputeCloudOperationsApiOrStr",
+    "ModeOrStr",
+    "ModeVariantGpfqsh",
+    "ModeVariantGpfqshOrStr",
+    "ModeVpcEncryptionControl",
+    "ModeVpcEncryptionControlOrStr",
+    "ModificationState",
+    "ModificationStateAmazonElasticComputeCloudOperationsApi",
+    "ModificationStateAmazonElasticComputeCloudOperationsApiOrStr",
+    "ModificationStateOrStr",
+    "MoveStatus",
+    "MoveStatusOrStr",
+    "MulticastSupport",
+    "MulticastSupportOrStr",
+    "Name",
+    "NameEbsStatusDetails",
+    "NameEbsStatusDetailsOrStr",
+    "NameInstanceStatusDetails",
+    "NameInstanceStatusDetailsOrStr",
+    "NameOrStr",
+    "NameVolumeStatusDetails",
+    "NameVolumeStatusDetailsOrStr",
+    "NatGatewayAmazonElasticComputeCloudOperationsApi",
+    "NatGatewayAmazonElasticComputeCloudOperationsApiOrStr",
+    "NatGatewayEnable",
+    "NatGatewayEnableOrStr",
+    "NatGatewayExclusion",
+    "NatGatewayExclusionOrStr",
+    "NatGatewaySupport",
+    "NatGatewaySupportEnable",
+    "NatGatewaySupportEnableOrStr",
+    "NatGatewaySupportOrStr",
+    "NatGatewaySupportVariantNycemj",
+    "NatGatewaySupportVariantNycemjOrStr",
+    "NatSystemRouteSupport",
+    "NatSystemRouteSupportOrStr",
+    "NatSystemRouteSupportVariantBvlxgm",
+    "NatSystemRouteSupportVariantBvlxgmOrStr",
+    "NestedVirtualization",
+    "NestedVirtualizationCpuOptionsRequest",
+    "NestedVirtualizationCpuOptionsRequestOrStr",
+    "NestedVirtualizationLaunchTemplateCpuOptions",
+    "NestedVirtualizationLaunchTemplateCpuOptionsOrStr",
+    "NestedVirtualizationModifyInstanceCpuOptionsResult",
+    "NestedVirtualizationModifyInstanceCpuOptionsResultOrStr",
+    "NestedVirtualizationOrStr",
+    "NestedVirtualizationVariantWunngx",
+    "NestedVirtualizationVariantWunngxOrStr",
+    "NetworkInterfaceAttachmentStatus",
+    "NetworkInterfaceAttachmentStatusOrStr",
+    "NetworkService",
+    "NetworkServiceOrStr",
+    "NetworkType",
+    "NetworkTypeOrStr",
+    "NitroEnclavesSupport",
+    "NitroEnclavesSupportOrStr",
+    "NitroTpmSupport",
+    "NitroTpmSupportOrStr",
+    "NvmeSupport",
+    "NvmeSupportOrStr",
+    "NvramProtections",
+    "NvramProtectionsMacSystemIntegrityProtectionConfigurationRequest",
+    "NvramProtectionsMacSystemIntegrityProtectionConfigurationRequestOrStr",
+    "NvramProtectionsOrStr",
+    "OfferingClass",
+    "OfferingClassOrStr",
+    "OfferingClassReservedInstances",
+    "OfferingClassReservedInstancesOffering",
+    "OfferingClassReservedInstancesOfferingOrStr",
+    "OfferingClassReservedInstancesOrStr",
+    "OfferingClassVariantOinadh",
+    "OfferingClassVariantOinadhOrStr",
+    "OfferingType",
+    "OfferingTypeOrStr",
+    "OfferingTypeVariantLrfedt",
+    "OfferingTypeVariantLrfedtOrStr",
+    "OnDemandAllocationStrategy",
+    "OnDemandAllocationStrategyOrStr",
+    "Operation",
+    "OperationAmazonElasticComputeCloudOperationsApi",
+    "OperationAmazonElasticComputeCloudOperationsApiOrStr",
+    "OperationOrStr",
+    "OperationType",
+    "OperationTypeAmazonElasticComputeCloudImageAttributeApi",
+    "OperationTypeAmazonElasticComputeCloudImageAttributeApiOrStr",
+    "OperationTypeAmazonElasticComputeCloudSnapshotAttributeApi",
+    "OperationTypeAmazonElasticComputeCloudSnapshotAttributeApiOrStr",
+    "OperationTypeOrStr",
+    "OptInStatus",
+    "OptInStatusOrStr",
+    "OptInStatusWithoutOptinnotrequired",
+    "OptInStatusWithoutOptinnotrequiredOrStr",
+    "OptionName",
+    "OptionNameOrStr",
+    "Origin",
+    "OriginOrStr",
+    "OriginalVolumeType",
+    "OriginalVolumeTypeOrStr",
+    "OutputFormat",
+    "OutputFormatOrStr",
+    "OutputFormatVariantIfszad",
+    "OutputFormatVariantIfszadOrStr",
+    "OverlapStatus",
+    "OverlapStatusOrStr",
+    "PartitionLoadFrequency",
+    "PartitionLoadFrequencyOrStr",
+    "PayerResponsibility",
+    "PayerResponsibilityOrStr",
+    "PayerResponsibilityType",
+    "PayerResponsibilityTypeOrStr",
+    "PayerResponsibilityVpcendpointaccount",
+    "PayerResponsibilityVpcendpointaccountOrStr",
+    "PaymentOption",
+    "PaymentOptionHostReservation",
+    "PaymentOptionHostReservationOrStr",
+    "PaymentOptionOrStr",
+    "PaymentOptionPurchase",
+    "PaymentOptionPurchaseOrStr",
+    "PeerLivenessDetection",
+    "PeerLivenessDetectionOrStr",
+    "PeerLivenessDetectionRouteServerBgpOptions",
+    "PeerLivenessDetectionRouteServerBgpOptionsOrStr",
+    "Period",
+    "PeriodAmazonElasticComputeCloudOperationsApi",
+    "PeriodAmazonElasticComputeCloudOperationsApiOrStr",
+    "PeriodDataResponse",
+    "PeriodDataResponseOrStr",
+    "PeriodOrStr",
+    "Permission",
+    "PermissionNetworkInterfacePermission",
+    "PermissionNetworkInterfacePermissionOrStr",
+    "PermissionOrStr",
+    "PersistRoutes",
+    "PersistRoutesOrStr",
+    "PersistRoutesState",
+    "PersistRoutesStateOrStr",
+    "PersistRoutesVariantGntmdw",
+    "PersistRoutesVariantGntmdwOrStr",
+    "PhcSupport",
+    "PhcSupportOrStr",
+    "Platform",
+    "PlatformAmazonElasticComputeCloudFleetApi",
+    "PlatformAmazonElasticComputeCloudFleetApiOrStr",
+    "PlatformAmazonElasticComputeCloudInstancesApi",
+    "PlatformAmazonElasticComputeCloudInstancesApiOrStr",
+    "PlatformInstance",
+    "PlatformInstanceOrStr",
+    "PlatformOrStr",
+    "PreviousFleetState",
+    "PreviousFleetStateAmazonElasticComputeCloudFleetApi",
+    "PreviousFleetStateAmazonElasticComputeCloudFleetApiOrStr",
+    "PreviousFleetStateOrStr",
+    "PreviousSpotFleetRequestState",
+    "PreviousSpotFleetRequestStateOrStr",
+    "PrincipalType",
+    "PrincipalTypeOrStr",
+    "PrivateDnsHostnameType",
+    "PrivateDnsHostnameTypeOnLaunch",
+    "PrivateDnsHostnameTypeOnLaunchOrStr",
+    "PrivateDnsHostnameTypeOrStr",
+    "PrivateDnsNameVerificationState",
+    "PrivateDnsNameVerificationStateOrStr",
+    "ProductCodeType",
+    "ProductCodeTypeOrStr",
+    "ProductDescription",
+    "ProductDescriptionOrStr",
+    "ProductDescriptionSpotInstanceRequest",
+    "ProductDescriptionSpotInstanceRequestOrStr",
+    "ProductDescriptionSpotPrice",
+    "ProductDescriptionSpotPriceOrStr",
+    "ProductDescriptionVariantTtlxai",
+    "ProductDescriptionVariantTtlxaiOrStr",
+    "Protocol",
+    "ProtocolAmazonElasticComputeCloudNetworkInsightsAccessScopeApi",
+    "ProtocolAmazonElasticComputeCloudNetworkInsightsAccessScopeApiOrStr",
+    "ProtocolAmazonElasticComputeCloudNetworkInsightsPathApi",
+    "ProtocolAmazonElasticComputeCloudNetworkInsightsPathApiOrStr",
+    "ProtocolAmazonElasticComputeCloudTransitGatewayConnectApi",
+    "ProtocolAmazonElasticComputeCloudTransitGatewayConnectApiOrStr",
+    "ProtocolAmazonElasticComputeCloudVerifiedAccessEndpointApi",
+    "ProtocolAmazonElasticComputeCloudVerifiedAccessEndpointApiOrStr",
+    "ProtocolOrStr",
+    "ProtocolVariantErathj",
+    "ProtocolVariantErathjOrStr",
+    "ProtocolVariantPylpxm",
+    "ProtocolVariantPylpxmOrStr",
+    "ProvisioningStatus",
+    "ProvisioningStatusOrStr",
+    "PublicIpSource",
+    "PublicIpSourceIpamPool",
+    "PublicIpSourceIpamPoolOrStr",
+    "PublicIpSourceOrStr",
+    "QuoteState",
+    "QuoteStateCapacityReservationModificationQuote",
+    "QuoteStateCapacityReservationModificationQuoteOrStr",
+    "QuoteStateOrStr",
+    "ReasonCode",
+    "ReasonCodeOrStr",
+    "RebootMigration",
+    "RebootMigrationOrStr",
+    "RebootMigrationSupport",
+    "RebootMigrationSupportOrStr",
+    "RemoveField",
+    "RemoveFieldAmazonElasticComputeCloudTrafficMirrorSessionApi",
+    "RemoveFieldAmazonElasticComputeCloudTrafficMirrorSessionApiOrStr",
+    "RemoveFieldOrStr",
+    "RemoveNetworkService",
+    "RemoveNetworkServiceOrStr",
+    "ReplacementStrategy",
+    "ReplacementStrategyAmazonElasticComputeCloudOperationsApi",
+    "ReplacementStrategyAmazonElasticComputeCloudOperationsApiOrStr",
+    "ReplacementStrategyFleetSpotCapacityRebalance",
+    "ReplacementStrategyFleetSpotCapacityRebalanceOrStr",
+    "ReplacementStrategyOrStr",
+    "ReservationEndDateType",
+    "ReservationEndDateTypeOrStr",
+    "ReservationState",
+    "ReservationStateOrStr",
+    "ReservationType",
+    "ReservationTypeAmazonElasticComputeCloudFleetApi",
+    "ReservationTypeAmazonElasticComputeCloudFleetApiOrStr",
+    "ReservationTypeAmazonElasticComputeCloudOperationsApi",
+    "ReservationTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "ReservationTypeAmazonElasticComputeCloudSubnetCidrReservationApi",
+    "ReservationTypeAmazonElasticComputeCloudSubnetCidrReservationApiOrStr",
+    "ReservationTypeCapacityReservation",
+    "ReservationTypeCapacityReservationOrStr",
+    "ReservationTypeOrStr",
+    "ReservationTypeSubnetCidrReservation",
+    "ReservationTypeSubnetCidrReservationOrStr",
+    "ResourceComplianceStatus",
+    "ResourceComplianceStatusOrStr",
+    "ResourceDiscoveryStatus",
+    "ResourceDiscoveryStatusOrStr",
+    "ResourceOverlapStatus",
+    "ResourceOverlapStatusOrStr",
+    "ResourceType",
+    "ResourceTypeAlb",
+    "ResourceTypeAlbOrStr",
+    "ResourceTypeAmazonElasticComputeCloudFlowLogApi",
+    "ResourceTypeAmazonElasticComputeCloudFlowLogApiOrStr",
+    "ResourceTypeAmazonElasticComputeCloudIpamPoolAllocationApi",
+    "ResourceTypeAmazonElasticComputeCloudIpamPoolAllocationApiOrStr",
+    "ResourceTypeAmazonElasticComputeCloudIpamPrefixListResolverApi",
+    "ResourceTypeAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr",
+    "ResourceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "ResourceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "ResourceTypeAmazonElasticComputeCloudTagApi",
+    "ResourceTypeAmazonElasticComputeCloudTagApiOrStr",
+    "ResourceTypeDescribeFastLaunchImagesSuccessItem",
+    "ResourceTypeDescribeFastLaunchImagesSuccessItemOrStr",
+    "ResourceTypeDisableFastLaunchResult",
+    "ResourceTypeDisableFastLaunchResultOrStr",
+    "ResourceTypeEip",
+    "ResourceTypeEipOrStr",
+    "ResourceTypeEnableFastLaunchResult",
+    "ResourceTypeEnableFastLaunchResultOrStr",
+    "ResourceTypeImageReference",
+    "ResourceTypeImageReferenceOrStr",
+    "ResourceTypeInstance",
+    "ResourceTypeInstanceOrStr",
+    "ResourceTypeIpamAddressHistoryRecord",
+    "ResourceTypeIpamAddressHistoryRecordOrStr",
+    "ResourceTypeIpamPolicyDocument",
+    "ResourceTypeIpamPolicyDocumentOrStr",
+    "ResourceTypeIpamPoolAllocation",
+    "ResourceTypeIpamPoolAllocationOrStr",
+    "ResourceTypeIpamPrefixListResolverRule",
+    "ResourceTypeIpamPrefixListResolverRuleOrStr",
+    "ResourceTypeIpamResourceCidr",
+    "ResourceTypeIpamResourceCidrOrStr",
+    "ResourceTypeLaunchTemplateTagSpecification",
+    "ResourceTypeLaunchTemplateTagSpecificationOrStr",
+    "ResourceTypeOrStr",
+    "ResourceTypeRds",
+    "ResourceTypeRdsOrStr",
+    "ResourceTypeResourceTypeRequest",
+    "ResourceTypeResourceTypeRequestOrStr",
+    "ResourceTypeSpotFleetTagSpecification",
+    "ResourceTypeSpotFleetTagSpecificationOrStr",
+    "ResourceTypeTagSpecification",
+    "ResourceTypeTagSpecificationOrStr",
+    "ResourceTypeTransitGatewayMulticastGroup",
+    "ResourceTypeTransitGatewayMulticastGroupOrStr",
+    "ResourceTypeTransitGatewayPolicyTableAssociation",
+    "ResourceTypeTransitGatewayPolicyTableAssociationOrStr",
+    "ResourceTypeTransitGatewayRouteTablePropagation",
+    "ResourceTypeTransitGatewayRouteTablePropagationOrStr",
+    "ResourceTypeVpn",
+    "ResourceTypeVpnOrStr",
+    "ResourceTypeWithoutCapacityreservation",
+    "ResourceTypeWithoutCapacityreservationOrStr",
+    "ReturnCode",
+    "ReturnCodeOrStr",
+    "Rir",
+    "RirIpamInternetRegistryAssociation",
+    "RirIpamInternetRegistryAssociationOrStr",
+    "RirOrStr",
+    "Role",
+    "RoleOrStr",
+    "RootDeviceType",
+    "RootDeviceTypeAmazonElasticComputeCloudInstancesApi",
+    "RootDeviceTypeAmazonElasticComputeCloudInstancesApiOrStr",
+    "RootDeviceTypeOrStr",
+    "RouteInstallationStatus",
+    "RouteInstallationStatusOrStr",
+    "RouteStatus",
+    "RouteStatusOrStr",
+    "RpkiStatus",
+    "RpkiStatusOrStr",
+    "RpkiStrength",
+    "RpkiStrengthOrStr",
+    "RuleAction",
+    "RuleActionAmazonElasticComputeCloudTrafficMirrorFilterRuleApi",
+    "RuleActionAmazonElasticComputeCloudTrafficMirrorFilterRuleApiOrStr",
+    "RuleActionOrStr",
+    "RuleActionTrafficMirrorFilterRule",
+    "RuleActionTrafficMirrorFilterRuleOrStr",
+    "RuleActionVariantHsxsjk",
+    "RuleActionVariantHsxsjkOrStr",
+    "RuleType",
+    "RuleTypeOrStr",
+    "Schedule",
+    "ScheduleOrStr",
+    "Scope",
+    "ScopeOrStr",
+    "ScopePayerResponsibilityEntry",
+    "ScopePayerResponsibilityEntryOrStr",
+    "ScopeReservedInstances",
+    "ScopeReservedInstancesOffering",
+    "ScopeReservedInstancesOfferingOrStr",
+    "ScopeReservedInstancesOrStr",
+    "ScopeVpcendpointcharges",
+    "ScopeVpcendpointchargesOrStr",
+    "Score",
+    "ScoreOrStr",
+    "SecondaryInterfaceType",
+    "SecondaryInterfaceTypeOrStr",
+    "SecondaryNetworkType",
+    "SecondaryNetworkTypeOrStr",
+    "SecurityGroupReferencingSupport",
+    "SecurityGroupReferencingSupportAmazonElasticComputeCloudTransitGatewayVpcAttachmentApi",
+    "SecurityGroupReferencingSupportAmazonElasticComputeCloudTransitGatewayVpcAttachmentApiOrStr",
+    "SecurityGroupReferencingSupportCreateTransitGatewayVpcAttachmentRequestOptions",
+    "SecurityGroupReferencingSupportCreateTransitGatewayVpcAttachmentRequestOptionsOrStr",
+    "SecurityGroupReferencingSupportModifyTransitGatewayVpcAttachmentRequestOptions",
+    "SecurityGroupReferencingSupportModifyTransitGatewayVpcAttachmentRequestOptionsOrStr",
+    "SecurityGroupReferencingSupportOrStr",
+    "SecurityGroupReferencingSupportTransitGatewayOptions",
+    "SecurityGroupReferencingSupportTransitGatewayOptionsOrStr",
+    "SelfServicePortal",
+    "SelfServicePortalOrStr",
+    "SelfServicePortalVariantQfajct",
+    "SelfServicePortalVariantQfajctOrStr",
+    "Service",
+    "ServiceManaged",
+    "ServiceManagedOrStr",
+    "ServiceOrStr",
+    "ServiceState",
+    "ServiceStateOrStr",
+    "ServiceType",
+    "ServiceTypeOrStr",
+    "SeverityLabel",
+    "SeverityLabelOrStr",
+    "ShadowMode",
+    "ShadowModeOrStr",
+    "ShadowModeVariantTsgfxx",
+    "ShadowModeVariantTsgfxxOrStr",
+    "SnapshotLocation",
+    "SnapshotLocationOrStr",
+    "Source",
+    "SourceOrStr",
+    "SourceTransitGatewayAttachmentType",
+    "SourceTransitGatewayAttachmentTypeOrStr",
+    "SourceTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRule",
+    "SourceTransitGatewayAttachmentTypeTransitGatewayMeteringPolicyRuleOrStr",
+    "SourceType",
+    "SourceTypeOrStr",
+    "SpotFleetRequestState",
+    "SpotFleetRequestStateOrStr",
+    "SpotInstanceType",
+    "SpotInstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "SpotInstanceTypeAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "SpotInstanceTypeOrStr",
+    "SpreadLevel",
+    "SpreadLevelOrStr",
+    "SpreadLevelPlacementGroup",
+    "SpreadLevelPlacementGroupOrStr",
+    "SqlServerLicenseUsage",
+    "SqlServerLicenseUsageOrStr",
+    "SseType",
+    "SseTypeAmazonElasticComputeCloudOperationsApi",
+    "SseTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "SseTypeOrStr",
+    "StartWeekDay",
+    "StartWeekDayOrStr",
+    "State",
+    "StateActive",
+    "StateActiveOrStr",
+    "StateAdvertised",
+    "StateAdvertisedOrStr",
+    "StateAmazonElasticComputeCloudCapacityReservationApi",
+    "StateAmazonElasticComputeCloudCapacityReservationApiOrStr",
+    "StateAmazonElasticComputeCloudCapacityReservationFleetApi",
+    "StateAmazonElasticComputeCloudCapacityReservationFleetApiOrStr",
+    "StateAmazonElasticComputeCloudCarrierGatewayApi",
+    "StateAmazonElasticComputeCloudCarrierGatewayApiOrStr",
+    "StateAmazonElasticComputeCloudEgressOnlyInternetGatewayApi",
+    "StateAmazonElasticComputeCloudEgressOnlyInternetGatewayApiOrStr",
+    "StateAmazonElasticComputeCloudFastSnapshotRestoreApi",
+    "StateAmazonElasticComputeCloudFastSnapshotRestoreApiOrStr",
+    "StateAmazonElasticComputeCloudInstanceConnectEndpointApi",
+    "StateAmazonElasticComputeCloudInstanceConnectEndpointApiOrStr",
+    "StateAmazonElasticComputeCloudInstanceEventWindowApi",
+    "StateAmazonElasticComputeCloudInstanceEventWindowApiOrStr",
+    "StateAmazonElasticComputeCloudInstancesApi",
+    "StateAmazonElasticComputeCloudInstancesApiOrStr",
+    "StateAmazonElasticComputeCloudIpamApi",
+    "StateAmazonElasticComputeCloudIpamApiOrStr",
+    "StateAmazonElasticComputeCloudIpamByoasnApi",
+    "StateAmazonElasticComputeCloudIpamByoasnApiOrStr",
+    "StateAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApi",
+    "StateAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApiOrStr",
+    "StateAmazonElasticComputeCloudIpamInternetRegistryAssociationApi",
+    "StateAmazonElasticComputeCloudIpamInternetRegistryAssociationApiOrStr",
+    "StateAmazonElasticComputeCloudIpamPolicyApi",
+    "StateAmazonElasticComputeCloudIpamPolicyApiOrStr",
+    "StateAmazonElasticComputeCloudIpamPoolApi",
+    "StateAmazonElasticComputeCloudIpamPoolApiOrStr",
+    "StateAmazonElasticComputeCloudIpamPrefixListResolverApi",
+    "StateAmazonElasticComputeCloudIpamPrefixListResolverApiOrStr",
+    "StateAmazonElasticComputeCloudIpamPrefixListResolverTargetApi",
+    "StateAmazonElasticComputeCloudIpamPrefixListResolverTargetApiOrStr",
+    "StateAmazonElasticComputeCloudIpamResourceDiscoveryApi",
+    "StateAmazonElasticComputeCloudIpamResourceDiscoveryApiOrStr",
+    "StateAmazonElasticComputeCloudIpamRoutingPolicyRegistrationApi",
+    "StateAmazonElasticComputeCloudIpamRoutingPolicyRegistrationApiOrStr",
+    "StateAmazonElasticComputeCloudIpamScopeApi",
+    "StateAmazonElasticComputeCloudIpamScopeApiOrStr",
+    "StateAmazonElasticComputeCloudLocalGatewayRouteApi",
+    "StateAmazonElasticComputeCloudLocalGatewayRouteApiOrStr",
+    "StateAmazonElasticComputeCloudManagedPrefixListApi",
+    "StateAmazonElasticComputeCloudManagedPrefixListApiOrStr",
+    "StateAmazonElasticComputeCloudNatGatewayApi",
+    "StateAmazonElasticComputeCloudNatGatewayApiOrStr",
+    "StateAmazonElasticComputeCloudNetworkInterfacePermissionApi",
+    "StateAmazonElasticComputeCloudNetworkInterfacePermissionApiOrStr",
+    "StateAmazonElasticComputeCloudOperationsApi",
+    "StateAmazonElasticComputeCloudOperationsApiOrStr",
+    "StateAmazonElasticComputeCloudPlacementGroupApi",
+    "StateAmazonElasticComputeCloudPlacementGroupApiOrStr",
+    "StateAmazonElasticComputeCloudReservedInstancesListingApi",
+    "StateAmazonElasticComputeCloudReservedInstancesListingApiOrStr",
+    "StateAmazonElasticComputeCloudRouteServerEndpointApi",
+    "StateAmazonElasticComputeCloudRouteServerEndpointApiOrStr",
+    "StateAmazonElasticComputeCloudRouteServerPeerApi",
+    "StateAmazonElasticComputeCloudRouteServerPeerApiOrStr",
+    "StateAmazonElasticComputeCloudRouteServerPropagationApi",
+    "StateAmazonElasticComputeCloudRouteServerPropagationApiOrStr",
+    "StateAmazonElasticComputeCloudSecondaryNetworkApi",
+    "StateAmazonElasticComputeCloudSecondaryNetworkApiOrStr",
+    "StateAmazonElasticComputeCloudSnapshotApi",
+    "StateAmazonElasticComputeCloudSnapshotApiOrStr",
+    "StateAmazonElasticComputeCloudSpotDatafeedSubscriptionApi",
+    "StateAmazonElasticComputeCloudSpotDatafeedSubscriptionApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayApi",
+    "StateAmazonElasticComputeCloudTransitGatewayApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayClientVpnAttachmentApi",
+    "StateAmazonElasticComputeCloudTransitGatewayClientVpnAttachmentApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayConnectApi",
+    "StateAmazonElasticComputeCloudTransitGatewayConnectApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayConnectPeerApi",
+    "StateAmazonElasticComputeCloudTransitGatewayConnectPeerApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyApi",
+    "StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApi",
+    "StateAmazonElasticComputeCloudTransitGatewayMeteringPolicyEntryApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayMulticastDomainApi",
+    "StateAmazonElasticComputeCloudTransitGatewayMulticastDomainApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayPeeringAttachmentApi",
+    "StateAmazonElasticComputeCloudTransitGatewayPeeringAttachmentApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayPolicyTableEntryApi",
+    "StateAmazonElasticComputeCloudTransitGatewayPolicyTableEntryApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayPrefixListReferenceApi",
+    "StateAmazonElasticComputeCloudTransitGatewayPrefixListReferenceApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayRouteTableAnnouncementApi",
+    "StateAmazonElasticComputeCloudTransitGatewayRouteTableAnnouncementApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayRouteTablePropagationApi",
+    "StateAmazonElasticComputeCloudTransitGatewayRouteTablePropagationApiOrStr",
+    "StateAmazonElasticComputeCloudTransitGatewayVpcAttachmentApi",
+    "StateAmazonElasticComputeCloudTransitGatewayVpcAttachmentApiOrStr",
+    "StateAmazonElasticComputeCloudVpcBlockPublicAccessExclusionApi",
+    "StateAmazonElasticComputeCloudVpcBlockPublicAccessExclusionApiOrStr",
+    "StateAmazonElasticComputeCloudVpcEndpointApi",
+    "StateAmazonElasticComputeCloudVpcEndpointApiOrStr",
+    "StateAmazonElasticComputeCloudVpcEndpointServiceConfigurationApi",
+    "StateAmazonElasticComputeCloudVpcEndpointServiceConfigurationApiOrStr",
+    "StateAmazonElasticComputeCloudVpnGatewayApi",
+    "StateAmazonElasticComputeCloudVpnGatewayApiOrStr",
+    "StateAsnAssociation",
+    "StateAsnAssociationOrStr",
+    "StateAssociateSecurityGroupVpcResult",
+    "StateAssociateSecurityGroupVpcResultOrStr",
+    "StateAssociating",
+    "StateAssociatingOrStr",
+    "StateAvailabilityZone",
+    "StateAvailabilityZoneOrStr",
+    "StateBlockallsharing",
+    "StateBlockallsharingOrStr",
+    "StateBundleTask",
+    "StateBundleTaskOrStr",
+    "StateByoasn",
+    "StateByoasnOrStr",
+    "StateByoipCidr",
+    "StateByoipCidrOrStr",
+    "StateCancelledSpotInstanceRequest",
+    "StateCancelledSpotInstanceRequestOrStr",
+    "StateCapacityBlock",
+    "StateCapacityBlockOrStr",
+    "StateConversionTask",
+    "StateConversionTaskOrStr",
+    "StateCreateCapacityReservationFleetResult",
+    "StateCreateCapacityReservationFleetResultOrStr",
+    "StateDisableFastSnapshotRestoreSuccessItem",
+    "StateDisableFastSnapshotRestoreSuccessItemOrStr",
+    "StateDisableSnapshotBlockPublicAccessResult",
+    "StateDisableSnapshotBlockPublicAccessResultOrStr",
+    "StateDisassociateSecurityGroupVpcResult",
+    "StateDisassociateSecurityGroupVpcResultOrStr",
+    "StateEnableFastLaunchResult",
+    "StateEnableFastLaunchResultOrStr",
+    "StateEnableSnapshotBlockPublicAccessResult",
+    "StateEnableSnapshotBlockPublicAccessResultOrStr",
+    "StateEnabling",
+    "StateEnablingOrStr",
+    "StateExportTask",
+    "StateExportTaskOrStr",
+    "StateGetSnapshotBlockPublicAccessStateResult",
+    "StateGetSnapshotBlockPublicAccessStateResultOrStr",
+    "StateHost",
+    "StateHostOrStr",
+    "StateHostReservation",
+    "StateHostReservationOrStr",
+    "StateImageMetadata",
+    "StateImageMetadataOrStr",
+    "StateInstanceMetadataOptionsResponse",
+    "StateInstanceMetadataOptionsResponseOrStr",
+    "StateIpamPoolCidr",
+    "StateIpamPoolCidrOrStr",
+    "StateIpamResourceDiscovery",
+    "StateIpamResourceDiscoveryAssociation",
+    "StateIpamResourceDiscoveryAssociationOrStr",
+    "StateIpamResourceDiscoveryOrStr",
+    "StateIpamRoutingPolicyRegistration",
+    "StateIpamRoutingPolicyRegistrationDelta",
+    "StateIpamRoutingPolicyRegistrationDeltaOrStr",
+    "StateIpamRoutingPolicyRegistrationOrStr",
+    "StateManagedPrefixList",
+    "StateManagedPrefixListOrStr",
+    "StateMonitoring",
+    "StateMonitoringOrStr",
+    "StateOrStr",
+    "StatePending",
+    "StatePendingOrStr",
+    "StateReservedInstances",
+    "StateReservedInstancesOrStr",
+    "StateRestoreSnapshotFromRecycleBinResult",
+    "StateRestoreSnapshotFromRecycleBinResultOrStr",
+    "StateRoute",
+    "StateRouteOrStr",
+    "StateRouteServer",
+    "StateRouteServerAssociation",
+    "StateRouteServerAssociationOrStr",
+    "StateRouteServerOrStr",
+    "StateRouteTableAssociationState",
+    "StateRouteTableAssociationStateOrStr",
+    "StateSecondaryNetworkIpv4CidrBlockAssociation",
+    "StateSecondaryNetworkIpv4CidrBlockAssociationOrStr",
+    "StateSecondarySubnet",
+    "StateSecondarySubnetOrStr",
+    "StateSecurityGroupVpcAssociation",
+    "StateSecurityGroupVpcAssociationOrStr",
+    "StateSnapshot",
+    "StateSnapshotOrStr",
+    "StateSpotInstanceRequest",
+    "StateSpotInstanceRequestOrStr",
+    "StateSubnet",
+    "StateSubnetCidrBlockState",
+    "StateSubnetCidrBlockStateOrStr",
+    "StateSubnetOrStr",
+    "StateTransitGatewayAttachment",
+    "StateTransitGatewayAttachmentOrStr",
+    "StateTransitGatewayAttachmentPropagation",
+    "StateTransitGatewayAttachmentPropagationOrStr",
+    "StateTransitGatewayMulticastDomain",
+    "StateTransitGatewayMulticastDomainOrStr",
+    "StateTransitGatewayNatRule",
+    "StateTransitGatewayNatRuleOrStr",
+    "StateTransitGatewayPolicyTable",
+    "StateTransitGatewayPolicyTableAssociation",
+    "StateTransitGatewayPolicyTableAssociationOrStr",
+    "StateTransitGatewayPolicyTableOrStr",
+    "StateTransitGatewayRoute",
+    "StateTransitGatewayRouteOrStr",
+    "StateTransitGatewayRouteTable",
+    "StateTransitGatewayRouteTableOrStr",
+    "StateTransitGatewayRouteTablePropagation",
+    "StateTransitGatewayRouteTablePropagationOrStr",
+    "StateVolume",
+    "StateVolumeAttachment",
+    "StateVolumeAttachmentOrStr",
+    "StateVolumeOrStr",
+    "StateVolumeRecycleBinInfo",
+    "StateVolumeRecycleBinInfoOrStr",
+    "StateVpc",
+    "StateVpcBlockPublicAccessOptions",
+    "StateVpcBlockPublicAccessOptionsOrStr",
+    "StateVpcCidrBlockState",
+    "StateVpcCidrBlockStateOrStr",
+    "StateVpcEncryptionControl",
+    "StateVpcEncryptionControlExclusion",
+    "StateVpcEncryptionControlExclusionOrStr",
+    "StateVpcEncryptionControlOrStr",
+    "StateVpcOrStr",
+    "StateVpnConnection",
+    "StateVpnConnectionOrStr",
+    "StateVpnGateway",
+    "StateVpnGatewayOrStr",
+    "StateVpnStaticRoute",
+    "StateVpnStaticRouteOrStr",
+    "StaticSourcesSupport",
+    "StaticSourcesSupportOrStr",
+    "StaticSourcesSupportTransitGatewayMulticastDomainOptions",
+    "StaticSourcesSupportTransitGatewayMulticastDomainOptionsOrStr",
+    "Statistic",
+    "StatisticAmazonElasticComputeCloudOperationsApi",
+    "StatisticAmazonElasticComputeCloudOperationsApiOrStr",
+    "StatisticDataResponse",
+    "StatisticDataResponseOrStr",
+    "StatisticOrStr",
+    "StatisticVariantJxrggu",
+    "StatisticVariantJxrgguOrStr",
+    "StatisticVariantNvgwaw",
+    "StatisticVariantNvgwawOrStr",
+    "Status",
+    "StatusAmazonElasticComputeCloudClientVpnEndpointAuthorizationPolicyApi",
+    "StatusAmazonElasticComputeCloudClientVpnEndpointAuthorizationPolicyApiOrStr",
+    "StatusAmazonElasticComputeCloudDeclarativePoliciesReportApi",
+    "StatusAmazonElasticComputeCloudDeclarativePoliciesReportApiOrStr",
+    "StatusAmazonElasticComputeCloudInstanceAttributeApi",
+    "StatusAmazonElasticComputeCloudInstanceAttributeApiOrStr",
+    "StatusAmazonElasticComputeCloudInstancesApi",
+    "StatusAmazonElasticComputeCloudInstancesApiOrStr",
+    "StatusAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApi",
+    "StatusAmazonElasticComputeCloudIpamExternalResourceVerificationTokenApiOrStr",
+    "StatusAmazonElasticComputeCloudNatGatewayApi",
+    "StatusAmazonElasticComputeCloudNatGatewayApiOrStr",
+    "StatusAmazonElasticComputeCloudOperationsApi",
+    "StatusAmazonElasticComputeCloudOperationsApiOrStr",
+    "StatusAmazonElasticComputeCloudReservedInstancesListingApi",
+    "StatusAmazonElasticComputeCloudReservedInstancesListingApiOrStr",
+    "StatusAmazonElasticComputeCloudRouteServerPeerApi",
+    "StatusAmazonElasticComputeCloudRouteServerPeerApiOrStr",
+    "StatusApplicationStatusDetail",
+    "StatusApplicationStatusDetailOrStr",
+    "StatusAttaching",
+    "StatusAttachingOrStr",
+    "StatusCapacityManagerMonitoredTagKey",
+    "StatusCapacityManagerMonitoredTagKeyOrStr",
+    "StatusCapacityReservationBillingRequest",
+    "StatusCapacityReservationBillingRequestOrStr",
+    "StatusCreateInterruptibleCapacityReservationAllocationResult",
+    "StatusCreateInterruptibleCapacityReservationAllocationResultOrStr",
+    "StatusEbsStatusDetails",
+    "StatusEbsStatusDetailsOrStr",
+    "StatusElasticGpuHealth",
+    "StatusElasticGpuHealthOrStr",
+    "StatusInstanceNetworkInterface",
+    "StatusInstanceNetworkInterfaceOrStr",
+    "StatusInstanceSecondaryInterface",
+    "StatusInstanceSecondaryInterfaceOrStr",
+    "StatusInstanceStatusDetails",
+    "StatusInstanceStatusDetailsOrStr",
+    "StatusInstanceStatusSummary",
+    "StatusInstanceStatusSummaryOrStr",
+    "StatusMacSystemIntegrityProtectionConfiguration",
+    "StatusMacSystemIntegrityProtectionConfigurationOrStr",
+    "StatusMoveAddressToVpcResult",
+    "StatusMoveAddressToVpcResultOrStr",
+    "StatusNatGatewayAddress",
+    "StatusNatGatewayAddressOrStr",
+    "StatusNetworkInsightsAccessScopeAnalysis",
+    "StatusNetworkInsightsAccessScopeAnalysisOrStr",
+    "StatusNetworkInsightsAnalysis",
+    "StatusNetworkInsightsAnalysisOrStr",
+    "StatusNetworkInterface",
+    "StatusNetworkInterfaceOrStr",
+    "StatusOrStr",
+    "StatusPending",
+    "StatusPendingOrStr",
+    "StatusRestoreAddressToClassicResult",
+    "StatusRestoreAddressToClassicResultOrStr",
+    "StatusRouteServerBfdStatus",
+    "StatusRouteServerBfdStatusOrStr",
+    "StatusSecondaryInterface",
+    "StatusSecondaryInterfaceAttachment",
+    "StatusSecondaryInterfaceAttachmentOrStr",
+    "StatusSecondaryInterfaceOrStr",
+    "StatusSnapshotTierStatus",
+    "StatusSnapshotTierStatusOrStr",
+    "StatusVgwTelemetry",
+    "StatusVgwTelemetryOrStr",
+    "StatusVolumeStatusInfo",
+    "StatusVolumeStatusInfoOrStr",
+    "StatusWithoutInitializing",
+    "StatusWithoutInitializingOrStr",
+    "StatusWithoutSuppressed",
+    "StatusWithoutSuppressedOrStr",
+    "StorageTier",
+    "StorageTierOrStr",
+    "StorageTierWithoutStandard",
+    "StorageTierWithoutStandardOrStr",
+    "Strategy",
+    "StrategyOrStr",
+    "SupportedArchitecture",
+    "SupportedArchitectureOrStr",
+    "SupportedBootMode",
+    "SupportedBootModeOrStr",
+    "SupportedFeature",
+    "SupportedFeatureOrStr",
+    "SupportedIpAddressType",
+    "SupportedIpAddressTypeOrStr",
+    "SupportedRootDeviceType",
+    "SupportedRootDeviceTypeOrStr",
+    "SupportedStrategy",
+    "SupportedStrategyOrStr",
+    "SupportedUsageClass",
+    "SupportedUsageClassOrStr",
+    "SupportedVirtualizationType",
+    "SupportedVirtualizationTypeOrStr",
+    "TargetCapacityUnitType",
+    "TargetCapacityUnitTypeOrStr",
+    "TargetCapacityUnitTypeSpotFleetRequestConfigData",
+    "TargetCapacityUnitTypeSpotFleetRequestConfigDataOrStr",
+    "TargetCapacityUnitTypeTargetCapacitySpecification",
+    "TargetCapacityUnitTypeTargetCapacitySpecificationOrStr",
+    "TargetEnvironment",
+    "TargetEnvironmentOrStr",
+    "TargetVolumeType",
+    "TargetVolumeTypeOrStr",
+    "TaskState",
+    "TaskStateOrStr",
+    "TaskStateReplaceRootVolumeTask",
+    "TaskStateReplaceRootVolumeTaskOrStr",
+    "TaskType",
+    "TaskTypeOrStr",
+    "Tenancy",
+    "TenancyAmazonElasticComputeCloudCapacityReservationFleetApi",
+    "TenancyAmazonElasticComputeCloudCapacityReservationFleetApiOrStr",
+    "TenancyAmazonElasticComputeCloudFleetApi",
+    "TenancyAmazonElasticComputeCloudFleetApiOrStr",
+    "TenancyAmazonElasticComputeCloudLaunchTemplateVersionApi",
+    "TenancyAmazonElasticComputeCloudLaunchTemplateVersionApiOrStr",
+    "TenancyAmazonElasticComputeCloudOperationsApi",
+    "TenancyAmazonElasticComputeCloudOperationsApiOrStr",
+    "TenancyCapacityBlockOffering",
+    "TenancyCapacityBlockOfferingOrStr",
+    "TenancyCapacityManagerDimension",
+    "TenancyCapacityManagerDimensionOrStr",
+    "TenancyCapacityReservation",
+    "TenancyCapacityReservationInfo",
+    "TenancyCapacityReservationInfoOrStr",
+    "TenancyCapacityReservationOrStr",
+    "TenancyCreateCapacityReservationFleetResult",
+    "TenancyCreateCapacityReservationFleetResultOrStr",
+    "TenancyHost",
+    "TenancyHostOrStr",
+    "TenancyLaunchTemplatePlacement",
+    "TenancyLaunchTemplatePlacementOrStr",
+    "TenancyOrStr",
+    "TenancySpotPlacement",
+    "TenancySpotPlacementOrStr",
+    "TenancyVariantZqhcoa",
+    "TenancyVariantZqhcoaOrStr",
+    "Tier",
+    "TierOrStr",
+    "TpmSupport",
+    "TpmSupportOrStr",
+    "TpmSupportVariantAuxydo",
+    "TpmSupportVariantAuxydoOrStr",
+    "TrafficDirection",
+    "TrafficDirectionAmazonElasticComputeCloudTrafficMirrorFilterRuleApi",
+    "TrafficDirectionAmazonElasticComputeCloudTrafficMirrorFilterRuleApiOrStr",
+    "TrafficDirectionOrStr",
+    "TrafficDirectionTrafficMirrorFilterRule",
+    "TrafficDirectionTrafficMirrorFilterRuleOrStr",
+    "TrafficDirectionVariantAdwutu",
+    "TrafficDirectionVariantAdwutuOrStr",
+    "TrafficIpAddressType",
+    "TrafficIpAddressTypeOrStr",
+    "TrafficIpAddressTypeVariantNcrhjm",
+    "TrafficIpAddressTypeVariantNcrhjmOrStr",
+    "TrafficType",
+    "TrafficTypeFlowLog",
+    "TrafficTypeFlowLogOrStr",
+    "TrafficTypeOrStr",
+    "TransferType",
+    "TransferTypeOrStr",
+    "TransportProtocol",
+    "TransportProtocolOrStr",
+    "TransportProtocolVariantYsdnvu",
+    "TransportProtocolVariantYsdnvuOrStr",
+    "TrustProviderType",
+    "TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessInstanceApi",
+    "TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessInstanceApiOrStr",
+    "TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessTrustProviderApi",
+    "TrustProviderTypeAmazonElasticComputeCloudVerifiedAccessTrustProviderApiOrStr",
+    "TrustProviderTypeOrStr",
+    "TrustProviderTypeVariantRzojql",
+    "TrustProviderTypeVariantRzojqlOrStr",
+    "TrustProviderTypeVerifiedAccessTrustProviderCondensed",
+    "TrustProviderTypeVerifiedAccessTrustProviderCondensedOrStr",
+    "TunnelBandwidth",
+    "TunnelBandwidthAmazonElasticComputeCloudVpnConnectionApi",
+    "TunnelBandwidthAmazonElasticComputeCloudVpnConnectionApiOrStr",
+    "TunnelBandwidthOrStr",
+    "TunnelBandwidthVpnConnectionOptions",
+    "TunnelBandwidthVpnConnectionOptionsOrStr",
+    "TunnelInsideIpVersion",
+    "TunnelInsideIpVersionAmazonElasticComputeCloudVpnConnectionApi",
+    "TunnelInsideIpVersionAmazonElasticComputeCloudVpnConnectionApiOrStr",
+    "TunnelInsideIpVersionOrStr",
+    "TunnelInsideIpVersionVpnConnectionOptions",
+    "TunnelInsideIpVersionVpnConnectionOptionsOrStr",
+    "Type",
+    "TypeAmazonElasticComputeCloudFleetApi",
+    "TypeAmazonElasticComputeCloudFleetApiOrStr",
+    "TypeAmazonElasticComputeCloudIpamScopeApi",
+    "TypeAmazonElasticComputeCloudIpamScopeApiOrStr",
+    "TypeAmazonElasticComputeCloudLocalGatewayRouteApi",
+    "TypeAmazonElasticComputeCloudLocalGatewayRouteApiOrStr",
+    "TypeAmazonElasticComputeCloudNatGatewayApi",
+    "TypeAmazonElasticComputeCloudNatGatewayApiOrStr",
+    "TypeAmazonElasticComputeCloudOperationsApi",
+    "TypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "TypeAmazonElasticComputeCloudSecondaryNetworkApi",
+    "TypeAmazonElasticComputeCloudSecondaryNetworkApiOrStr",
+    "TypeAmazonElasticComputeCloudTrafficMirrorTargetApi",
+    "TypeAmazonElasticComputeCloudTrafficMirrorTargetApiOrStr",
+    "TypeAmazonElasticComputeCloudVpnGatewayApi",
+    "TypeAmazonElasticComputeCloudVpnGatewayApiOrStr",
+    "TypeClientVpnAuthenticationRequest",
+    "TypeClientVpnAuthenticationRequestOrStr",
+    "TypeFleetData",
+    "TypeFleetDataOrStr",
+    "TypeIpamScopeExternalAuthorityConfiguration",
+    "TypeIpamScopeExternalAuthorityConfigurationOrStr",
+    "TypeOnetime",
+    "TypeOnetimeOrStr",
+    "TypeOrStr",
+    "TypeSpotFleetRequestConfigData",
+    "TypeSpotFleetRequestConfigDataOrStr",
+    "TypeSpotInstanceRequest",
+    "TypeSpotInstanceRequestOrStr",
+    "TypeTransitGatewayRoute",
+    "TypeTransitGatewayRouteOrStr",
+    "TypeVariantXbltgb",
+    "TypeVariantXbltgbOrStr",
+    "TypeVerifiedAccessInstanceUserTrustProviderClientConfiguration",
+    "TypeVerifiedAccessInstanceUserTrustProviderClientConfigurationOrStr",
+    "TypeVpnConnection",
+    "TypeVpnConnectionOrStr",
+    "UsageStrategy",
+    "UsageStrategyOrStr",
+    "UserTrustProviderType",
+    "UserTrustProviderTypeOrStr",
+    "UserTrustProviderTypeVariantUbzhqm",
+    "UserTrustProviderTypeVariantUbzhqmOrStr",
+    "VerificationMethod",
+    "VerificationMethodOrStr",
+    "VirtualPrivateGateway",
+    "VirtualPrivateGatewayEnable",
+    "VirtualPrivateGatewayEnableOrStr",
+    "VirtualPrivateGatewayExclusion",
+    "VirtualPrivateGatewayExclusionOrStr",
+    "VirtualPrivateGatewayOrStr",
+    "VirtualizationType",
+    "VirtualizationTypeAmazonElasticComputeCloudInstancesApi",
+    "VirtualizationTypeAmazonElasticComputeCloudInstancesApiOrStr",
+    "VirtualizationTypeAmazonElasticComputeCloudOperationsApi",
+    "VirtualizationTypeAmazonElasticComputeCloudOperationsApiOrStr",
+    "VirtualizationTypeOrStr",
+    "VolumeType",
+    "VolumeTypeAmazonElasticComputeCloudVolumeApi",
+    "VolumeTypeAmazonElasticComputeCloudVolumeApiOrStr",
+    "VolumeTypeLaunchTemplateEbsBlockDevice",
+    "VolumeTypeLaunchTemplateEbsBlockDeviceOrStr",
+    "VolumeTypeOrStr",
+    "VolumeTypeVariantAyetfp",
+    "VolumeTypeVariantAyetfpOrStr",
+    "VolumeTypeVariantBunrtj",
+    "VolumeTypeVariantBunrtjOrStr",
+    "VolumeTypeVariantOmebjy",
+    "VolumeTypeVariantOmebjyOrStr",
+    "VpcEndpointState",
+    "VpcEndpointStateOrStr",
+    "VpcEndpointType",
+    "VpcEndpointTypeOrStr",
+    "VpcEndpointTypeVpcEndpoint",
+    "VpcEndpointTypeVpcEndpointOrStr",
+    "VpcLattice",
+    "VpcLatticeEnable",
+    "VpcLatticeEnableOrStr",
+    "VpcLatticeExclusion",
+    "VpcLatticeExclusionOrStr",
+    "VpcLatticeOrStr",
+    "VpcPeering",
+    "VpcPeeringEnable",
+    "VpcPeeringEnableOrStr",
+    "VpcPeeringExclusion",
+    "VpcPeeringExclusionOrStr",
+    "VpcPeeringOrStr",
+    "VpnEcmpSupport",
+    "VpnEcmpSupportModifyTransitGatewayOptions",
+    "VpnEcmpSupportModifyTransitGatewayOptionsOrStr",
+    "VpnEcmpSupportOrStr",
+    "VpnEcmpSupportTransitGatewayOptions",
+    "VpnEcmpSupportTransitGatewayOptionsOrStr",
+    "VpnProtocol",
+    "VpnProtocolOrStr",
+    "XAmzTarget",
+    "XAmzTargetOrStr",
+    "XAmzTargetSendSshPublicKey",
+    "XAmzTargetSendSshPublicKeyOrStr",
+    "ZeroSizePreference",
+    "ZeroSizePreferenceCapacityReservation",
+    "ZeroSizePreferenceCapacityReservationOrStr",
+    "ZeroSizePreferenceOrStr",
+    "ZeroSizePreferenceVariantLzfjir",
+    "ZeroSizePreferenceVariantLzfjirOrStr",
+    "ZeroSizePreferenceVariantWscznv",
+    "ZeroSizePreferenceVariantWscznvOrStr",
+]
